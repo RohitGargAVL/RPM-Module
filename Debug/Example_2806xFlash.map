@@ -1,0 +1,1899 @@
+******************************************************************************
+             TMS320C2000 Linker PC v22.6.1                     
+******************************************************************************
+>> Linked Thu Dec 10 12:56:31 2026
+
+OUTPUT FILE NAME:   <Example_2806xFlash.out>
+ENTRY POINT SYMBOL: "code_start"  address: 003f7ff6
+
+
+MEMORY CONFIGURATION
+
+         name            origin    length      used     unused   attr    fill
+----------------------  --------  ---------  --------  --------  ----  --------
+PAGE 0:
+  RAML0                 00008000   00000800  0000001f  000007e1  RWIX
+  RAML1                 00008800   00000400  00000000  00000400  RWIX
+  OTP                   003d7800   00000400  00000000  00000400  RWIX
+  FLASHH                003d8000   00004000  00000000  00004000  RWIX
+  FLASHG                003dc000   00004000  00000000  00004000  RWIX
+  FLASHF                003e0000   00004000  00000000  00004000  RWIX
+  FLASHE                003e4000   00004000  00000000  00004000  RWIX
+  FLASHD                003e8000   00004000  0000001f  00003fe1  RWIX
+  FLASHC                003ec000   00004000  00000000  00004000  RWIX
+  FLASHB                003f0000   00004000  00000000  00004000  RWIX
+  FLASHA                003f4000   00003f80  000036c2  000008be  RWIX
+  CSM_RSVD              003f7f80   00000076  00000076  00000000  RWIX
+  BEGIN                 003f7ff6   00000002  00000002  00000000  RWIX
+  CSM_PWL_P0            003f7ff8   00000008  00000008  00000000  RWIX
+  FPUTABLES             003fd590   000006a0  00000000  000006a0  RWIX
+  IQTABLES              003fdf00   00000b50  00000000  00000b50  RWIX
+  IQTABLES2             003fea50   0000008c  00000000  0000008c  RWIX
+  IQTABLES3             003feadc   000000aa  00000000  000000aa  RWIX
+  ROM                   003ff3b0   00000c10  00000000  00000c10  RWIX
+  RESET                 003fffc0   00000002  00000000  00000002  RWIX
+  VECTORS               003fffc2   0000003e  00000000  0000003e  RWIX
+
+PAGE 1:
+  BOOT_RSVD             00000000   00000050  00000000  00000050  RWIX
+  RAMM0                 00000050   00000350  00000200  00000150  RWIX
+  RAMM1                 00000400   00000400  00000000  00000400  RWIX
+  DEV_EMU               00000880   00000105  00000004  00000101  RWIX
+  SYS_PWR_CTL           00000985   00000003  00000003  00000000  RWIX
+  FLASH_REGS            00000a80   00000060  00000008  00000058  RWIX
+  CSM                   00000ae0   00000020  00000010  00000010  RWIX
+  ADC_RESULT            00000b00   00000020  00000010  00000010  RWIX
+  CPU_TIMER0            00000c00   00000008  00000008  00000000  RWIX
+  CPU_TIMER1            00000c08   00000008  00000008  00000000  RWIX
+  CPU_TIMER2            00000c10   00000008  00000008  00000000  RWIX
+  PIE_CTRL              00000ce0   00000020  0000001a  00000006  RWIX
+  PIE_VECT              00000d00   00000100  00000100  00000000  RWIX
+  DMA                   00001000   00000200  000000e0  00000120  RWIX
+  CLA1                  00001400   00000080  00000040  00000040  RWIX
+  USB0                  00004000   00001000  00000454  00000bac  RWIX
+  McBSPA                00005000   00000040  00000024  0000001c  RWIX
+  ECANA                 00006000   00000040  00000034  0000000c  RWIX
+  ECANA_LAM             00006040   00000040  00000040  00000000  RWIX
+  ECANA_MOTS            00006080   00000040  00000040  00000000  RWIX
+  ECANA_MOTO            000060c0   00000040  00000040  00000000  RWIX
+  ECANA_MBOX            00006100   00000100  00000100  00000000  RWIX
+  COMP1                 00006400   00000020  00000014  0000000c  RWIX
+  COMP2                 00006420   00000020  00000014  0000000c  RWIX
+  COMP3                 00006440   00000020  00000014  0000000c  RWIX
+  EPWM1                 00006800   00000040  00000040  00000000  RWIX
+  EPWM2                 00006840   00000040  00000040  00000000  RWIX
+  EPWM3                 00006880   00000040  00000040  00000000  RWIX
+  EPWM4                 000068c0   00000040  00000040  00000000  RWIX
+  EPWM5                 00006900   00000040  00000040  00000000  RWIX
+  EPWM6                 00006940   00000040  00000040  00000000  RWIX
+  EPWM7                 00006980   00000040  00000040  00000000  RWIX
+  EPWM8                 000069c0   00000040  00000040  00000000  RWIX
+  ECAP1                 00006a00   00000020  00000020  00000000  RWIX
+  ECAP2                 00006a20   00000020  00000020  00000000  RWIX
+  ECAP3                 00006a40   00000020  00000020  00000000  RWIX
+  HRCAP1                00006ac0   00000020  00000020  00000000  RWIX
+  HRCAP2                00006ae0   00000020  00000020  00000000  RWIX
+  EQEP1                 00006b00   00000040  00000022  0000001e  RWIX
+  EQEP2                 00006b40   00000040  00000022  0000001e  RWIX
+  HRCAP3                00006c80   00000020  00000020  00000000  RWIX
+  HRCAP4                00006ca0   00000020  00000020  00000000  RWIX
+  GPIOCTRL              00006f80   00000040  00000040  00000000  RWIX
+  GPIODAT               00006fc0   00000020  00000020  00000000  RWIX
+  GPIOINT               00006fe0   00000020  00000020  00000000  RWIX
+  SYSTEM                00007010   00000030  00000030  00000000  RWIX
+  SPIA                  00007040   00000010  00000010  00000000  RWIX
+  SCIA                  00007050   00000010  00000010  00000000  RWIX
+  NMIINTRUPT            00007060   00000010  00000010  00000000  RWIX
+  XINTRUPT              00007070   00000010  00000010  00000000  RWIX
+  ADC                   00007100   00000080  00000050  00000030  RWIX
+  SPIB                  00007740   00000010  00000010  00000000  RWIX
+  SCIB                  00007750   00000010  00000010  00000000  RWIX
+  I2CA                  00007900   00000040  00000022  0000001e  RWIX
+  RAML2                 00008c00   00000400  00000000  00000400  RWIX
+  RAML3                 00009000   00001000  00000000  00001000  RWIX
+  RAML4                 0000a000   00005000  000047d2  0000082e  RWIX
+  RAML5                 0000f000   00001000  00000800  00000800  RWIX
+  RAML6                 00010000   00001000  00000402  00000bfe  RWIX
+  RAML7                 00011000   00001000  00000800  00000800  RWIX
+  RAML8                 00012000   00002000  00000800  00001800  RWIX
+  RAML9                 00014000   00001000  00000000  00001000  RWIX
+  USB_RAM               00040000   00000800  00000000  00000800  RWIX
+  PARTID                003d7e80   00000001  00000001  00000000  RWIX
+  CSM_PWL               003f7ff8   00000008  00000008  00000000  RWIX
+
+
+SECTION ALLOCATION MAP
+
+ output                                  attributes/
+section   page    origin      length       input sections
+--------  ----  ----------  ----------   ----------------
+.cinit     0    003f7464    0000025f     
+                  003f7464    00000135     RPMcalculation4.obj (.cinit)
+                  003f7599    00000047     RPM_Display.obj (.cinit)
+                  003f75e0    00000041     filterFIR.obj (.cinit:_fir_coefficient)
+                  003f7621    00000030     application.obj (.cinit)
+                  003f7651    00000020     RPM_ADXL.obj (.cinit)
+                  003f7671    0000000e     rts2800_fpu32.lib : exit.c.obj (.cinit)
+                  003f767f    0000000d     SCI.obj (.cinit)
+                  003f768c    0000000c     ECAP.obj (.cinit)
+                  003f7698    00000005     CPUTimer.obj (.cinit)
+                  003f769d    00000005     ECAP.obj (.cinit:_ECap2Val)
+                  003f76a2    00000005     rts2800_fpu32.lib : _lock.c.obj (.cinit:__lock)
+                  003f76a7    00000005                       : _lock.c.obj (.cinit:__unlock)
+                  003f76ac    00000005     button.obj (.cinit)
+                  003f76b1    00000004     Main.obj (.cinit)
+                  003f76b5    00000004     RPMcalculation4.obj (.cinit:_RPM)
+                  003f76b9    00000004     hd44780.obj (.cinit)
+                  003f76bd    00000004     rts2800_fpu32.lib : errno.c.obj (.cinit)
+                  003f76c1    00000002     --HOLE-- [fill = 0]
+
+.pinit     0    003f4000    00000000     UNINITIALIZED
+
+ramfuncs   0    003e8000    0000001f     RUN ADDR = 00008000
+                  003e8000    0000001b     F2806x_SysCtrl.obj (ramfuncs)
+                  003e801b    00000004     F2806x_usDelay.obj (ramfuncs)
+
+csm_rsvd   0    003f7f80    00000076     
+                  003f7f80    00000076     F2806x_CSMPasswords.obj (csm_rsvd)
+
+codestart 
+*          0    003f7ff6    00000002     
+                  003f7ff6    00000002     F2806x_CodeStartBranch.obj (codestart)
+
+csmpasswds 
+*          0    003f7ff8    00000008     
+                  003f7ff8    00000008     F2806x_CSMPasswords.obj (csmpasswds)
+
+.stack     1    00000050    00000200     UNINITIALIZED
+                  00000050    00000200     --HOLE--
+
+.econst    0    003f6d36    0000072e     
+                  003f6d36    00000400     RPMcalculation4.obj (.econst:_fftWindow)
+                  003f7136    00000189     RPM_Display.obj (.econst:.string)
+                  003f72bf    00000001     --HOLE-- [fill = 0]
+                  003f72c0    00000100     F2806x_PieVect.obj (.econst:_PieVectTableInit)
+                  003f73c0    00000091     SCI.obj (.econst:.string)
+                  003f7451    00000001     --HOLE-- [fill = 0]
+                  003f7452    00000008     RPMcalculation4.obj (.econst:_$P$T0$18)
+                  003f745a    00000004     RPM_Display.obj (.econst:_$P$T0$11)
+                  003f745e    00000002     ECAP.obj (.econst)
+                  003f7460    00000002     rts2800_fpu32.lib : s_ceilf.c.obj (.econst)
+                  003f7462    00000002                       : s_floorf.c.obj (.econst)
+
+DevEmuRegsFile 
+*          1    00000880    00000004     UNINITIALIZED
+                  00000880    00000004     F2806x_GlobalVariableDefs.obj (DevEmuRegsFile)
+
+SysPwrCtrlRegsFile 
+*          1    00000985    00000003     UNINITIALIZED
+                  00000985    00000003     F2806x_GlobalVariableDefs.obj (SysPwrCtrlRegsFile)
+
+FlashRegsFile 
+*          1    00000a80    00000008     UNINITIALIZED
+                  00000a80    00000008     F2806x_GlobalVariableDefs.obj (FlashRegsFile)
+
+CsmRegsFile 
+*          1    00000ae0    00000010     UNINITIALIZED
+                  00000ae0    00000010     F2806x_GlobalVariableDefs.obj (CsmRegsFile)
+
+AdcResultFile 
+*          1    00000b00    00000010     UNINITIALIZED
+                  00000b00    00000010     F2806x_GlobalVariableDefs.obj (AdcResultFile)
+
+CpuTimer0RegsFile 
+*          1    00000c00    00000008     UNINITIALIZED
+                  00000c00    00000008     F2806x_GlobalVariableDefs.obj (CpuTimer0RegsFile)
+
+CpuTimer1RegsFile 
+*          1    00000c08    00000008     UNINITIALIZED
+                  00000c08    00000008     F2806x_GlobalVariableDefs.obj (CpuTimer1RegsFile)
+
+CpuTimer2RegsFile 
+*          1    00000c10    00000008     UNINITIALIZED
+                  00000c10    00000008     F2806x_GlobalVariableDefs.obj (CpuTimer2RegsFile)
+
+PieCtrlRegsFile 
+*          1    00000ce0    0000001a     UNINITIALIZED
+                  00000ce0    0000001a     F2806x_GlobalVariableDefs.obj (PieCtrlRegsFile)
+
+DmaRegsFile 
+*          1    00001000    000000e0     UNINITIALIZED
+                  00001000    000000e0     F2806x_GlobalVariableDefs.obj (DmaRegsFile)
+
+Usb0RegsFile 
+*          1    00004000    00000454     UNINITIALIZED
+                  00004000    00000454     F2806x_GlobalVariableDefs.obj (Usb0RegsFile)
+
+McbspaRegsFile 
+*          1    00005000    00000024     UNINITIALIZED
+                  00005000    00000024     F2806x_GlobalVariableDefs.obj (McbspaRegsFile)
+
+ECanaMOTSRegsFile 
+*          1    00006080    00000040     UNINITIALIZED
+                  00006080    00000040     F2806x_GlobalVariableDefs.obj (ECanaMOTSRegsFile)
+
+ECanaMOTORegsFile 
+*          1    000060c0    00000040     UNINITIALIZED
+                  000060c0    00000040     F2806x_GlobalVariableDefs.obj (ECanaMOTORegsFile)
+
+Comp1RegsFile 
+*          1    00006400    00000014     UNINITIALIZED
+                  00006400    00000014     F2806x_GlobalVariableDefs.obj (Comp1RegsFile)
+
+Comp2RegsFile 
+*          1    00006420    00000014     UNINITIALIZED
+                  00006420    00000014     F2806x_GlobalVariableDefs.obj (Comp2RegsFile)
+
+Comp3RegsFile 
+*          1    00006440    00000014     UNINITIALIZED
+                  00006440    00000014     F2806x_GlobalVariableDefs.obj (Comp3RegsFile)
+
+EPwm1RegsFile 
+*          1    00006800    00000040     UNINITIALIZED
+                  00006800    00000040     F2806x_GlobalVariableDefs.obj (EPwm1RegsFile)
+
+EPwm2RegsFile 
+*          1    00006840    00000040     UNINITIALIZED
+                  00006840    00000040     F2806x_GlobalVariableDefs.obj (EPwm2RegsFile)
+
+EPwm3RegsFile 
+*          1    00006880    00000040     UNINITIALIZED
+                  00006880    00000040     F2806x_GlobalVariableDefs.obj (EPwm3RegsFile)
+
+EPwm4RegsFile 
+*          1    000068c0    00000040     UNINITIALIZED
+                  000068c0    00000040     F2806x_GlobalVariableDefs.obj (EPwm4RegsFile)
+
+EPwm5RegsFile 
+*          1    00006900    00000040     UNINITIALIZED
+                  00006900    00000040     F2806x_GlobalVariableDefs.obj (EPwm5RegsFile)
+
+EPwm6RegsFile 
+*          1    00006940    00000040     UNINITIALIZED
+                  00006940    00000040     F2806x_GlobalVariableDefs.obj (EPwm6RegsFile)
+
+EPwm7RegsFile 
+*          1    00006980    00000040     UNINITIALIZED
+                  00006980    00000040     F2806x_GlobalVariableDefs.obj (EPwm7RegsFile)
+
+EPwm8RegsFile 
+*          1    000069c0    00000040     UNINITIALIZED
+                  000069c0    00000040     F2806x_GlobalVariableDefs.obj (EPwm8RegsFile)
+
+HRCap1RegsFile 
+*          1    00006ac0    00000020     UNINITIALIZED
+                  00006ac0    00000020     F2806x_GlobalVariableDefs.obj (HRCap1RegsFile)
+
+HRCap2RegsFile 
+*          1    00006ae0    00000020     UNINITIALIZED
+                  00006ae0    00000020     F2806x_GlobalVariableDefs.obj (HRCap2RegsFile)
+
+HRCap3RegsFile 
+*          1    00006c80    00000020     UNINITIALIZED
+                  00006c80    00000020     F2806x_GlobalVariableDefs.obj (HRCap3RegsFile)
+
+HRCap4RegsFile 
+*          1    00006ca0    00000020     UNINITIALIZED
+                  00006ca0    00000020     F2806x_GlobalVariableDefs.obj (HRCap4RegsFile)
+
+SciaRegsFile 
+*          1    00007050    00000010     UNINITIALIZED
+                  00007050    00000010     F2806x_GlobalVariableDefs.obj (SciaRegsFile)
+
+NmiIntruptRegsFile 
+*          1    00007060    00000010     UNINITIALIZED
+                  00007060    00000010     F2806x_GlobalVariableDefs.obj (NmiIntruptRegsFile)
+
+XIntruptRegsFile 
+*          1    00007070    00000010     UNINITIALIZED
+                  00007070    00000010     F2806x_GlobalVariableDefs.obj (XIntruptRegsFile)
+
+AdcRegsFile 
+*          1    00007100    00000050     UNINITIALIZED
+                  00007100    00000050     F2806x_GlobalVariableDefs.obj (AdcRegsFile)
+
+RFFTdata1 
+*          1    0000f000    00000800     UNINITIALIZED
+                  0000f000    00000800     RPMcalculation4.obj (RFFTdata1)
+
+RFFTdata2 
+*          1    00010000    00000402     UNINITIALIZED
+                  00010000    00000402     RPMcalculation4.obj (RFFTdata2)
+
+RFFTdata3 
+*          1    00011000    00000800     UNINITIALIZED
+                  00011000    00000800     RPMcalculation4.obj (RFFTdata3)
+
+RFFTdata4 
+*          1    00012000    00000800     UNINITIALIZED
+                  00012000    00000800     RPMcalculation4.obj (RFFTdata4)
+
+.reset     0    003fffc0    00000002     DSECT
+                  003fffc0    00000002     rts2800_fpu32.lib : boot28.asm.obj (.reset)
+
+vectors    0    003fffc2    00000000     DSECT
+
+PieVectTableFile 
+*          1    00000d00    00000100     UNINITIALIZED
+                  00000d00    00000100     F2806x_GlobalVariableDefs.obj (PieVectTableFile)
+
+EmuKeyVar 
+*          1    00000d00    00000001     UNINITIALIZED
+                  00000d00    00000001     F2806x_GlobalVariableDefs.obj (EmuKeyVar)
+
+EmuBModeVar 
+*          1    00000d01    00000001     UNINITIALIZED
+                  00000d01    00000001     F2806x_GlobalVariableDefs.obj (EmuBModeVar)
+
+FlashCallbackVar 
+*          1    00000d02    00000002     UNINITIALIZED
+                  00000d02    00000002     F2806x_GlobalVariableDefs.obj (FlashCallbackVar)
+
+FlashScalingVar 
+*          1    00000d04    00000002     UNINITIALIZED
+                  00000d04    00000002     F2806x_GlobalVariableDefs.obj (FlashScalingVar)
+
+Cla1RegsFile 
+*          1    00001400    00000040     UNINITIALIZED
+                  00001400    00000040     F2806x_GlobalVariableDefs.obj (Cla1RegsFile)
+
+ECanaRegsFile 
+*          1    00006000    00000034     UNINITIALIZED
+                  00006000    00000034     F2806x_GlobalVariableDefs.obj (ECanaRegsFile)
+
+ECanaLAMRegsFile 
+*          1    00006040    00000040     UNINITIALIZED
+                  00006040    00000040     F2806x_GlobalVariableDefs.obj (ECanaLAMRegsFile)
+
+ECanaMboxesFile 
+*          1    00006100    00000100     UNINITIALIZED
+                  00006100    00000100     F2806x_GlobalVariableDefs.obj (ECanaMboxesFile)
+
+ECap1RegsFile 
+*          1    00006a00    00000020     UNINITIALIZED
+                  00006a00    00000020     F2806x_GlobalVariableDefs.obj (ECap1RegsFile)
+
+ECap2RegsFile 
+*          1    00006a20    00000020     UNINITIALIZED
+                  00006a20    00000020     F2806x_GlobalVariableDefs.obj (ECap2RegsFile)
+
+ECap3RegsFile 
+*          1    00006a40    00000020     UNINITIALIZED
+                  00006a40    00000020     F2806x_GlobalVariableDefs.obj (ECap3RegsFile)
+
+EQep1RegsFile 
+*          1    00006b00    00000022     UNINITIALIZED
+                  00006b00    00000022     F2806x_GlobalVariableDefs.obj (EQep1RegsFile)
+
+EQep2RegsFile 
+*          1    00006b40    00000022     UNINITIALIZED
+                  00006b40    00000022     F2806x_GlobalVariableDefs.obj (EQep2RegsFile)
+
+GpioCtrlRegsFile 
+*          1    00006f80    00000040     UNINITIALIZED
+                  00006f80    00000040     F2806x_GlobalVariableDefs.obj (GpioCtrlRegsFile)
+
+GpioDataRegsFile 
+*          1    00006fc0    00000020     UNINITIALIZED
+                  00006fc0    00000020     F2806x_GlobalVariableDefs.obj (GpioDataRegsFile)
+
+GpioIntRegsFile 
+*          1    00006fe0    00000020     UNINITIALIZED
+                  00006fe0    00000020     F2806x_GlobalVariableDefs.obj (GpioIntRegsFile)
+
+SysCtrlRegsFile 
+*          1    00007010    00000030     UNINITIALIZED
+                  00007010    00000030     F2806x_GlobalVariableDefs.obj (SysCtrlRegsFile)
+
+SpiaRegsFile 
+*          1    00007040    00000010     UNINITIALIZED
+                  00007040    00000010     F2806x_GlobalVariableDefs.obj (SpiaRegsFile)
+
+SpibRegsFile 
+*          1    00007740    00000010     UNINITIALIZED
+                  00007740    00000010     F2806x_GlobalVariableDefs.obj (SpibRegsFile)
+
+ScibRegsFile 
+*          1    00007750    00000010     UNINITIALIZED
+                  00007750    00000010     F2806x_GlobalVariableDefs.obj (ScibRegsFile)
+
+I2caRegsFile 
+*          1    00007900    00000022     UNINITIALIZED
+                  00007900    00000022     F2806x_GlobalVariableDefs.obj (I2caRegsFile)
+
+PartIdRegsFile 
+*          1    003d7e80    00000001     UNINITIALIZED
+                  003d7e80    00000001     F2806x_GlobalVariableDefs.obj (PartIdRegsFile)
+
+CsmPwlFile 
+*          1    003f7ff8    00000008     UNINITIALIZED
+                  003f7ff8    00000008     F2806x_GlobalVariableDefs.obj (CsmPwlFile)
+
+.text      0    003f4000    00002d35     
+                  003f4000    00000be7     RPMcalculation4.obj (.text)
+                  003f4be7    00000634     RPM_Display.obj (.text)
+                  003f521b    0000039b     F2806x_DefaultIsr.obj (.text:retain)
+                  003f55b6    00000381     SCI.obj (.text)
+                  003f5937    000001f2     pcf8574.obj (.text)
+                  003f5b29    00000190     F2806x_SysCtrl.obj (.text)
+                  003f5cb9    0000018c     i2cLib_FIFO_polling.obj (.text)
+                  003f5e45    0000013e     button.obj (.text)
+                  003f5f83    00000139     CPUTimer.obj (.text)
+                  003f60bc    0000011d     c28x_fpu_dsp_library.lib : RFFT_f32.obj (.text)
+                  003f61d9    00000119     adxl359.obj (.text)
+                  003f62f2    000000fe     RPM_ADXL.obj (.text)
+                  003f63f0    000000f8     filterFIR.obj (.text)
+                  003f64e8    000000db     Main.obj (.text)
+                  003f65c3    0000009a     ECAP.obj (.text)
+                  003f665d    00000088     rts2800_fpu32.lib : fs_div28.asm.obj (.text)
+                  003f66e5    0000006d     SPI.obj (.text)
+                  003f6752    0000006c     c28x_fpu_dsp_library.lib : RFFT_f32_sincostable.obj (.text)
+                  003f67be    0000006b     application.obj (.text)
+                  003f6829    00000066     CPUTimer.obj (.text:retain)
+                  003f688f    00000066     rts2800_fpu32.lib : s_sinf.c.obj (.text)
+                  003f68f5    00000063                       : s_cosf.c.obj (.text)
+                  003f6958    00000059                       : s_floorf.c.obj (.text)
+                  003f69b1    00000058                       : s_ceilf.c.obj (.text)
+                  003f6a09    00000056                       : boot28.asm.obj (.text)
+                  003f6a5f    0000004f     RingBuff.obj (.text)
+                  003f6aae    0000004c     F2806x_Spi.obj (.text)
+                  003f6afa    00000047     ECAP.obj (.text:retain)
+                  003f6b41    00000044     c28x_fpu_dsp_library.lib : RFFT_f32_mag.obj (.text)
+                  003f6b85    0000002a     rts2800_fpu32.lib : l_div28.asm.obj (.text)
+                  003f6baf    00000029                       : exit.c.obj (.text)
+                  003f6bd8    00000028     F2806x_PieCtrl.obj (.text)
+                  003f6c00    00000028     hd44780.obj (.text)
+                  003f6c28    00000027     rts2800_fpu32.lib : e_sqrtf.c.obj (.text)
+                  003f6c4f    00000026     F2806x_PieVect.obj (.text)
+                  003f6c75    00000001     rts2800_fpu32.lib : startup.c.obj (.text)
+                  003f6c76    00000025     RFFT_f32_win.obj (.text)
+                  003f6c9b    00000024     rts2800_fpu32.lib : cpy_tbl.c.obj (.text)
+                  003f6cbf    00000022                       : i_div28.asm.obj (.text)
+                  003f6ce1    0000001d                       : memcpy.c.obj (.text)
+                  003f6cfe    00000012                       : args_main.c.obj (.text)
+                  003f6d10    0000000b                       : u_div28.asm.obj (.text)
+                  003f6d1b    00000009                       : _lock.c.obj (.text)
+                  003f6d24    00000008     F2806x_CodeStartBranch.obj (.text)
+                  003f6d2c    00000007     rts2800_fpu32.lib : memset.c.obj (.text)
+                  003f6d33    00000002                       : pre_init.c.obj (.text)
+
+.ebss.1    1    0000a000    0000473d     UNINITIALIZED
+                  0000a000    00000800     RPMcalculation4.obj (.ebss:_RFFTinBuff)
+                  0000a800    00000800     filterFIR.obj (.ebss:_firBuffer)
+                  0000b000    00000800     Main.obj (.ebss:_test_inputX)
+                  0000b800    00000800     Main.obj (.ebss:_test_inputY)
+                  0000c000    00000800     Main.obj (.ebss:_test_inputZ)
+                  0000c800    00000400     RPMcalculation4.obj (.ebss:_CombinedMag)
+                  0000cc00    00000400     RPMcalculation4.obj (.ebss:_MagX)
+                  0000d000    00000400     RPMcalculation4.obj (.ebss:_MagY)
+                  0000d400    00000400     RPMcalculation4.obj (.ebss:_MagZ)
+                  0000d800    00000400     RPMcalculation4.obj (.ebss:_RFFTmagAccum)
+                  0000dc00    00000400     RPMcalculation4.obj (.ebss:_prevMag$14)
+                  0000e000    00000400     RPMcalculation4.obj (.ebss:_sampleDiff)
+                  0000e400    000000c8     ECAP.obj (.ebss:_ECap2Val)
+                  0000e4c8    00000034     Main.obj (.ebss)
+                  0000e4fc    00000004     SCI.obj (.ebss)
+                  0000e500    000000b4     RPMcalculation4.obj (.ebss)
+                  0000e5b4    0000000c     button.obj (.ebss)
+                  0000e5c0    00000040     RPM_Display.obj (.ebss:_RxMsgBuffer)
+                  0000e600    00000040     RPM_Display.obj (.ebss:_TxMsgBuffer)
+                  0000e640    0000003e     filterFIR.obj (.ebss:_fir_coefficient)
+                  0000e67e    00000002     hd44780.obj (.ebss:_ControlAddr)
+                  0000e680    0000003c     Main.obj (.ebss:_firBufX)
+                  0000e6bc    00000003     ECAP.obj (.ebss)
+                  0000e6bf    00000001     i2cLib_FIFO_polling.obj (.ebss)
+                  0000e6c0    0000003c     Main.obj (.ebss:_firBufY)
+                  0000e6fc    00000002     rts2800_fpu32.lib : _lock.c.obj (.ebss:__lock)
+                  0000e6fe    00000002                       : _lock.c.obj (.ebss:__unlock)
+                  0000e700    0000003c     Main.obj (.ebss:_firBufZ)
+                  0000e73c    00000001     rts2800_fpu32.lib : errno.c.obj (.ebss)
+
+.ebss.2    1    0000e740    0000003e     UNINITIALIZED
+                  0000e740    00000032     CPUTimer.obj (.ebss)
+                  0000e772    0000000c     hd44780.obj (.ebss)
+
+.ebss.3    1    0000e780    00000057     UNINITIALIZED
+                  0000e780    00000024     RPM_ADXL.obj (.ebss)
+                  0000e7a4    00000016     RPM_Display.obj (.ebss)
+                  0000e7ba    00000006     rts2800_fpu32.lib : exit.c.obj (.ebss)
+                  0000e7c0    00000012     application.obj (.ebss)
+                  0000e7d2    00000005     RPMcalculation4.obj (.ebss:_RPM)
+
+MODULE SUMMARY
+
+       Module                          code    initialized data   uninitialized data
+       ------                          ----    ----------------   ------------------
+    .\
+       Main.obj                        219     4                  6376              
+       F2806x_GlobalVariableDefs.obj   0       0                  3550              
+       F2806x_DefaultIsr.obj           923     0                  0                 
+       F2806x_SysCtrl.obj              454     0                  0                 
+       F2806x_PieVect.obj              38      256                0                 
+       F2806x_CSMPasswords.obj         0       126                0                 
+       F2806x_Spi.obj                  76      0                  0                 
+       F2806x_PieCtrl.obj              40      0                  0                 
+       F2806x_CodeStartBranch.obj      10      0                  0                 
+       F2806x_usDelay.obj              8       0                  0                 
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          1768    386                9926              
+                                                                                    
+    .\AMS_Drivers\Application\
+       application.obj                 107     48                 18                
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          107     48                 18                
+                                                                                    
+    .\AMS_Drivers\RpmADXL\
+       RPM_ADXL.obj                    254     32                 36                
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          254     32                 36                
+                                                                                    
+    .\AMS_Drivers\RpmCALC\
+       RPMcalculation4.obj             3047    1345               16571             
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          3047    1345               16571             
+                                                                                    
+    .\AMS_Drivers\RpmDisplay\
+       RPM_Display.obj                 1588    468                150               
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          1588    468                150               
+                                                                                    
+    .\Devices\ADXL359\
+       adxl359.obj                     281     0                  0                 
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          281     0                  0                 
+                                                                                    
+    .\Devices\HD44780\
+       hd44780.obj                     40      4                  14                
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          40      4                  14                
+                                                                                    
+    .\Devices\PCF8574\
+       pcf8574.obj                     498     0                  0                 
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          498     0                  0                 
+                                                                                    
+    .\Devices\PushButton\
+       button.obj                      318     5                  12                
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          318     5                  12                
+                                                                                    
+    .\Drivers\CPU TIMER\
+       CPUTimer.obj                    415     5                  50                
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          415     5                  50                
+                                                                                    
+    .\Drivers\ECAP\
+       ECAP.obj                        225     19                 203               
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          225     19                 203               
+                                                                                    
+    .\Drivers\FILTER\
+       filterFIR.obj                   248     65                 2110              
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          248     65                 2110              
+                                                                                    
+    .\Drivers\I2C\
+       i2cLib_FIFO_polling.obj         396     0                  1                 
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          396     0                  1                 
+                                                                                    
+    .\Drivers\RingBuffer\
+       RingBuff.obj                    79      0                  0                 
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          79      0                  0                 
+                                                                                    
+    .\Drivers\SCI\
+       SCI.obj                         897     158                4                 
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          897     158                4                 
+                                                                                    
+    .\Drivers\SPI\
+       SPI.obj                         109     0                  0                 
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          109     0                  0                 
+                                                                                    
+    .\Drivers\fpu32\
+       RFFT_f32_win.obj                37      0                  0                 
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          37      0                  0                 
+                                                                                    
+    ../c28x_fpu_dsp_library.lib
+       RFFT_f32.obj                    285     0                  0                 
+       RFFT_f32_sincostable.obj        108     0                  0                 
+       RFFT_f32_mag.obj                68      0                  0                 
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          461     0                  0                 
+                                                                                    
+    C:/ti/ccs1271/ccs/tools/compiler/ti-cgt-c2000_22.6.1.LTS/lib/rts2800_fpu32.lib
+       fs_div28.asm.obj                136     0                  0                 
+       s_sinf.c.obj                    102     0                  0                 
+       s_cosf.c.obj                    99      0                  0                 
+       s_floorf.c.obj                  89      2                  0                 
+       s_ceilf.c.obj                   88      2                  0                 
+       boot28.asm.obj                  86      0                  0                 
+       exit.c.obj                      41      14                 6                 
+       l_div28.asm.obj                 42      0                  0                 
+       e_sqrtf.c.obj                   39      0                  0                 
+       cpy_tbl.c.obj                   36      0                  0                 
+       i_div28.asm.obj                 34      0                  0                 
+       memcpy.c.obj                    29      0                  0                 
+       _lock.c.obj                     9       10                 4                 
+       args_main.c.obj                 18      0                  0                 
+       u_div28.asm.obj                 11      0                  0                 
+       memset.c.obj                    7       0                  0                 
+       errno.c.obj                     0       4                  1                 
+       pre_init.c.obj                  2       0                  0                 
+       startup.c.obj                   1       0                  0                 
+    +--+-------------------------------+-------+------------------+--------------------+
+       Total:                          869     32                 11                
+                                                                                    
+       Stack:                          0       0                  512               
+    +--+-------------------------------+-------+------------------+--------------------+
+       Grand Total:                    11637   2567               29618             
+
+
+GLOBAL DATA SYMBOLS: SORTED BY DATA PAGE
+
+address     data page           name
+--------    ----------------    ----
+00000050       1 (00000040)     __stack
+
+00000880      22 (00000880)     _DevEmuRegs
+
+00000985      26 (00000980)     _SysPwrCtrlRegs
+
+00000a80      2a (00000a80)     _FlashRegs
+
+00000ae0      2b (00000ac0)     _CsmRegs
+
+00000b00      2c (00000b00)     _AdcResult
+
+00000c00      30 (00000c00)     _CpuTimer0Regs
+00000c08      30 (00000c00)     _CpuTimer1Regs
+00000c10      30 (00000c00)     _CpuTimer2Regs
+
+00000ce0      33 (00000cc0)     _PieCtrlRegs
+
+00000d00      34 (00000d00)     _EmuKey
+00000d00      34 (00000d00)     _PieVectTable
+00000d01      34 (00000d00)     _EmuBMode
+00000d02      34 (00000d00)     _Flash_CallbackPtr
+00000d04      34 (00000d00)     _Flash_CPUScaleFactor
+
+00001000      40 (00001000)     _DmaRegs
+
+00001400      50 (00001400)     _Cla1Regs
+
+00004000     100 (00004000)     _Usb0Regs
+
+00005000     140 (00005000)     _McbspaRegs
+
+00006000     180 (00006000)     _ECanaRegs
+
+00006040     181 (00006040)     _ECanaLAMRegs
+
+00006080     182 (00006080)     _ECanaMOTSRegs
+
+000060c0     183 (000060c0)     _ECanaMOTORegs
+
+00006100     184 (00006100)     _ECanaMboxes
+
+00006400     190 (00006400)     _Comp1Regs
+00006420     190 (00006400)     _Comp2Regs
+
+00006440     191 (00006440)     _Comp3Regs
+
+00006800     1a0 (00006800)     _EPwm1Regs
+
+00006840     1a1 (00006840)     _EPwm2Regs
+
+00006880     1a2 (00006880)     _EPwm3Regs
+
+000068c0     1a3 (000068c0)     _EPwm4Regs
+
+00006900     1a4 (00006900)     _EPwm5Regs
+
+00006940     1a5 (00006940)     _EPwm6Regs
+
+00006980     1a6 (00006980)     _EPwm7Regs
+
+000069c0     1a7 (000069c0)     _EPwm8Regs
+
+00006a00     1a8 (00006a00)     _ECap1Regs
+00006a20     1a8 (00006a00)     _ECap2Regs
+
+00006a40     1a9 (00006a40)     _ECap3Regs
+
+00006ac0     1ab (00006ac0)     _HRCap1Regs
+00006ae0     1ab (00006ac0)     _HRCap2Regs
+
+00006b00     1ac (00006b00)     _EQep1Regs
+
+00006b40     1ad (00006b40)     _EQep2Regs
+
+00006c80     1b2 (00006c80)     _HRCap3Regs
+00006ca0     1b2 (00006c80)     _HRCap4Regs
+
+00006f80     1be (00006f80)     _GpioCtrlRegs
+
+00006fc0     1bf (00006fc0)     _GpioDataRegs
+00006fe0     1bf (00006fc0)     _GpioIntRegs
+
+00007010     1c0 (00007000)     _SysCtrlRegs
+
+00007040     1c1 (00007040)     _SpiaRegs
+00007050     1c1 (00007040)     _SciaRegs
+00007060     1c1 (00007040)     _NmiIntruptRegs
+00007070     1c1 (00007040)     _XIntruptRegs
+
+00007100     1c4 (00007100)     _AdcRegs
+
+00007740     1dd (00007740)     _SpibRegs
+00007750     1dd (00007740)     _ScibRegs
+
+00007900     1e4 (00007900)     _I2caRegs
+
+0000a000     280 (0000a000)     _RFFTinBuff
+
+0000a800     2a0 (0000a800)     _firBuffer
+
+0000b000     2c0 (0000b000)     _test_inputX
+
+0000b800     2e0 (0000b800)     _test_inputY
+
+0000c000     300 (0000c000)     _test_inputZ
+
+0000c800     320 (0000c800)     _CombinedMag
+
+0000cc00     330 (0000cc00)     _MagX
+
+0000d000     340 (0000d000)     _MagY
+
+0000d400     350 (0000d400)     _MagZ
+
+0000e000     380 (0000e000)     _sampleDiff
+
+0000e400     390 (0000e400)     _ECap2Val
+
+0000e4c8     393 (0000e4c0)     _Sensor_count
+0000e4ca     393 (0000e4c0)     _hpfX
+0000e4d0     393 (0000e4c0)     _hpfY
+0000e4d6     393 (0000e4c0)     _hpfZ
+0000e4dc     393 (0000e4c0)     _lowPassFilter
+0000e4e4     393 (0000e4c0)     _lpfX
+0000e4ec     393 (0000e4c0)     _lpfY
+0000e4f4     393 (0000e4c0)     _lpfZ
+0000e4fc     393 (0000e4c0)     _g_log_enable
+0000e4fd     393 (0000e4c0)     _Temp
+
+0000e500     394 (0000e500)     _RPM_2wheel
+0000e501     394 (0000e500)     _finalOutput
+0000e502     394 (0000e500)     _peakIndex
+0000e503     394 (0000e500)     _Mode
+0000e504     394 (0000e500)     _FirstRPM
+0000e505     394 (0000e500)     _RPM_4wheel_X
+0000e506     394 (0000e500)     _RPM_4wheel_Y
+0000e507     394 (0000e500)     _RPM_4wheel_Z
+0000e508     394 (0000e500)     _min_init_rpm
+0000e509     394 (0000e500)     _max_init_rpm
+0000e50a     394 (0000e500)     _min_k_crank_pred
+0000e50b     394 (0000e500)     _max_k_crank_pred
+0000e50e     394 (0000e500)     _MountingAxis
+0000e510     394 (0000e500)     _axis
+0000e516     394 (0000e500)     _smoothedRPM
+0000e518     394 (0000e500)     _hnd_rfft
+0000e51a     394 (0000e500)     _maxMagnitudeX
+0000e51c     394 (0000e500)     _maxMagnitudeY
+0000e51e     394 (0000e500)     _maxMagnitudeZ
+0000e520     394 (0000e500)     _TotalFftTime
+0000e524     394 (0000e500)     _CountOfTimperiod
+0000e526     394 (0000e500)     _Noise_Floor
+0000e528     394 (0000e500)     _k_crank
+0000e52a     394 (0000e500)     _f_crank
+0000e52c     394 (0000e500)     _rpm_crank
+0000e52e     394 (0000e500)     _smooth_rpm_crank
+0000e530     394 (0000e500)     _smooth_k_crank
+0000e532     394 (0000e500)     _PrevCrank
+0000e534     394 (0000e500)     _Proc_crank
+0000e536     394 (0000e500)     _energyX
+0000e538     394 (0000e500)     _energyY
+0000e53a     394 (0000e500)     _energyZ
+0000e53c     394 (0000e500)     _max_w
+0000e53e     394 (0000e500)     _B1max
+
+0000e540     395 (0000e540)     _B15max
+0000e542     395 (0000e540)     _B2max
+0000e544     395 (0000e540)     _B05max
+0000e546     395 (0000e540)     _B066max
+0000e548     395 (0000e540)     _B3max
+0000e54a     395 (0000e540)     _k_refined
+0000e54c     395 (0000e540)     _k15_refined
+0000e54e     395 (0000e540)     _k2_refined
+0000e550     395 (0000e540)     _k1_refined
+0000e552     395 (0000e540)     _dist
+0000e554     395 (0000e540)     _k3_refined
+0000e56c     395 (0000e540)     _RPM_Filter
+0000e572     395 (0000e540)     _B1
+
+0000e580     396 (0000e580)     _B15
+0000e588     396 (0000e580)     _B05
+0000e590     396 (0000e580)     _B066
+0000e598     396 (0000e580)     _B2
+0000e5a0     396 (0000e580)     _B3
+0000e5a8     396 (0000e580)     _rfft
+0000e5b4     396 (0000e580)     _pButton
+0000e5b6     396 (0000e580)     _Button
+
+0000e5c0     397 (0000e5c0)     _RxMsgBuffer
+
+0000e600     398 (0000e600)     _TxMsgBuffer
+
+0000e640     399 (0000e640)     _fir_coefficient
+0000e67e     399 (0000e640)     _ControlAddr
+
+0000e680     39a (0000e680)     _firBufX
+0000e6bc     39a (0000e680)     _count
+0000e6bd     39a (0000e680)     _count2
+0000e6be     39a (0000e680)     _count3
+0000e6bf     39a (0000e680)     _timeoutCheck
+
+0000e6c0     39b (0000e6c0)     _firBufY
+0000e6fc     39b (0000e6c0)     __lock
+0000e6fe     39b (0000e6c0)     __unlock
+
+0000e700     39c (0000e700)     _firBufZ
+0000e73c     39c (0000e700)     _errno
+
+0000e740     39d (0000e740)     _g_msTicks
+0000e742     39d (0000e740)     _CpuTimer0
+0000e74a     39d (0000e740)     _CpuTimer1
+0000e752     39d (0000e740)     _CpuTimer2
+0000e75a     39d (0000e740)     _ttlPulseTimer
+0000e762     39d (0000e740)     _rpmInitTimer
+0000e76a     39d (0000e740)     _rpmCountdownTo0
+0000e772     39d (0000e740)     __twi_error_stat
+0000e773     39d (0000e740)     _status
+0000e774     39d (0000e740)     _LCD
+
+0000e780     39e (0000e780)     _x_data_3
+0000e781     39e (0000e780)     _y_data_3
+0000e782     39e (0000e780)     _z_data_3
+0000e784     39e (0000e780)     _Xaxis
+0000e786     39e (0000e780)     _Yaxis
+0000e788     39e (0000e780)     _Zaxis
+0000e78a     39e (0000e780)     _temperature
+0000e78c     39e (0000e780)     _ADXL_ringBuffer_X
+0000e794     39e (0000e780)     _ADXL_ringBuffer_Y
+0000e79c     39e (0000e780)     _ADXL_ringBuffer_Z
+0000e7a4     39e (0000e780)     _WARNING_TEMP
+0000e7a5     39e (0000e780)     _OVERHEAT_TEMP
+0000e7a6     39e (0000e780)     _RPM_CALC_FLAG
+0000e7a7     39e (0000e780)     _DISPLAY_RESET_FLAG
+0000e7a8     39e (0000e780)     _presentState
+0000e7a9     39e (0000e780)     _RPM_INIT_FLAG
+0000e7aa     39e (0000e780)     _addr
+0000e7ba     39e (0000e780)     ___TI_enable_exit_profile_output
+0000e7bc     39e (0000e780)     ___TI_cleanup_ptr
+0000e7be     39e (0000e780)     ___TI_dtors_ptr
+
+0000e7c0     39f (0000e7c0)     _RPM_4wheel
+0000e7c1     39f (0000e7c0)     _DISPLAY_TASK_DELAY
+0000e7c2     39f (0000e7c0)     _CALCTIME
+0000e7c4     39f (0000e7c0)     _STATESELECTTIME
+0000e7c6     39f (0000e7c0)     _RESETTIME
+0000e7c8     39f (0000e7c0)     _DISPLAYTIME
+0000e7d2     39f (0000e7c0)     _RPM
+
+0000f000     3c0 (0000f000)     _RFFTin1Buff
+
+00010000     400 (00010000)     _RFFTmagBuff
+
+00011000     440 (00011000)     _RFFToutBuff
+
+00012000     480 (00012000)     _RFFTF32Coef
+
+003d7e80    f5fa (003d7e80)     _PartIdRegs
+
+003f6d36    fdb4 (003f6d00)     _fftWindow
+
+003f72c0    fdcb (003f72c0)     _PieVectTableInit
+
+003f745e    fdd1 (003f7440)     _RPMtoFrequency
+
+003f7ff8    fdff (003f7fc0)     _CsmPwl
+
+
+GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name 
+
+page  address   name                                  
+----  -------   ----                                  
+abs   ffffffff  .text                                 
+0     003f6baf  C$$EXIT                               
+0     003f665d  FS$$DIV                               
+0     003f6cbf  I$$DIV                                
+0     003f6cd0  I$$MOD                                
+0     003f6b85  L$$DIV                                
+0     003f6b94  L$$MOD                                
+0     003f6d10  U$$DIV                                
+0     003f6d15  U$$MOD                                
+0     003f6ba2  UL$$DIV                               
+0     003f6ba9  UL$$MOD                               
+0     003f52d9  _ADCINT1_ISR                          
+0     003f52e3  _ADCINT2_ISR                          
+0     003f54eb  _ADCINT3_ISR                          
+0     003f54f5  _ADCINT4_ISR                          
+0     003f54ff  _ADCINT5_ISR                          
+0     003f5509  _ADCINT6_ISR                          
+0     003f5513  _ADCINT7_ISR                          
+0     003f551d  _ADCINT8_ISR                          
+0     003f5301  _ADCINT9_ISR                          
+0     003f62de  _ADXL359_AccDataConv                  
+0     003f62cf  _ADXL359_Standby                      
+0     003f62c5  _ADXL359_Startup                      
+0     003f61e2  _ADXL359_readRegister                 
+0     003f6217  _ADXL359_readXYZ                      
+0     003f62aa  _ADXL359_setupFilter_2wheel           
+0     003f629c  _ADXL359_setupFilter_4wheel           
+0     003f62b7  _ADXL359_setupRange                   
+0     003f61f6  _ADXL359_writeRegister                
+1     0000e78c  _ADXL_ringBuffer_X                    
+1     0000e794  _ADXL_ringBuffer_Y                    
+1     0000e79c  _ADXL_ringBuffer_Z                    
+0     003f49e9  _AccumulateFFTMag                     
+1     00007100  _AdcRegs                              
+1     00000b00  _AdcResult                            
+0     003f637f  _AdxlBufferInit                       
+0     003f638a  _AdxlBufferReset                      
+0     003f6390  _AdxlBufferTick                       
+0     003f634b  _AdxlInit                             
+0     003f6523  _ApplicationInitialize                
+0     003f63c7  _AxisSelection                        
+1     0000e588  _B05                                  
+1     0000e544  _B05max                               
+1     0000e590  _B066                                 
+1     0000e546  _B066max                              
+1     0000e572  _B1                                   
+1     0000e580  _B15                                  
+1     0000e540  _B15max                               
+1     0000e53e  _B1max                                
+1     0000e598  _B2                                   
+1     0000e542  _B2max                                
+1     0000e5a0  _B3                                   
+1     0000e548  _B3max                                
+1     0000e5b6  _Button                               
+0     003f5ec3  _ButtonPressStateMachine              
+0     003f5f3d  _ButtonSubState                       
+0     003f5f68  _ButtonSubState2                      
+1     0000e7c2  _CALCTIME                             
+0     003f5527  _CLA1_INT1_ISR                        
+0     003f5531  _CLA1_INT2_ISR                        
+0     003f553b  _CLA1_INT3_ISR                        
+0     003f5545  _CLA1_INT4_ISR                        
+0     003f554f  _CLA1_INT5_ISR                        
+0     003f5559  _CLA1_INT6_ISR                        
+0     003f5563  _CLA1_INT7_ISR                        
+0     003f556d  _CLA1_INT8_ISR                        
+0     003f4055  _CalculationButtonStateMachine        
+0     003f5dff  _CheckBusStatus                       
+1     00001400  _Cla1Regs                             
+1     0000c800  _CombinedMag                          
+1     00006400  _Comp1Regs                            
+1     00006420  _Comp2Regs                            
+1     00006440  _Comp3Regs                            
+0     003f503c  _CompareData                          
+0     003f5fc4  _ConfigCpuTimer                       
+0     003f5fff  _ConfigCpuTimer_Dint                  
+1     0000e67e  _ControlAddr                          
+1     0000e524  _CountOfTimperiod                     
+1     0000e742  _CpuTimer0                            
+1     00000c00  _CpuTimer0Regs                        
+1     0000e74a  _CpuTimer1                            
+1     00000c08  _CpuTimer1Regs                        
+1     0000e752  _CpuTimer2                            
+1     00000c10  _CpuTimer2Regs                        
+1     003f7ff8  _CsmPwl                               
+1     00000ae0  _CsmRegs                              
+0     003f5c2d  _CsmUnlock                            
+0     003f522f  _DATALOG_ISR                          
+0     003f545f  _DINTCH1_ISR                          
+0     003f5469  _DINTCH2_ISR                          
+0     003f5473  _DINTCH3_ISR                          
+0     003f547d  _DINTCH4_ISR                          
+0     003f5487  _DINTCH5_ISR                          
+0     003f5491  _DINTCH6_ISR                          
+1     0000e7c8  _DISPLAYTIME                          
+1     0000e7a7  _DISPLAY_RESET_FLAG                   
+1     0000e7c1  _DISPLAY_TASK_DELAY                   
+0     0000801b  _DSP28x_usDelay                       
+0     003f645c  _DesignBandpassFilterCoeff            
+1     00000880  _DevEmuRegs                           
+0     003f5b4d  _DisableDog                           
+0     003f4be7  _DisplayButtonStateMachine            
+0     003f5124  _DisplayClampOrSensor                 
+0     003f516e  _DisplayCylinder                      
+0     003f5056  _DisplayError                         
+0     003f520d  _DisplayRefresh                       
+0     003f50a4  _DisplayRegValue                      
+1     00001000  _DmaRegs                              
+0     003f54d7  _ECAN0INTA_ISR                        
+0     003f54e1  _ECAN1INTA_ISR                        
+0     003f53bf  _ECAP1_INT_ISR                        
+0     003f53c9  _ECAP2_INT_ISR                        
+0     003f53d3  _ECAP3_INT_ISR                        
+1     00006040  _ECanaLAMRegs                         
+1     000060c0  _ECanaMOTORegs                        
+1     00006080  _ECanaMOTSRegs                        
+1     00006100  _ECanaMboxes                          
+1     00006000  _ECanaRegs                            
+1     00006a00  _ECap1Regs                            
+1     00006a20  _ECap2Regs                            
+1     0000e400  _ECap2Val                             
+1     00006a40  _ECap3Regs                            
+0     003f6626  _ECaptureAPWMInit                     
+0     003f65dd  _ECaptureInit                         
+0     003f5595  _EMPTY_ISR                            
+0     003f5243  _EMUINT_ISR                           
+0     003f536f  _EPWM1_INT_ISR                        
+0     003f531f  _EPWM1_TZINT_ISR                      
+0     003f5379  _EPWM2_INT_ISR                        
+0     003f5329  _EPWM2_TZINT_ISR                      
+0     003f5383  _EPWM3_INT_ISR                        
+0     003f5333  _EPWM3_TZINT_ISR                      
+0     003f538d  _EPWM4_INT_ISR                        
+0     003f533d  _EPWM4_TZINT_ISR                      
+0     003f5397  _EPWM5_INT_ISR                        
+0     003f5347  _EPWM5_TZINT_ISR                      
+0     003f53a1  _EPWM6_INT_ISR                        
+0     003f5351  _EPWM6_TZINT_ISR                      
+0     003f53ab  _EPWM7_INT_ISR                        
+0     003f535b  _EPWM7_TZINT_ISR                      
+0     003f53b5  _EPWM8_INT_ISR                        
+0     003f5365  _EPWM8_TZINT_ISR                      
+1     00006800  _EPwm1Regs                            
+1     00006840  _EPwm2Regs                            
+1     00006880  _EPwm3Regs                            
+1     000068c0  _EPwm4Regs                            
+1     00006900  _EPwm5Regs                            
+1     00006940  _EPwm6Regs                            
+1     00006980  _EPwm7Regs                            
+1     000069c0  _EPwm8Regs                            
+0     003f53f1  _EQEP1_INT_ISR                        
+0     003f53fb  _EQEP2_INT_ISR                        
+1     00006b00  _EQep1Regs                            
+1     00006b40  _EQep2Regs                            
+1     00000d01  _EmuBMode                             
+1     00000d00  _EmuKey                               
+0     003f6bf7  _EnableInterrupts                     
+0     003f49bc  _EstimateNoiseFloor                   
+0     003f5ca3  _ExtOscSel                            
+0     003f63f0  _FIRFilterInit                        
+0     003f6416  _FIRFilterUpdate                      
+1     0000e504  _FirstRPM                             
+1     00000a80  _FlashRegs                            
+1     00000d04  _Flash_CPUScaleFactor                 
+1     00000d02  _Flash_CallbackPtr                    
+0     003f416b  _FpuFftTick                           
+0     003f4363  _FpuFftTick_3Cyl                      
+0     003f47db  _GetCrankPeak                         
+1     00006f80  _GpioCtrlRegs                         
+1     00006fc0  _GpioDataRegs                         
+1     00006fe0  _GpioIntRegs                          
+0     003f59bd  _HD44780PCF8574PositionXY             
+0     003f59ef  _HD44780_PCF8574_CursorOff            
+0     003f59e8  _HD44780_PCF8574_CursorOn             
+0     003f65b4  _HPF_Init                             
+0     003f4035  _HPF_Update                           
+0     003f53dd  _HRCAP1_INT_ISR                       
+0     003f53e7  _HRCAP2_INT_ISR                       
+0     003f5405  _HRCAP3_INT_ISR                       
+0     003f540f  _HRCAP4_INT_ISR                       
+1     00006ac0  _HRCap1Regs                           
+1     00006ae0  _HRCap2Regs                           
+1     00006c80  _HRCap3Regs                           
+1     00006ca0  _HRCap4Regs                           
+0     003f5e13  _HandleNACK                           
+0     003f5e25  _HandleNACKandTimeout                 
+0     003f59a6  _Hd44780Pcf8574CheckBF                
+0     003f59f6  _Hd44780Pcf8574CursorBlink            
+0     003f59da  _Hd44780Pcf8574DisplayClear           
+0     003f59e1  _Hd44780Pcf8574DisplayOn              
+0     003f59fd  _Hd44780Pcf8574DrawChar               
+0     003f5aa4  _Hd44780Pcf8574DrawFloat              
+0     003f5a07  _Hd44780Pcf8574DrawString             
+0     003f5a19  _Hd44780Pcf8574DrawValue              
+0     003f5937  _Hd44780Pcf8574Init                   
+0     003f5981  _Hd44780Pcf8574Send4bitsM4bI          
+0     003f598a  _Hd44780Pcf8574Send8bitsM4bI          
+0     003f59b5  _Hd44780Pcf8574SendData               
+0     003f59aa  _Hd44780Pcf8574SendInstruction        
+0     003f5a74  _Hd44780Pcf8574Shift                  
+0     003f596e  _Hd44780Pcf8574ePulse                 
+0     003f5cd1  _I2CAInit                             
+0     003f549b  _I2CINT1A_ISR                         
+0     003f54a5  _I2CINT2A_ISR                         
+0     003f5d11  _I2CMasterWrite                       
+0     003f5cdd  _I2CTxSlaveAddressControlBytes        
+0     003f5d57  _I2MasterRead                         
+1     00007900  _I2caRegs                             
+0     003f5257  _ILLEGAL_ISR                          
+0     003f521b  _INT13_ISR                            
+0     003f5225  _INT14_ISR                            
+0     003f5e53  _InitButton                           
+0     003f5f83  _InitCpuTimers                        
+0     003f65c3  _InitECap1Gpio                        
+0     003f65cf  _InitECap2Gpio                        
+0     00008000  _InitFlash                            
+0     003f5e45  _InitGpioButton                       
+0     003f5cb9  _InitI2CGpio                          
+0     003f5bd7  _InitPeripheralClocks                 
+0     003f6bd8  _InitPieCtrl                          
+0     003f6c4f  _InitPieVectTable                     
+0     003f5b55  _InitPll                              
+0     003f5ba9  _InitPll2                             
+0     003f55c5  _InitSci                              
+0     003f55c6  _InitSciGpio                          
+0     003f6aae  _InitSpi                              
+0     003f6aaf  _InitSpiGpio                          
+0     003f6ab4  _InitSpiaGpio                         
+0     003f6ae2  _InitSpibGpio                         
+0     003f5b29  _InitSysCtrl                          
+0     003f5c5e  _IntOsc1Sel                           
+0     003f5c6e  _IntOsc2Sel                           
+0     003f4b87  _JumpFilter_Update                    
+1     0000e774  _LCD                                  
+0     003f558b  _LUF_ISR                              
+0     003f5581  _LVF_ISR                              
+0     003f544b  _MRINTA_ISR                           
+0     003f5455  _MXINTA_ISR                           
+1     0000cc00  _MagX                                 
+1     0000d000  _MagY                                 
+1     0000d400  _MagZ                                 
+0     003f650e  _MainInit                             
+1     00005000  _McbspaRegs                           
+1     0000e503  _Mode                                 
+1     0000e50e  _MountingAxis                         
+0     003f524d  _NMI_ISR                              
+1     00007060  _NmiIntruptRegs                       
+1     0000e526  _Noise_Floor                          
+1     0000e7a5  _OVERHEAT_TEMP                        
+0     003f55a2  _PIE_RESERVED                         
+1     003d7e80  _PartIdRegs                           
+1     00000ce0  _PieCtrlRegs                          
+1     00000d00  _PieVectTable                         
+0     003f72c0  _PieVectTableInit                     
+1     0000e532  _PrevCrank                            
+1     0000e534  _Proc_crank                           
+0     003f40d7  _ProcessAxis                          
+1     0000e7c6  _RESETTIME                            
+1     00012000  _RFFTF32Coef                          
+0     003f4b6d  _RFFT_TwiddleInitOnce                 
+0     003f60bc  _RFFT_f32                             
+0     003f6b41  _RFFT_f32_mag                         
+0     003f6752  _RFFT_f32_sincostable                 
+0     003f6c76  _RFFT_f32_win                         
+1     0000f000  _RFFTin1Buff                          
+1     0000a000  _RFFTinBuff                           
+1     00010000  _RFFTmagBuff                          
+1     00011000  _RFFToutBuff                          
+1     0000e7d2  _RPM                                  
+1     0000e500  _RPM_2wheel                           
+1     0000e7c0  _RPM_4wheel                           
+1     0000e505  _RPM_4wheel_X                         
+1     0000e506  _RPM_4wheel_Y                         
+1     0000e507  _RPM_4wheel_Z                         
+1     0000e7a6  _RPM_CALC_FLAG                        
+1     0000e56c  _RPM_Filter                           
+1     0000e7a9  _RPM_INIT_FLAG                        
+0     003f745e  _RPMtoFrequency                       
+0     003f5239  _RTOSINT_ISR                          
+0     003e801f  _RamfuncsLoadEnd                      
+abs   0000001f  _RamfuncsLoadSize                     
+0     003e8000  _RamfuncsLoadStart                    
+0     00008000  _RamfuncsRunStart                     
+0     003f4717  _Rpm2WheelCalcTask                    
+0     003f4711  _Rpm4WheelCalcTask                    
+0     003f47b1  _RpmCaliberation                      
+0     003f50cd  _RpmContinousDisplay                  
+0     003f4dfe  _RpmDisplay2Wheeler                   
+0     003f4c0e  _RpmDisplay4Wheeler                   
+0     003f4c08  _RpmDisplay4Wheeler_warn              
+0     003f4fdd  _RpmDisplayInit                       
+0     003f5013  _RpmDisplayReset                      
+0     003f4f5b  _RpmRawVibrationData                  
+0     003f6643  _RpmTtlPulse                          
+1     0000e5c0  _RxMsgBuffer                          
+0     003f54af  _SCIRXINTA_ISR                        
+0     003f54c3  _SCIRXINTB_ISR                        
+0     003f54b9  _SCITXINTA_ISR                        
+0     003f54cd  _SCITXINTB_ISR                        
+0     003f5423  _SPIRXINTA_ISR                        
+0     003f5437  _SPIRXINTB_ISR                        
+0     003f542d  _SPITXINTA_ISR                        
+0     003f5441  _SPITXINTB_ISR                        
+0     003f670b  _SPI_test_ADXL                        
+1     0000e7c4  _STATESELECTTIME                      
+0     003f58e2  _SciCmdTask_StartStop                 
+0     003f56c7  _SciHelloTask_1s                      
+0     003f5690  _SciInit_115200                       
+0     003f565a  _SciaDisplayValue                     
+0     003f55dc  _SciaFifoInit                         
+0     003f55f0  _SciaMsg                              
+1     00007050  _SciaRegs                             
+0     003f5603  _SciaVal                              
+0     003f55e4  _SciaXmit                             
+1     00007750  _ScibRegs                             
+0     003f6a96  _SensorRingBufferGet                  
+0     003f6a5f  _SensorRingBufferInit                 
+0     003f6a7e  _SensorRingBufferPut                  
+0     003f6a6f  _SensorRingBufferReset                
+0     003f507d  _SensorSettingError                   
+1     0000e4c8  _Sensor_count                         
+0     003f5b43  _ServiceDog                           
+0     003f6706  _SpiCsHigh                            
+0     003f6701  _SpiCsLow                             
+0     003f66f9  _SpiFifoInit                          
+0     003f66e5  _SpiInit                              
+0     003f66f2  _SpiXmit                              
+1     00007040  _SpiaRegs                             
+1     00007740  _SpibRegs                             
+1     00007010  _SysCtrlRegs                          
+1     00000985  _SysPwrCtrlRegs                       
+0     003f530b  _TINT0_ISR                            
+0     003f6c23  _TWI_Error                            
+0     003f6c1e  _TWI_Stop                             
+0     003f6c00  _TWI_Transmit_Byte                    
+0     003f67be  _TaskScheduler                        
+1     0000e4fd  _Temp                                 
+0     003f603a  _TimerInit                            
+1     0000e520  _TotalFftTime                         
+1     0000e600  _TxMsgBuffer                          
+0     003f5419  _USB0_INT_ISR                         
+0     003f52bb  _USER10_ISR                           
+0     003f52c5  _USER11_ISR                           
+0     003f52cf  _USER12_ISR                           
+0     003f5261  _USER1_ISR                            
+0     003f526b  _USER2_ISR                            
+0     003f5275  _USER3_ISR                            
+0     003f527f  _USER4_ISR                            
+0     003f5289  _USER5_ISR                            
+0     003f5293  _USER6_ISR                            
+0     003f529d  _USER7_ISR                            
+0     003f52a7  _USER8_ISR                            
+0     003f52b1  _USER9_ISR                            
+1     00004000  _Usb0Regs                             
+0     003f5315  _WAKEINT_ISR                          
+1     0000e7a4  _WARNING_TEMP                         
+0     003f6733  _WriteRegister                        
+0     003f52ed  _XINT1_ISR                            
+0     003f52f7  _XINT2_ISR                            
+0     003f5577  _XINT3_ISR                            
+1     00007070  _XIntruptRegs                         
+1     0000e784  _Xaxis                                
+0     003f5c88  _XtalOscSel                           
+1     0000e786  _Yaxis                                
+1     0000e788  _Zaxis                                
+1     00000250  __STACK_END                           
+abs   00000200  __STACK_SIZE                          
+1     0000e7bc  ___TI_cleanup_ptr                     
+1     0000e7be  ___TI_dtors_ptr                       
+1     0000e7ba  ___TI_enable_exit_profile_output      
+abs   ffffffff  ___TI_pprof_out_hndl                  
+abs   ffffffff  ___TI_prof_data_size                  
+abs   ffffffff  ___TI_prof_data_start                 
+abs   ffffffff  ___binit__                            
+abs   ffffffff  ___c_args__                           
+0     003f7464  ___cinit__                            
+abs   ffffffff  ___etext__                            
+abs   ffffffff  ___pinit__                            
+abs   ffffffff  ___text__                             
+0     003f6cfe  __args_main                           
+1     0000e6fc  __lock                                
+0     003f6d23  __nop                                 
+0     003f6d1f  __register_lock                       
+0     003f6d1b  __register_unlock                     
+1     00000050  __stack                               
+0     003f6c75  __system_post_cinit                   
+0     003f6d33  __system_pre_init                     
+1     0000e772  __twi_error_stat                      
+1     0000e6fe  __unlock                              
+0     003f6baf  _abort                                
+0     003f47d2  _absoluteDifference                   
+1     0000e7aa  _addr                                 
+1     0000e510  _axis                                 
+0     003f5e6f  _buttonDebounceNstate                 
+0     003f6a09  _c_int00                              
+0     003f47c9  _calculateNyquistFrequency            
+0     003f6631  _calculatePeriod                      
+0     003f69b1  _ceil                                 
+0     003f69b1  _ceilf                                
+0     003f6098  _checkTimeout                         
+0     003f60b0  _clearTimeout                         
+0     003f6c9b  _copy_in                              
+0     003f68f5  _cos                                  
+0     003f68f5  _cosf                                 
+1     0000e6bc  _count                                
+1     0000e6bd  _count2                               
+1     0000e6be  _count3                               
+0     003f6829  _cpu_timer0_isr                       
+0     003f6866  _cpu_timer1_isr                       
+0     003f687a  _cpu_timer2_isr                       
+1     0000e552  _dist                                 
+0     003f6afa  _ecap2_isr                            
+1     0000e536  _energyX                              
+1     0000e538  _energyY                              
+1     0000e53a  _energyZ                              
+1     0000e73c  _errno                                
+0     003f671b  _error                                
+0     003f6bb1  _exit                                 
+1     0000e52a  _f_crank                              
+0     003f6d36  _fftWindow                            
+1     0000e501  _finalOutput                          
+1     0000e680  _firBufX                              
+1     0000e6c0  _firBufY                              
+1     0000e700  _firBufZ                              
+1     0000a800  _firBuffer                            
+1     0000e640  _fir_coefficient                      
+0     003f6958  _floor                                
+0     003f6958  _floorf                               
+1     0000e4fc  _g_log_enable                         
+1     0000e740  _g_msTicks                            
+1     0000e518  _hnd_rfft                             
+1     0000e4ca  _hpfX                                 
+1     0000e4d0  _hpfY                                 
+1     0000e4d6  _hpfZ                                 
+1     0000e54c  _k15_refined                          
+1     0000e550  _k1_refined                           
+1     0000e54e  _k2_refined                           
+1     0000e554  _k3_refined                           
+1     0000e528  _k_crank                              
+1     0000e54a  _k_refined                            
+1     0000e4dc  _lowPassFilter                        
+1     0000e4e4  _lpfX                                 
+1     0000e4ec  _lpfY                                 
+1     0000e4f4  _lpfZ                                 
+0     003f64e8  _main                                 
+1     0000e51a  _maxMagnitudeX                        
+1     0000e51c  _maxMagnitudeY                        
+1     0000e51e  _maxMagnitudeZ                        
+1     0000e509  _max_init_rpm                         
+1     0000e50b  _max_k_crank_pred                     
+1     0000e53c  _max_w                                
+0     003f6ce1  _memcpy                               
+0     003f6d2c  _memset                               
+1     0000e508  _min_init_rpm                         
+1     0000e50a  _min_k_crank_pred                     
+1     0000e5b4  _pButton                              
+1     0000e502  _peakIndex                            
+1     0000e7a8  _presentState                         
+0     003f671d  _read_register                        
+1     0000e5a8  _rfft                                 
+0     003f60c5  _rfft_f32_Stages1and2and3andBitReverse
+0     003f6131  _rfft_f32_Stages4andUp                
+1     0000e76a  _rpmCountdownTo0                      
+1     0000e762  _rpmInitTimer                         
+1     0000e52c  _rpm_crank                            
+0     003f55ac  _rsvd_ISR                             
+1     0000e000  _sampleDiff                           
+0     003f6085  _setTimeout                           
+0     003f688f  _sin                                  
+0     003f688f  _sinf                                 
+1     0000e530  _smooth_k_crank                       
+1     0000e52e  _smooth_rpm_crank                     
+1     0000e516  _smoothedRPM                          
+0     003f6c28  _sqrt                                 
+0     003f6c28  _sqrtf                                
+1     0000e773  _status                               
+1     0000e78a  _temperature                          
+1     0000b000  _test_inputX                          
+1     0000b800  _test_inputY                          
+1     0000c000  _test_inputZ                          
+1     0000e6bf  _timeoutCheck                         
+0     003f63ba  _toDegrees                            
+1     0000e75a  _ttlPulseTimer                        
+1     0000e780  _x_data_3                             
+1     0000e781  _y_data_3                             
+1     0000e782  _z_data_3                             
+abs   ffffffff  binit                                 
+0     003f7464  cinit                                 
+0     003f7ff6  code_start                            
+abs   ffffffff  etext                                 
+abs   ffffffff  pinit                                 
+
+
+GLOBAL SYMBOLS: SORTED BY Symbol Address 
+
+page  address   name                                  
+----  -------   ----                                  
+0     00008000  _InitFlash                            
+0     00008000  _RamfuncsRunStart                     
+0     0000801b  _DSP28x_usDelay                       
+0     003e8000  _RamfuncsLoadStart                    
+0     003e801f  _RamfuncsLoadEnd                      
+0     003f4035  _HPF_Update                           
+0     003f4055  _CalculationButtonStateMachine        
+0     003f40d7  _ProcessAxis                          
+0     003f416b  _FpuFftTick                           
+0     003f4363  _FpuFftTick_3Cyl                      
+0     003f4711  _Rpm4WheelCalcTask                    
+0     003f4717  _Rpm2WheelCalcTask                    
+0     003f47b1  _RpmCaliberation                      
+0     003f47c9  _calculateNyquistFrequency            
+0     003f47d2  _absoluteDifference                   
+0     003f47db  _GetCrankPeak                         
+0     003f49bc  _EstimateNoiseFloor                   
+0     003f49e9  _AccumulateFFTMag                     
+0     003f4b6d  _RFFT_TwiddleInitOnce                 
+0     003f4b87  _JumpFilter_Update                    
+0     003f4be7  _DisplayButtonStateMachine            
+0     003f4c08  _RpmDisplay4Wheeler_warn              
+0     003f4c0e  _RpmDisplay4Wheeler                   
+0     003f4dfe  _RpmDisplay2Wheeler                   
+0     003f4f5b  _RpmRawVibrationData                  
+0     003f4fdd  _RpmDisplayInit                       
+0     003f5013  _RpmDisplayReset                      
+0     003f503c  _CompareData                          
+0     003f5056  _DisplayError                         
+0     003f507d  _SensorSettingError                   
+0     003f50a4  _DisplayRegValue                      
+0     003f50cd  _RpmContinousDisplay                  
+0     003f5124  _DisplayClampOrSensor                 
+0     003f516e  _DisplayCylinder                      
+0     003f520d  _DisplayRefresh                       
+0     003f521b  _INT13_ISR                            
+0     003f5225  _INT14_ISR                            
+0     003f522f  _DATALOG_ISR                          
+0     003f5239  _RTOSINT_ISR                          
+0     003f5243  _EMUINT_ISR                           
+0     003f524d  _NMI_ISR                              
+0     003f5257  _ILLEGAL_ISR                          
+0     003f5261  _USER1_ISR                            
+0     003f526b  _USER2_ISR                            
+0     003f5275  _USER3_ISR                            
+0     003f527f  _USER4_ISR                            
+0     003f5289  _USER5_ISR                            
+0     003f5293  _USER6_ISR                            
+0     003f529d  _USER7_ISR                            
+0     003f52a7  _USER8_ISR                            
+0     003f52b1  _USER9_ISR                            
+0     003f52bb  _USER10_ISR                           
+0     003f52c5  _USER11_ISR                           
+0     003f52cf  _USER12_ISR                           
+0     003f52d9  _ADCINT1_ISR                          
+0     003f52e3  _ADCINT2_ISR                          
+0     003f52ed  _XINT1_ISR                            
+0     003f52f7  _XINT2_ISR                            
+0     003f5301  _ADCINT9_ISR                          
+0     003f530b  _TINT0_ISR                            
+0     003f5315  _WAKEINT_ISR                          
+0     003f531f  _EPWM1_TZINT_ISR                      
+0     003f5329  _EPWM2_TZINT_ISR                      
+0     003f5333  _EPWM3_TZINT_ISR                      
+0     003f533d  _EPWM4_TZINT_ISR                      
+0     003f5347  _EPWM5_TZINT_ISR                      
+0     003f5351  _EPWM6_TZINT_ISR                      
+0     003f535b  _EPWM7_TZINT_ISR                      
+0     003f5365  _EPWM8_TZINT_ISR                      
+0     003f536f  _EPWM1_INT_ISR                        
+0     003f5379  _EPWM2_INT_ISR                        
+0     003f5383  _EPWM3_INT_ISR                        
+0     003f538d  _EPWM4_INT_ISR                        
+0     003f5397  _EPWM5_INT_ISR                        
+0     003f53a1  _EPWM6_INT_ISR                        
+0     003f53ab  _EPWM7_INT_ISR                        
+0     003f53b5  _EPWM8_INT_ISR                        
+0     003f53bf  _ECAP1_INT_ISR                        
+0     003f53c9  _ECAP2_INT_ISR                        
+0     003f53d3  _ECAP3_INT_ISR                        
+0     003f53dd  _HRCAP1_INT_ISR                       
+0     003f53e7  _HRCAP2_INT_ISR                       
+0     003f53f1  _EQEP1_INT_ISR                        
+0     003f53fb  _EQEP2_INT_ISR                        
+0     003f5405  _HRCAP3_INT_ISR                       
+0     003f540f  _HRCAP4_INT_ISR                       
+0     003f5419  _USB0_INT_ISR                         
+0     003f5423  _SPIRXINTA_ISR                        
+0     003f542d  _SPITXINTA_ISR                        
+0     003f5437  _SPIRXINTB_ISR                        
+0     003f5441  _SPITXINTB_ISR                        
+0     003f544b  _MRINTA_ISR                           
+0     003f5455  _MXINTA_ISR                           
+0     003f545f  _DINTCH1_ISR                          
+0     003f5469  _DINTCH2_ISR                          
+0     003f5473  _DINTCH3_ISR                          
+0     003f547d  _DINTCH4_ISR                          
+0     003f5487  _DINTCH5_ISR                          
+0     003f5491  _DINTCH6_ISR                          
+0     003f549b  _I2CINT1A_ISR                         
+0     003f54a5  _I2CINT2A_ISR                         
+0     003f54af  _SCIRXINTA_ISR                        
+0     003f54b9  _SCITXINTA_ISR                        
+0     003f54c3  _SCIRXINTB_ISR                        
+0     003f54cd  _SCITXINTB_ISR                        
+0     003f54d7  _ECAN0INTA_ISR                        
+0     003f54e1  _ECAN1INTA_ISR                        
+0     003f54eb  _ADCINT3_ISR                          
+0     003f54f5  _ADCINT4_ISR                          
+0     003f54ff  _ADCINT5_ISR                          
+0     003f5509  _ADCINT6_ISR                          
+0     003f5513  _ADCINT7_ISR                          
+0     003f551d  _ADCINT8_ISR                          
+0     003f5527  _CLA1_INT1_ISR                        
+0     003f5531  _CLA1_INT2_ISR                        
+0     003f553b  _CLA1_INT3_ISR                        
+0     003f5545  _CLA1_INT4_ISR                        
+0     003f554f  _CLA1_INT5_ISR                        
+0     003f5559  _CLA1_INT6_ISR                        
+0     003f5563  _CLA1_INT7_ISR                        
+0     003f556d  _CLA1_INT8_ISR                        
+0     003f5577  _XINT3_ISR                            
+0     003f5581  _LVF_ISR                              
+0     003f558b  _LUF_ISR                              
+0     003f5595  _EMPTY_ISR                            
+0     003f55a2  _PIE_RESERVED                         
+0     003f55ac  _rsvd_ISR                             
+0     003f55c5  _InitSci                              
+0     003f55c6  _InitSciGpio                          
+0     003f55dc  _SciaFifoInit                         
+0     003f55e4  _SciaXmit                             
+0     003f55f0  _SciaMsg                              
+0     003f5603  _SciaVal                              
+0     003f565a  _SciaDisplayValue                     
+0     003f5690  _SciInit_115200                       
+0     003f56c7  _SciHelloTask_1s                      
+0     003f58e2  _SciCmdTask_StartStop                 
+0     003f5937  _Hd44780Pcf8574Init                   
+0     003f596e  _Hd44780Pcf8574ePulse                 
+0     003f5981  _Hd44780Pcf8574Send4bitsM4bI          
+0     003f598a  _Hd44780Pcf8574Send8bitsM4bI          
+0     003f59a6  _Hd44780Pcf8574CheckBF                
+0     003f59aa  _Hd44780Pcf8574SendInstruction        
+0     003f59b5  _Hd44780Pcf8574SendData               
+0     003f59bd  _HD44780PCF8574PositionXY             
+0     003f59da  _Hd44780Pcf8574DisplayClear           
+0     003f59e1  _Hd44780Pcf8574DisplayOn              
+0     003f59e8  _HD44780_PCF8574_CursorOn             
+0     003f59ef  _HD44780_PCF8574_CursorOff            
+0     003f59f6  _Hd44780Pcf8574CursorBlink            
+0     003f59fd  _Hd44780Pcf8574DrawChar               
+0     003f5a07  _Hd44780Pcf8574DrawString             
+0     003f5a19  _Hd44780Pcf8574DrawValue              
+0     003f5a74  _Hd44780Pcf8574Shift                  
+0     003f5aa4  _Hd44780Pcf8574DrawFloat              
+0     003f5b29  _InitSysCtrl                          
+0     003f5b43  _ServiceDog                           
+0     003f5b4d  _DisableDog                           
+0     003f5b55  _InitPll                              
+0     003f5ba9  _InitPll2                             
+0     003f5bd7  _InitPeripheralClocks                 
+0     003f5c2d  _CsmUnlock                            
+0     003f5c5e  _IntOsc1Sel                           
+0     003f5c6e  _IntOsc2Sel                           
+0     003f5c88  _XtalOscSel                           
+0     003f5ca3  _ExtOscSel                            
+0     003f5cb9  _InitI2CGpio                          
+0     003f5cd1  _I2CAInit                             
+0     003f5cdd  _I2CTxSlaveAddressControlBytes        
+0     003f5d11  _I2CMasterWrite                       
+0     003f5d57  _I2MasterRead                         
+0     003f5dff  _CheckBusStatus                       
+0     003f5e13  _HandleNACK                           
+0     003f5e25  _HandleNACKandTimeout                 
+0     003f5e45  _InitGpioButton                       
+0     003f5e53  _InitButton                           
+0     003f5e6f  _buttonDebounceNstate                 
+0     003f5ec3  _ButtonPressStateMachine              
+0     003f5f3d  _ButtonSubState                       
+0     003f5f68  _ButtonSubState2                      
+0     003f5f83  _InitCpuTimers                        
+0     003f5fc4  _ConfigCpuTimer                       
+0     003f5fff  _ConfigCpuTimer_Dint                  
+0     003f603a  _TimerInit                            
+0     003f6085  _setTimeout                           
+0     003f6098  _checkTimeout                         
+0     003f60b0  _clearTimeout                         
+0     003f60bc  _RFFT_f32                             
+0     003f60c5  _rfft_f32_Stages1and2and3andBitReverse
+0     003f6131  _rfft_f32_Stages4andUp                
+0     003f61e2  _ADXL359_readRegister                 
+0     003f61f6  _ADXL359_writeRegister                
+0     003f6217  _ADXL359_readXYZ                      
+0     003f629c  _ADXL359_setupFilter_4wheel           
+0     003f62aa  _ADXL359_setupFilter_2wheel           
+0     003f62b7  _ADXL359_setupRange                   
+0     003f62c5  _ADXL359_Startup                      
+0     003f62cf  _ADXL359_Standby                      
+0     003f62de  _ADXL359_AccDataConv                  
+0     003f634b  _AdxlInit                             
+0     003f637f  _AdxlBufferInit                       
+0     003f638a  _AdxlBufferReset                      
+0     003f6390  _AdxlBufferTick                       
+0     003f63ba  _toDegrees                            
+0     003f63c7  _AxisSelection                        
+0     003f63f0  _FIRFilterInit                        
+0     003f6416  _FIRFilterUpdate                      
+0     003f645c  _DesignBandpassFilterCoeff            
+0     003f64e8  _main                                 
+0     003f650e  _MainInit                             
+0     003f6523  _ApplicationInitialize                
+0     003f65b4  _HPF_Init                             
+0     003f65c3  _InitECap1Gpio                        
+0     003f65cf  _InitECap2Gpio                        
+0     003f65dd  _ECaptureInit                         
+0     003f6626  _ECaptureAPWMInit                     
+0     003f6631  _calculatePeriod                      
+0     003f6643  _RpmTtlPulse                          
+0     003f665d  FS$$DIV                               
+0     003f66e5  _SpiInit                              
+0     003f66f2  _SpiXmit                              
+0     003f66f9  _SpiFifoInit                          
+0     003f6701  _SpiCsLow                             
+0     003f6706  _SpiCsHigh                            
+0     003f670b  _SPI_test_ADXL                        
+0     003f671b  _error                                
+0     003f671d  _read_register                        
+0     003f6733  _WriteRegister                        
+0     003f6752  _RFFT_f32_sincostable                 
+0     003f67be  _TaskScheduler                        
+0     003f6829  _cpu_timer0_isr                       
+0     003f6866  _cpu_timer1_isr                       
+0     003f687a  _cpu_timer2_isr                       
+0     003f688f  _sin                                  
+0     003f688f  _sinf                                 
+0     003f68f5  _cos                                  
+0     003f68f5  _cosf                                 
+0     003f6958  _floor                                
+0     003f6958  _floorf                               
+0     003f69b1  _ceil                                 
+0     003f69b1  _ceilf                                
+0     003f6a09  _c_int00                              
+0     003f6a5f  _SensorRingBufferInit                 
+0     003f6a6f  _SensorRingBufferReset                
+0     003f6a7e  _SensorRingBufferPut                  
+0     003f6a96  _SensorRingBufferGet                  
+0     003f6aae  _InitSpi                              
+0     003f6aaf  _InitSpiGpio                          
+0     003f6ab4  _InitSpiaGpio                         
+0     003f6ae2  _InitSpibGpio                         
+0     003f6afa  _ecap2_isr                            
+0     003f6b41  _RFFT_f32_mag                         
+0     003f6b85  L$$DIV                                
+0     003f6b94  L$$MOD                                
+0     003f6ba2  UL$$DIV                               
+0     003f6ba9  UL$$MOD                               
+0     003f6baf  C$$EXIT                               
+0     003f6baf  _abort                                
+0     003f6bb1  _exit                                 
+0     003f6bd8  _InitPieCtrl                          
+0     003f6bf7  _EnableInterrupts                     
+0     003f6c00  _TWI_Transmit_Byte                    
+0     003f6c1e  _TWI_Stop                             
+0     003f6c23  _TWI_Error                            
+0     003f6c28  _sqrt                                 
+0     003f6c28  _sqrtf                                
+0     003f6c4f  _InitPieVectTable                     
+0     003f6c75  __system_post_cinit                   
+0     003f6c76  _RFFT_f32_win                         
+0     003f6c9b  _copy_in                              
+0     003f6cbf  I$$DIV                                
+0     003f6cd0  I$$MOD                                
+0     003f6ce1  _memcpy                               
+0     003f6cfe  __args_main                           
+0     003f6d10  U$$DIV                                
+0     003f6d15  U$$MOD                                
+0     003f6d1b  __register_unlock                     
+0     003f6d1f  __register_lock                       
+0     003f6d23  __nop                                 
+0     003f6d2c  _memset                               
+0     003f6d33  __system_pre_init                     
+0     003f6d36  _fftWindow                            
+0     003f72c0  _PieVectTableInit                     
+0     003f745e  _RPMtoFrequency                       
+0     003f7464  ___cinit__                            
+0     003f7464  cinit                                 
+0     003f7ff6  code_start                            
+1     00000050  __stack                               
+1     00000250  __STACK_END                           
+1     00000880  _DevEmuRegs                           
+1     00000985  _SysPwrCtrlRegs                       
+1     00000a80  _FlashRegs                            
+1     00000ae0  _CsmRegs                              
+1     00000b00  _AdcResult                            
+1     00000c00  _CpuTimer0Regs                        
+1     00000c08  _CpuTimer1Regs                        
+1     00000c10  _CpuTimer2Regs                        
+1     00000ce0  _PieCtrlRegs                          
+1     00000d00  _EmuKey                               
+1     00000d00  _PieVectTable                         
+1     00000d01  _EmuBMode                             
+1     00000d02  _Flash_CallbackPtr                    
+1     00000d04  _Flash_CPUScaleFactor                 
+1     00001000  _DmaRegs                              
+1     00001400  _Cla1Regs                             
+1     00004000  _Usb0Regs                             
+1     00005000  _McbspaRegs                           
+1     00006000  _ECanaRegs                            
+1     00006040  _ECanaLAMRegs                         
+1     00006080  _ECanaMOTSRegs                        
+1     000060c0  _ECanaMOTORegs                        
+1     00006100  _ECanaMboxes                          
+1     00006400  _Comp1Regs                            
+1     00006420  _Comp2Regs                            
+1     00006440  _Comp3Regs                            
+1     00006800  _EPwm1Regs                            
+1     00006840  _EPwm2Regs                            
+1     00006880  _EPwm3Regs                            
+1     000068c0  _EPwm4Regs                            
+1     00006900  _EPwm5Regs                            
+1     00006940  _EPwm6Regs                            
+1     00006980  _EPwm7Regs                            
+1     000069c0  _EPwm8Regs                            
+1     00006a00  _ECap1Regs                            
+1     00006a20  _ECap2Regs                            
+1     00006a40  _ECap3Regs                            
+1     00006ac0  _HRCap1Regs                           
+1     00006ae0  _HRCap2Regs                           
+1     00006b00  _EQep1Regs                            
+1     00006b40  _EQep2Regs                            
+1     00006c80  _HRCap3Regs                           
+1     00006ca0  _HRCap4Regs                           
+1     00006f80  _GpioCtrlRegs                         
+1     00006fc0  _GpioDataRegs                         
+1     00006fe0  _GpioIntRegs                          
+1     00007010  _SysCtrlRegs                          
+1     00007040  _SpiaRegs                             
+1     00007050  _SciaRegs                             
+1     00007060  _NmiIntruptRegs                       
+1     00007070  _XIntruptRegs                         
+1     00007100  _AdcRegs                              
+1     00007740  _SpibRegs                             
+1     00007750  _ScibRegs                             
+1     00007900  _I2caRegs                             
+1     0000a000  _RFFTinBuff                           
+1     0000a800  _firBuffer                            
+1     0000b000  _test_inputX                          
+1     0000b800  _test_inputY                          
+1     0000c000  _test_inputZ                          
+1     0000c800  _CombinedMag                          
+1     0000cc00  _MagX                                 
+1     0000d000  _MagY                                 
+1     0000d400  _MagZ                                 
+1     0000e000  _sampleDiff                           
+1     0000e400  _ECap2Val                             
+1     0000e4c8  _Sensor_count                         
+1     0000e4ca  _hpfX                                 
+1     0000e4d0  _hpfY                                 
+1     0000e4d6  _hpfZ                                 
+1     0000e4dc  _lowPassFilter                        
+1     0000e4e4  _lpfX                                 
+1     0000e4ec  _lpfY                                 
+1     0000e4f4  _lpfZ                                 
+1     0000e4fc  _g_log_enable                         
+1     0000e4fd  _Temp                                 
+1     0000e500  _RPM_2wheel                           
+1     0000e501  _finalOutput                          
+1     0000e502  _peakIndex                            
+1     0000e503  _Mode                                 
+1     0000e504  _FirstRPM                             
+1     0000e505  _RPM_4wheel_X                         
+1     0000e506  _RPM_4wheel_Y                         
+1     0000e507  _RPM_4wheel_Z                         
+1     0000e508  _min_init_rpm                         
+1     0000e509  _max_init_rpm                         
+1     0000e50a  _min_k_crank_pred                     
+1     0000e50b  _max_k_crank_pred                     
+1     0000e50e  _MountingAxis                         
+1     0000e510  _axis                                 
+1     0000e516  _smoothedRPM                          
+1     0000e518  _hnd_rfft                             
+1     0000e51a  _maxMagnitudeX                        
+1     0000e51c  _maxMagnitudeY                        
+1     0000e51e  _maxMagnitudeZ                        
+1     0000e520  _TotalFftTime                         
+1     0000e524  _CountOfTimperiod                     
+1     0000e526  _Noise_Floor                          
+1     0000e528  _k_crank                              
+1     0000e52a  _f_crank                              
+1     0000e52c  _rpm_crank                            
+1     0000e52e  _smooth_rpm_crank                     
+1     0000e530  _smooth_k_crank                       
+1     0000e532  _PrevCrank                            
+1     0000e534  _Proc_crank                           
+1     0000e536  _energyX                              
+1     0000e538  _energyY                              
+1     0000e53a  _energyZ                              
+1     0000e53c  _max_w                                
+1     0000e53e  _B1max                                
+1     0000e540  _B15max                               
+1     0000e542  _B2max                                
+1     0000e544  _B05max                               
+1     0000e546  _B066max                              
+1     0000e548  _B3max                                
+1     0000e54a  _k_refined                            
+1     0000e54c  _k15_refined                          
+1     0000e54e  _k2_refined                           
+1     0000e550  _k1_refined                           
+1     0000e552  _dist                                 
+1     0000e554  _k3_refined                           
+1     0000e56c  _RPM_Filter                           
+1     0000e572  _B1                                   
+1     0000e580  _B15                                  
+1     0000e588  _B05                                  
+1     0000e590  _B066                                 
+1     0000e598  _B2                                   
+1     0000e5a0  _B3                                   
+1     0000e5a8  _rfft                                 
+1     0000e5b4  _pButton                              
+1     0000e5b6  _Button                               
+1     0000e5c0  _RxMsgBuffer                          
+1     0000e600  _TxMsgBuffer                          
+1     0000e640  _fir_coefficient                      
+1     0000e67e  _ControlAddr                          
+1     0000e680  _firBufX                              
+1     0000e6bc  _count                                
+1     0000e6bd  _count2                               
+1     0000e6be  _count3                               
+1     0000e6bf  _timeoutCheck                         
+1     0000e6c0  _firBufY                              
+1     0000e6fc  __lock                                
+1     0000e6fe  __unlock                              
+1     0000e700  _firBufZ                              
+1     0000e73c  _errno                                
+1     0000e740  _g_msTicks                            
+1     0000e742  _CpuTimer0                            
+1     0000e74a  _CpuTimer1                            
+1     0000e752  _CpuTimer2                            
+1     0000e75a  _ttlPulseTimer                        
+1     0000e762  _rpmInitTimer                         
+1     0000e76a  _rpmCountdownTo0                      
+1     0000e772  __twi_error_stat                      
+1     0000e773  _status                               
+1     0000e774  _LCD                                  
+1     0000e780  _x_data_3                             
+1     0000e781  _y_data_3                             
+1     0000e782  _z_data_3                             
+1     0000e784  _Xaxis                                
+1     0000e786  _Yaxis                                
+1     0000e788  _Zaxis                                
+1     0000e78a  _temperature                          
+1     0000e78c  _ADXL_ringBuffer_X                    
+1     0000e794  _ADXL_ringBuffer_Y                    
+1     0000e79c  _ADXL_ringBuffer_Z                    
+1     0000e7a4  _WARNING_TEMP                         
+1     0000e7a5  _OVERHEAT_TEMP                        
+1     0000e7a6  _RPM_CALC_FLAG                        
+1     0000e7a7  _DISPLAY_RESET_FLAG                   
+1     0000e7a8  _presentState                         
+1     0000e7a9  _RPM_INIT_FLAG                        
+1     0000e7aa  _addr                                 
+1     0000e7ba  ___TI_enable_exit_profile_output      
+1     0000e7bc  ___TI_cleanup_ptr                     
+1     0000e7be  ___TI_dtors_ptr                       
+1     0000e7c0  _RPM_4wheel                           
+1     0000e7c1  _DISPLAY_TASK_DELAY                   
+1     0000e7c2  _CALCTIME                             
+1     0000e7c4  _STATESELECTTIME                      
+1     0000e7c6  _RESETTIME                            
+1     0000e7c8  _DISPLAYTIME                          
+1     0000e7d2  _RPM                                  
+1     0000f000  _RFFTin1Buff                          
+1     00010000  _RFFTmagBuff                          
+1     00011000  _RFFToutBuff                          
+1     00012000  _RFFTF32Coef                          
+1     003d7e80  _PartIdRegs                           
+1     003f7ff8  _CsmPwl                               
+abs   0000001f  _RamfuncsLoadSize                     
+abs   00000200  __STACK_SIZE                          
+abs   ffffffff  .text                                 
+abs   ffffffff  ___TI_pprof_out_hndl                  
+abs   ffffffff  ___TI_prof_data_size                  
+abs   ffffffff  ___TI_prof_data_start                 
+abs   ffffffff  ___binit__                            
+abs   ffffffff  ___c_args__                           
+abs   ffffffff  ___etext__                            
+abs   ffffffff  ___pinit__                            
+abs   ffffffff  ___text__                             
+abs   ffffffff  binit                                 
+abs   ffffffff  etext                                 
+abs   ffffffff  pinit                                 
+
+[491 symbols]
