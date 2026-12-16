@@ -51,7 +51,6 @@ Uint16 g_frameCount = 0;
 extern SensorRingBuffer ADXL_ringBuffer_X;
 extern SensorRingBuffer ADXL_ringBuffer_Y;
 extern SensorRingBuffer ADXL_ringBuffer_Z;
-
 extern FIRFilter lowPassFilter, lpfX, lpfY, lpfZ;
 
 float smoothedRPM = 0.0f;
@@ -853,7 +852,7 @@ float GetCrankPeak(const float *mag, Uint16 fftSize, float PrevRPM)
 //            return B05.k;
 //        }]
         // Priority 1: Was B1 actually the firing frequency (1.5x), there should be a peak at 1/1.5th bin
-        if (B066.valid && (B066max >= B1max * 0.35f))   //changed from 0.2 to 0.35 on 19-09 based on new reading of Eco-sports
+        if (B066.valid && (B066max >= B1max * 0.10f))   //changed to 10% on 14th Dec 26 based on logs from Bolero. changed from 0.2 to 0.35 on 19-09 based on new reading of Eco-sports
         {
             k15_refined = B066.k;                                                                   //(equal to B1.k/1.5)
             return B066.k; // B066 is the real 1x crank

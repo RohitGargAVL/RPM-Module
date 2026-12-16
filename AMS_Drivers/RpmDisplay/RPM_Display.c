@@ -114,7 +114,7 @@ void RpmDisplay4Wheeler()
         {
             Hd44780Pcf8574DrawString(addr, "4 WHEELER ");
         }
-        if(RPM_4wheel >= 700 && RPM_4wheel<= 2800)                // change to 2000 to 2500
+        if(RPM_4wheel >= 1200 && RPM_4wheel<= 2800)                // change to 2000 to 2500
         {
             HD44780PCF8574PositionXY(addr, 0, 0);
             Hd44780Pcf8574DrawString(addr, "Initializing RPM");
@@ -124,7 +124,7 @@ void RpmDisplay4Wheeler()
             RPM_INIT_FLAG=1;
         }
     }
-    else if(RPM_INIT_FLAG == 1 && (RPM_4wheel < 600 || RPM_4wheel> 2800) && !checkTimeout(&rpmInitTimer) )
+    else if(RPM_INIT_FLAG == 1 && (RPM_4wheel < 1200 || RPM_4wheel> 2800) && !checkTimeout(&rpmInitTimer) )
     {
         Hd44780Pcf8574DisplayClear(addr);
         DELAY_US(10);
