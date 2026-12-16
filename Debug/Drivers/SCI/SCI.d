@@ -59,6 +59,13 @@ Drivers/SCI/SCI.obj: C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/Drivers/fpu
 Drivers/SCI/SCI.obj: C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/Drivers/fpu32/fpu_fft_hann.h
 Drivers/SCI/SCI.obj: C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/Drivers/FILTER/filterFIR.h
 Drivers/SCI/SCI.obj: C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/Drivers/CPU\ TIMER/CPUTimer.h
+Drivers/SCI/SCI.obj: C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/AMS_Drivers/RpmADXL/RPM_ADXL.h
+Drivers/SCI/SCI.obj: C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/Drivers/SPI/SPI.h
+Drivers/SCI/SCI.obj: C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/Drivers/RingBuffer/RingBuff.h
+Drivers/SCI/SCI.obj: C:/ti/ccs1271/ccs/tools/compiler/ti-cgt-c2000_22.6.1.LTS/include/stdio.h
+Drivers/SCI/SCI.obj: C:/ti/ccs1271/ccs/tools/compiler/ti-cgt-c2000_22.6.1.LTS/include/stdarg.h
+Drivers/SCI/SCI.obj: C:/ti/ccs1271/ccs/tools/compiler/ti-cgt-c2000_22.6.1.LTS/include/string.h
+Drivers/SCI/SCI.obj: C:/ti/ccs1271/ccs/tools/compiler/ti-cgt-c2000_22.6.1.LTS/include/xlocale/_string.h
 
 ../Drivers/SCI/SCI.c:
 
@@ -177,4 +184,18 @@ C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/Drivers/fpu32/fpu_fft_hann.h:
 C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/Drivers/FILTER/filterFIR.h:
 
 C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/Drivers/CPU\ TIMER/CPUTimer.h:
+
+C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/AMS_Drivers/RpmADXL/RPM_ADXL.h:
+
+C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/Drivers/SPI/SPI.h:
+
+C:/Projects/RPM_meter/ccs1271_project/RPM_V1.48/Drivers/RingBuffer/RingBuff.h:
+
+C:/ti/ccs1271/ccs/tools/compiler/ti-cgt-c2000_22.6.1.LTS/include/stdio.h:
+
+C:/ti/ccs1271/ccs/tools/compiler/ti-cgt-c2000_22.6.1.LTS/include/stdarg.h:
+
+C:/ti/ccs1271/ccs/tools/compiler/ti-cgt-c2000_22.6.1.LTS/include/string.h:
+
+C:/ti/ccs1271/ccs/tools/compiler/ti-cgt-c2000_22.6.1.LTS/include/xlocale/_string.h:
 

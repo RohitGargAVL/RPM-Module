@@ -201,7 +201,8 @@ bool ADXL359_setupFilter_2wheel();
 bool ADXL359_setupRange();
 //! \brief     Turns ADXL359 to measurement mode
 //!
-bool ADXL359_Startup();
+//bool ADXL359_Startup();
+bool ADXL359_Startup(bool drdyOn);
 
 //!  \brief    Turns ADXL359 to standby mode (default mode after reset)
 //!

@@ -165,17 +165,24 @@ bool ADXL359_setupRange(){  //ADXL359_Handle handle
     return true;
 }
 
-bool ADXL359_Startup(){ // ADXL359_Handle handle
+//bool ADXL359_Startup(){ // ADXL359_Handle handle
+//
+//    //ADXL359_Obj *obj = (ADXL359_Obj *)handle;
+//    //uint16_t c_status = ADXL359_readRegister(obj, ADXL35_POWER_CTL, READ_1_BYTE) & 0xFF;
+//    //c_status &= ~(0x01);
+//
+//    if(!ADXL359_writeRegister(POWER_CTL, 0x04))
+//    {
+//        return false;
+//    }
+//    return true;
+//}
 
-    //ADXL359_Obj *obj = (ADXL359_Obj *)handle;
-    //uint16_t c_status = ADXL359_readRegister(obj, ADXL35_POWER_CTL, READ_1_BYTE) & 0xFF;
-    //c_status &= ~(0x01);
-
-    if(!ADXL359_writeRegister(POWER_CTL, 0x04))
-    {
-        return false;
-    }
-    return true;
+bool ADXL359_Startup(bool drdyOn)
+{
+    // POWER_CTL: bit0 STANDBY, bit1 TEMP_OFF, bit2 DRDY_OFF  (confirm in datasheet)
+    Uint16 pc = drdyOn ? 0x00 : 0x04;
+    return ADXL359_writeRegister(POWER_CTL, pc);
 }
 
 void ADXL359_Standby()

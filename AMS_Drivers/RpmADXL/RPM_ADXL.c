@@ -30,6 +30,8 @@
 #include "adxl359.h"
 #include "SPI.h"
 
+#pragma CODE_SECTION(xint1_drdy_isr, "ramfuncs");
+
 #define PI 3.14159265
 #define RAD_TO_DEG 57.29578
 // Define separate ring buffers for each axis
@@ -56,15 +58,10 @@ extern button_t *pButton;
 static float RawToGConvert(int32 raw );
 static void CalculateOrientation(float *XaxisData, float *YaxisData, float *ZaxisData);
 
-static void AdxlTemp()
-{
-    int16 temp2 = ADXL359_readRegister(0x06);
-    int16 temp1 = ADXL359_readRegister(0x07);
-    int16 raw_temperature = ((temp2 & 0x0F) << 8) | temp1;
-       // Convert the raw temperature to Celsius
-    temperature = 25.0 + ((1885.0 - raw_temperature) / 9.05);
-
-}
+volatile Uint32 g_sampleCount  = 0;     // monotonic, written only by the ISR (and reset in Release)
+volatile Uint16 g_adxlBusy     = 0;     // main-loop SPI owns the bus
+volatile Uint16 g_drdyDropped  = 0;
+static   Uint16 tempDiv        = 0;
 
 static void AdxlRead(float *XaxisData, float *YaxisData, float *ZaxisData)
 {
@@ -77,6 +74,85 @@ static void AdxlRead(float *XaxisData, float *YaxisData, float *ZaxisData)
     *YaxisData = (float)y / ADXL359_RANGE_20G_SCALE;
     *ZaxisData = (float)z / ADXL359_RANGE_20G_SCALE;
 }
+
+static void AdxlTemp()
+{
+    int16 temp2 = ADXL359_readRegister(0x06);
+    int16 temp1 = ADXL359_readRegister(0x07);
+    int16 raw_temperature = ((temp2 & 0x0F) << 8) | temp1;
+       // Convert the raw temperature to Celsius
+    temperature = 25.0 + ((1885.0 - raw_temperature) / 9.05);
+
+}
+
+static void AdxlTakeSample(void)
+{
+    AdxlRead(&Xaxis, &Yaxis, &Zaxis);
+    SensorRingBufferPut(&ADXL_ringBuffer_X, Xaxis);
+    SensorRingBufferPut(&ADXL_ringBuffer_Y, Yaxis);
+    SensorRingBufferPut(&ADXL_ringBuffer_Z, Zaxis);
+    g_sampleCount++;
+    if (++tempDiv >= 1000U) { tempDiv = 0; AdxlTemp(); }   // temperature ~1 Hz, inside ISR
+}
+
+__interrupt void xint1_drdy_isr(void)
+{
+    GpioDataRegs.GPASET.bit.GPIO12 = 1;          // scope: ISR duration (debug)
+    if (!g_adxlBusy) AdxlTakeSample();
+    else             g_drdyDropped++;
+    GpioDataRegs.GPACLEAR.bit.GPIO12 = 1;
+    PieCtrlRegs.PIEACK.all = PIEACK_GROUP1;
+}
+
+void AdxlDrdyInit(void)                          // call once, ENABLE stays 0
+{
+    EALLOW;
+    GpioCtrlRegs.GPAMUX1.bit.GPIO7  = 0;         // plain GPIO
+    GpioCtrlRegs.GPADIR.bit.GPIO7   = 0;         // input
+    GpioCtrlRegs.GPAPUD.bit.GPIO7   = 1;         // internal pull-up off (R16 is a pull-down)
+    GpioCtrlRegs.GPAQSEL1.bit.GPIO7 = 0;         // sync only (see note on qualification)
+    GpioIntRegs.GPIOXINT1SEL.bit.GPIOSEL = 7;
+    XIntruptRegs.XINT1CR.bit.POLARITY = 1;       // rising edge
+    XIntruptRegs.XINT1CR.bit.ENABLE   = 0;
+    PieVectTable.XINT1 = &xint1_drdy_isr;
+    EDIS;
+    PieCtrlRegs.PIEIER1.bit.INTx4 = 1;           // XINT1 = PIE group 1.4
+    IER |= M_INT1;
+}
+
+void AdxlDrdyHold(void)                          // call before any main-loop SPI access
+{
+    XIntruptRegs.XINT1CR.bit.ENABLE = 0;
+    g_adxlBusy = 1;
+}
+
+void AdxlDrdyRelease(bool run)
+{
+    if (run)
+    {
+        int32 x,y,z; Uint16 a,b,c;
+        ADXL359_readXYZ(&x,&y,&z,&a,&b,&c);      // clears DRDY if it is a level
+        g_sampleCount = 0;
+        tempDiv = 0;
+        Uint16 st = __disable_interrupts();
+        g_adxlBusy = 0;
+        XIntruptRegs.XINT1CR.bit.ENABLE = 1;
+        if (GpioDataRegs.GPADAT.bit.GPIO7) AdxlTakeSample();  // already high: no edge will come
+        __restore_interrupts(st);
+    }
+    else g_adxlBusy = 0;
+}
+
+Uint32 AdxlGetSampleCount(void)                  // 32-bit read is not atomic on C28x
+{
+    Uint32 a, b;
+    do { a = g_sampleCount; b = g_sampleCount; } while (a != b);
+    return a;
+}
+
+
+
+
 
 //static void AdxlRead(float *XaxisData, float *YaxisData, float *ZaxisData)
 //{
@@ -131,39 +207,40 @@ static void AdxlRead(float *XaxisData, float *YaxisData, float *ZaxisData)
 
 void AdxlInit()
 {
+    bool use4W = (pButton->state == FOUR_WHEELER_MODE || pButton->state == NO_STATE);
+    AdxlDrdyHold();
+
     Uint16 rdata=0;
     rdata = ADXL359_readRegister(DEVID_AD);
     if(rdata != DEVID_AD_RESPONSE)
-        {
-            DisplayError();
-        }
+    {
+        DisplayError();
+    }
     /*Setup Filter for sensor*/
     if(pButton->state == FOUR_WHEELER_MODE || pButton->state == NO_STATE )
     {
         if(!ADXL359_setupFilter_4wheel())
-            {
-                DisplayError();
-            }
+        {
+            DisplayError();
+        }
 
     }
     else if(pButton->state == TWO_WHEELER_MODE )
-       {
-           if(!ADXL359_setupFilter_2wheel())
-               {
-//                   DisplayError();
-               }
-       }
+    {
+        if(!ADXL359_setupFilter_2wheel())
+        {
+            //                   DisplayError();
+        }
+    }
     rdata = ADXL359_readRegister(FILTER);
     if(!ADXL359_setupRange())
-        {
-            DisplayError();
-        }
+    {
+        DisplayError();
+    }
     rdata = ADXL359_readRegister(RANGE);
 
-    if(!ADXL359_Startup())
-        {
-            DisplayError();
-        }
+    if(!ADXL359_Startup(use4W)) DisplayError();
+    AdxlDrdyRelease(use4W);
 }
 
 static float RawToGConvert(int32 raw )

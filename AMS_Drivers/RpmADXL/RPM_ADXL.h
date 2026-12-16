@@ -38,6 +38,8 @@
 #define Y_RANGE_MAX 45
 #define Z_RANGE_MAX 45
 
+extern volatile Uint16 g_drdyDropped;
+
 
 
 
@@ -57,4 +59,11 @@ void AdxlBufferInit(SensorRingBuffer *ringBuffer,  float *const buffer, const Ui
 Uint8  AdxlBufferTick();
 void AdxlBufferReset(SensorRingBuffer *ringBuffer);
 SensorAxis_e AxisSelection(Uint16 xdata3, Uint16 ydata3, Uint16 zdata3);
+//static void AdxlTakeSample(void);
+__interrupt void xint1_drdy_isr(void);
+void AdxlDrdyInit(void);
+void AdxlDrdyHold(void);
+void AdxlDrdyRelease(bool run);
+Uint32 AdxlGetSampleCount(void);
+//static void AdxlTemp();
 #endif

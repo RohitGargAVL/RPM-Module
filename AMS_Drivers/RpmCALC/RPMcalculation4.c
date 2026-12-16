@@ -43,6 +43,11 @@
 #include <stdio.h>
 #include "SCI.h"
 
+#pragma CODE_SECTION(FpuFftTick, "ramfuncs");
+#pragma CODE_SECTION(FpuFftTick_3Cyl, "ramfuncs");
+
+Uint16 g_frameCount = 0;
+
 extern SensorRingBuffer ADXL_ringBuffer_X;
 extern SensorRingBuffer ADXL_ringBuffer_Y;
 extern SensorRingBuffer ADXL_ringBuffer_Z;
@@ -172,39 +177,59 @@ void CalculationButtonStateMachine()
     switch(pButton->state)
     {
     case FOUR_WHEELER_MODE :
-        if(RPM_CALC_FLAG == true) //true for each 1ms
+    {
+        static Uint32 lastFrame = 0;
+        Uint32 n = AdxlGetSampleCount();
+        static Uint32 lastN = 0, lastNTick = 0;
+        if (n != lastN) { lastN = n; lastNTick = CpuTimer0.InterruptCount; }
+        else if ((CpuTimer0.InterruptCount - lastNTick) > 200UL)   // no samples for 200 ms
         {
-            if(Sensor_count != LastCount)
-            {
-                if(temp1 == 0)
-                {
-                    temp1 =CpuTimer0.InterruptCount;
-                }
-                sampleDiff[Sensor_count] = CpuTimer0.InterruptCount - temp1;
-                temp1 = CpuTimer0.InterruptCount;
-                LastCount = Sensor_count;
-            }
-
-            GpioDataRegs.GPASET.bit.GPIO12 = 1;
-            AdxlBufferTick();
-            GpioDataRegs.GPACLEAR.bit.GPIO12 = 1;
-
-            if((Sensor_count > RFFT_SIZE) && RPM_4wheel <= 500)
-            {
-                Rpm4WheelCalcTask();
-                Sensor_count = 0;
-            }
-            else if((Sensor_count % 128 == 0) && RPM_4wheel > 500)
-            {
-                Rpm4WheelCalcTask();
-            }
-            if(Sensor_count>RFFT_SIZE)
-            {
-                Sensor_count = 0;
-            }
-            RPM_CALC_FLAG =false;
+            RPM_4wheel   = 0;
+            RPM_4wheel_X = 0;
+        }
+        if (n < lastFrame) lastFrame = 0;               // counter was reset by AdxlInit
+//        Uint32 hop = (RPM_4wheel > 500) ? 128UL : (Uint32)RFFT_SIZE;
+        Uint32 hop = 128;
+        if (n >= RFFT_SIZE && (n - lastFrame) >= hop)
+        {
+            lastFrame = n;
+            Rpm4WheelCalcTask();
         }
         break;
+    }
+//        if(RPM_CALC_FLAG == true) //true for each 1ms
+//        {
+//            if(Sensor_count != LastCount)
+//            {
+//                if(temp1 == 0)
+//                {
+//                    temp1 =CpuTimer0.InterruptCount;
+//                }
+//                sampleDiff[Sensor_count] = CpuTimer0.InterruptCount - temp1;
+//                temp1 = CpuTimer0.InterruptCount;
+//                LastCount = Sensor_count;
+//            }
+//
+//            GpioDataRegs.GPASET.bit.GPIO12 = 1;
+//            AdxlBufferTick();
+//            GpioDataRegs.GPACLEAR.bit.GPIO12 = 1;
+//
+//            if((Sensor_count > RFFT_SIZE) && RPM_4wheel <= 500)
+//            {
+//                Rpm4WheelCalcTask();
+//                Sensor_count = 0;
+//            }
+//            else if((Sensor_count % 128 == 0) && RPM_4wheel > 500)
+//            {
+//                Rpm4WheelCalcTask();
+//            }
+//            if(Sensor_count>RFFT_SIZE)
+//            {
+//                Sensor_count = 0;
+//            }
+//            RPM_CALC_FLAG =false;
+//        }
+//        break;
 
     case TWO_WHEELER_MODE :
         if(pButton->subState2 == TWO_WHEELER_SINGLE_PULSE || pButton->subState2 == TWO_WHEELER_DEFAULT_STATE )
@@ -361,6 +386,15 @@ Uint16 FpuFftTick(Uint8 cylinder)
 
     Uint16 oldVal = RPM[j];
     Uint16 newVal = RPM_4wheel_X;
+    if (rpmSum == 0 && newVal != 0)
+    {
+        Uint16 q;
+        for (q = 0; q < RPM_COUNTS; q++) RPM[q] = newVal;
+        rpmSum = (Uint32)newVal * RPM_COUNTS;
+        smoothedRPM = (float)newVal;
+        j = 0;
+        oldVal = newVal;
+    }
     rpmSum = (Uint32)((int32)rpmSum - oldVal + newVal);
     RPM[j] = newVal;
     RPM_4wheel = (Uint16)(rpmSum / RPM_COUNTS);
@@ -372,14 +406,15 @@ Uint16 FpuFftTick(Uint8 cylinder)
     } else {
         smoothedRPM = (dynamicAlpha * (float)RPM_4wheel) + ((1.0f - dynamicAlpha) * smoothedRPM);
     }
-//    finalOutput = (Uint16)(smoothedRPM + 0.5f); // Rounding
+    finalOutput = (Uint16)(smoothedRPM + 0.5f); // Rounding
 
-    finalOutput = JumpFilter_Update(&RPM_Filter, (Uint16)(smoothedRPM));
+//    finalOutput = JumpFilter_Update(&RPM_Filter, (Uint16)(smoothedRPM));
 
     if (finalOutput < 300)   RPM_4wheel = 300;
     else if (finalOutput > 6000)    RPM_4wheel = 6000;
     else RPM_4wheel = finalOutput;
 
+    g_frameCount++;
     TotalFftTime = CpuTimer0.InterruptCount - fftTimeStart;
 
     return 1;
@@ -483,7 +518,7 @@ Uint16 FpuFftTick_3Cyl(Uint8 cylinder)
     } else {
         Proc_crank = PrevCrank;                     // if k_crank=0, proccrank = prevcrank
     }
-    if (Noise_Floor < 0.5f) Proc_crank = 0.0f;        // added to remove k_crank from calculation in case unplugged sensor, noise floor increased if sqrt not used
+    if (Noise_Floor < 0.1f) Proc_crank = 0.0f;        // added to remove k_crank from calculation in case unplugged sensor, noise floor increased if sqrt not used
 
     float a1 = 0.40;
     smooth_k_crank = (a1 * (float)Proc_crank) + ((1.0f - a1) * smooth_k_crank);
@@ -548,15 +583,17 @@ Uint16 FpuFftTick_3Cyl(Uint8 cylinder)
         PrevCrank = k_crank;
     }
 
-    finalOutput = JumpFilter_Update(&RPM_Filter, (Uint16)(rpm_crank+0.5f));
+//    finalOutput = JumpFilter_Update(&RPM_Filter, (Uint16)(rpm_crank+0.5f));
+    finalOutput = (Uint16)(rpm_crank+0.5f);
 
     if (finalOutput < 300)   RPM_4wheel = 300;
     else if (finalOutput > 6000)    RPM_4wheel = 6000;
     else RPM_4wheel = finalOutput;
 
+    g_frameCount++;
     TotalFftTime = CpuTimer0.InterruptCount - fftTimeStart;
 
-    if (accept && hasMeas && (Noise_Floor >= 0.5f))
+    if (accept && hasMeas && (Noise_Floor >= 0.25f))
     {
         t_n3 = t_n2;
         t_n2 = t_n1;
@@ -594,6 +631,19 @@ static Uint16 RpmValue(float peak_freq, Uint8 cylinder, Uint16 RPM)
 
     return calculatedRPM;
 }
+
+//static Uint16 RpmValue(float f, Uint8 cyl, Uint16 prev)
+//{
+//    float rpm = (f * 60.0f) / cyl;
+//    Uint8 n;
+//    if (prev > 0) {
+//        for (n = 5; n >= 2; n--) {          // check 5x..2x
+//            float cand = rpm / n;
+//            if (fabsf(cand - prev) < 0.25f * prev) { rpm = cand; break; }
+//        }
+//    }
+//    return (Uint16)(rpm + 0.5f);
+//}
 
 void Rpm4WheelCalcTask()
 {
@@ -710,7 +760,7 @@ float GetCrankPeak(const float *mag, Uint16 fftSize, float PrevRPM)
 
     Noise_Floor = EstimateNoiseFloor(mag);              // getting avg noise floor
 
-    if (Noise_Floor > 0.5f) {                             // doing the calculation only sensor is plugged. noise floor increased if sqrt not used
+    if (Noise_Floor > 0.25f) {                             // doing the calculation only sensor is plugged. noise floor increased if sqrt not used
         minCrankMag = 5.0f * Noise_Floor;               //ford = 1.5x //tigor(cng) 1.25x
     } else {
         return 0.0f;

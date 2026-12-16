@@ -26,6 +26,10 @@
 #include "SCI.h"
 #include "CPUTimer.h"
 #include "RPMcalculation.h"
+#include "RPM_ADXL.h"
+
+extern Uint16 g_frameCount;
+extern Uint32 TotalFftTime;
 
 volatile uint16_t g_log_enable = 0;   // 0 = stop, 1 = star
 
@@ -201,6 +205,17 @@ void SciHelloTask_1s(void)
     if ((now - lastTick) >= LOG_EVERY_TICKS)
     {
         lastTick = now;
+        static Uint32 lastN = 0, lastNow = 0;
+        static Uint16 lastF = 0;
+        Uint32 n = AdxlGetSampleCount();
+        SciaMsg("R , ");
+        SciaVal((Uint16)(n - lastN));            SciaMsg(" , ");   // samples in interval
+        SciaVal((Uint16)(now - lastNow));        SciaMsg(" , ");   // elapsed ms
+        SciaVal(g_drdyDropped);                  SciaMsg(" , ");   // dropped DRDY
+        SciaVal((Uint16)(g_frameCount - lastF)); SciaMsg(" , ");   // FFT frames in interval
+        SciaVal((Uint16)TotalFftTime);                             // last frame time, ms
+        SciaMsg("\r\n");
+        lastN = n; lastNow = now; lastF = g_frameCount;
 //        SciaMsg("HELLO\r\n");
         if (Mode == 4)
         {
@@ -220,7 +235,8 @@ void SciHelloTask_1s(void)
         {
             SciaMsg("S , ");
             SciaVal((Uint16)(finalOutput));     SciaMsg(" , ");
-			SciaVal((Uint16)(Noise_Floor + 0.5f));      SciaMsg(" , ");
+			SciaVal((Uint16)(Noise_Floor*100));      SciaMsg(" , ");
+			SciaVal((Uint16)(k_crank));      SciaMsg(" , ");
             SciaVal((Uint16)(B1.k + 0.5f));     SciaMsg(" , ");
             SciaVal((Uint16)(B1max+0.5f));    SciaMsg(" , ");
             SciaVal((Uint16)(B15.k+0.5f));    SciaMsg(" , ");

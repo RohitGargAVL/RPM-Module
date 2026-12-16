@@ -53,6 +53,7 @@ extern float smoothedRPM;
 extern Uint16 RPM[RPM_COUNTS];
 extern Uint16 finalOutput;
 extern float Noise_Floor;
+extern float k_crank;
 extern float  RFFTmagBuff[RFFT_SIZE/2+1];
 
 

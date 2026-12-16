@@ -21,8 +21,6 @@
 #pragma CODE_SECTION(cpu_timer1_isr, "ramfuncs");
 #pragma CODE_SECTION(ecap2_isr, "ramfuncs");
 #pragma CODE_SECTION(AdxlBufferTick, "ramfuncs");
-#pragma CODE_SECTION(FpuFftTick, "ramfuncs");
-#pragma CODE_SECTION(FpuFftTick_3Cyl, "ramfuncs");
 
 /*Globals*/
 Uint16  Sensor_count= 0 ;
@@ -72,7 +70,9 @@ void main(void)
     /*Infinite Loop*/
     if(!GpioDataRegs.GPADAT.bit.GPIO23)
     {
-        while(1){
+        AdxlDrdyHold();
+        while(1)
+        {
             if(0 == CpuTimer0.InterruptCount % 500)
             {
                 AdxlBufferTick(); //moved to timer0_isr
@@ -124,6 +124,7 @@ void ApplicationInitialize()
     InitPieVectTable();
 
     memcpy(&RamfuncsRunStart, &RamfuncsLoadStart, (Uint32)&RamfuncsLoadSize);
+    AdxlDrdyInit();
 
     /*ECapture initialization*/
     ECaptureInit();
@@ -148,16 +149,18 @@ void ApplicationInitialize()
     /*Initialize GPIO pin for push button to switch between 2 wheeler and 4 Wheeler*/
     InitButton(pButton);
 
+    /*Initialize Ring Buffer to store sensor data*/
+    AdxlBufferInit(&ADXL_ringBuffer_X, (float*)test_inputX, 1024);
+    AdxlBufferInit(&ADXL_ringBuffer_Y, (float*)test_inputY, 1024);
+    AdxlBufferInit(&ADXL_ringBuffer_Z, (float*)test_inputZ, 1024);
+
     /*Initialize ADXL Vibration Sensor*/
     AdxlInit();
 
     /*Initialize LCD Display*/
     RpmDisplayInit();
 
-    /*Initialize Ring Buffer to store sensor data*/
-    AdxlBufferInit(&ADXL_ringBuffer_X, (float*)test_inputX, 1024);
-    AdxlBufferInit(&ADXL_ringBuffer_Y, (float*)test_inputY, 1024);
-    AdxlBufferInit(&ADXL_ringBuffer_Z, (float*)test_inputZ, 1024);
+
 
     /*Initialize Timers*/
     TimerInit();
