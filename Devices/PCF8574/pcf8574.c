@@ -141,11 +141,11 @@ void Hd44780Pcf8574ePulse (char data)
   // ----------------------------------
   TWI_Transmit_Byte(data | PCF8574_PIN_E);
   // PWeh delay time > 450ns
-  DELAY_US(100);//_delay_us(0.5);
+  DELAY_US(25);//_delay_us(0.5);
   // E down
   TWI_Transmit_Byte(data & ~PCF8574_PIN_E);
   // PWeh delay time > 450ns
-  DELAY_US(100);// _delay_us(0.5);
+  DELAY_US(25);// _delay_us(0.5);
 }
 
 /**
@@ -229,6 +229,11 @@ void Hd44780Pcf8574SendInstruction (char addr, char instruction)
   // check BF
   //HD44780_PCF8574_CheckBF(addr);
   DELAY_US(10); //_delay_ms(50);
+
+  if (instruction == HD44780_DISP_CLEAR || instruction == HD44780_RETURN_HOME)
+      DELAY_US(2000);
+  else
+      DELAY_US(50);
 }
 
 /**

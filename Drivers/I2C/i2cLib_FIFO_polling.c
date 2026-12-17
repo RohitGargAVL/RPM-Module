@@ -118,7 +118,7 @@ I2CAInit(void)
     //
     // I2CCLK = SYSCLK/(I2CPSC+1)
     //
-    I2caRegs.I2CPSC.all = 3;        // Prescaler - need 7-12 Mhz on module clk
+    I2caRegs.I2CPSC.all = 8;        // Prescaler - need 7-12 Mhz on module clk
 
     //
     // Configure I2CCLKL/I2CCLKH for 100KHz SCL clock

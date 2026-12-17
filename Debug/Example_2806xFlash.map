@@ -1,7 +1,7 @@
 ******************************************************************************
              TMS320C2000 Linker PC v22.6.1                     
 ******************************************************************************
->> Linked Wed Dec 16 15:04:09 2026
+>> Linked Thu Dec 17 09:14:48 2026
 
 OUTPUT FILE NAME:   <Example_2806xFlash.out>
 ENTRY POINT SYMBOL: "code_start"  address: 003f7ff6
@@ -22,7 +22,7 @@ PAGE 0:
   FLASHD                003e8000   00004000  0000057a  00003a86  RWIX
   FLASHC                003ec000   00004000  00000000  00004000  RWIX
   FLASHB                003f0000   00004000  00000000  00004000  RWIX
-  FLASHA                003f4000   00003f80  000032bb  00000cc5  RWIX
+  FLASHA                003f4000   00003f80  000032f9  00000c87  RWIX
   CSM_RSVD              003f7f80   00000076  00000076  00000000  RWIX
   BEGIN                 003f7ff6   00000002  00000002  00000000  RWIX
   CSM_PWL_P0            003f7ff8   00000008  00000008  00000000  RWIX
@@ -107,25 +107,25 @@ SECTION ALLOCATION MAP
  output                                  attributes/
 section   page    origin      length       input sections
 --------  ----  ----------  ----------   ----------------
-.cinit     0    003f7038    00000284     
-                  003f7038    00000140     RPMcalculation4.obj (.cinit)
-                  003f7178    00000047     RPM_Display.obj (.cinit)
-                  003f71bf    00000041     filterFIR.obj (.cinit:_fir_coefficient)
-                  003f7200    00000031     RPM_ADXL.obj (.cinit)
-                  003f7231    0000002b     application.obj (.cinit)
-                  003f725c    0000001b     SCI.obj (.cinit)
-                  003f7277    0000000e     rts2800_fpu32.lib : exit.c.obj (.cinit)
-                  003f7285    0000000c     ECAP.obj (.cinit)
-                  003f7291    00000005     CPUTimer.obj (.cinit)
-                  003f7296    00000005     ECAP.obj (.cinit:_ECap2Val)
-                  003f729b    00000005     rts2800_fpu32.lib : _lock.c.obj (.cinit:__lock)
-                  003f72a0    00000005                       : _lock.c.obj (.cinit:__unlock)
-                  003f72a5    00000005     button.obj (.cinit)
-                  003f72aa    00000004     Main.obj (.cinit)
-                  003f72ae    00000004     RPMcalculation4.obj (.cinit:_RPM)
-                  003f72b2    00000004     hd44780.obj (.cinit)
-                  003f72b6    00000004     rts2800_fpu32.lib : errno.c.obj (.cinit)
-                  003f72ba    00000002     --HOLE-- [fill = 0]
+.cinit     0    003f7076    00000284     
+                  003f7076    00000140     RPMcalculation4.obj (.cinit)
+                  003f71b6    00000047     RPM_Display.obj (.cinit)
+                  003f71fd    00000041     filterFIR.obj (.cinit:_fir_coefficient)
+                  003f723e    00000031     RPM_ADXL.obj (.cinit)
+                  003f726f    0000002b     application.obj (.cinit)
+                  003f729a    0000001b     SCI.obj (.cinit)
+                  003f72b5    0000000e     rts2800_fpu32.lib : exit.c.obj (.cinit)
+                  003f72c3    0000000c     ECAP.obj (.cinit)
+                  003f72cf    00000005     CPUTimer.obj (.cinit)
+                  003f72d4    00000005     ECAP.obj (.cinit:_ECap2Val)
+                  003f72d9    00000005     rts2800_fpu32.lib : _lock.c.obj (.cinit:__lock)
+                  003f72de    00000005                       : _lock.c.obj (.cinit:__unlock)
+                  003f72e3    00000005     button.obj (.cinit)
+                  003f72e8    00000004     Main.obj (.cinit)
+                  003f72ec    00000004     RPMcalculation4.obj (.cinit:_RPM)
+                  003f72f0    00000004     hd44780.obj (.cinit)
+                  003f72f4    00000004     rts2800_fpu32.lib : errno.c.obj (.cinit)
+                  003f72f8    00000002     --HOLE-- [fill = 0]
 
 .pinit     0    003f4000    00000000     UNINITIALIZED
 
@@ -149,18 +149,18 @@ csmpasswds
 .stack     1    00000050    00000200     UNINITIALIZED
                   00000050    00000200     --HOLE--
 
-.econst    0    003f6904    00000734     
-                  003f6904    00000400     RPMcalculation4.obj (.econst:_fftWindow)
-                  003f6d04    00000189     RPM_Display.obj (.econst:.string)
-                  003f6e8d    00000001     --HOLE-- [fill = 0]
-                  003f6e8e    00000100     F2806x_PieVect.obj (.econst:_PieVectTableInit)
-                  003f6f8e    00000097     SCI.obj (.econst:.string)
-                  003f7025    00000001     --HOLE-- [fill = 0]
-                  003f7026    00000008     RPMcalculation4.obj (.econst:_$P$T0$21)
-                  003f702e    00000004     RPM_Display.obj (.econst:_$P$T0$11)
-                  003f7032    00000002     ECAP.obj (.econst)
-                  003f7034    00000002     rts2800_fpu32.lib : s_ceilf.c.obj (.econst)
-                  003f7036    00000002                       : s_floorf.c.obj (.econst)
+.econst    0    003f6942    00000734     
+                  003f6942    00000400     RPMcalculation4.obj (.econst:_fftWindow)
+                  003f6d42    00000189     RPM_Display.obj (.econst:.string)
+                  003f6ecb    00000001     --HOLE-- [fill = 0]
+                  003f6ecc    00000100     F2806x_PieVect.obj (.econst:_PieVectTableInit)
+                  003f6fcc    00000097     SCI.obj (.econst:.string)
+                  003f7063    00000001     --HOLE-- [fill = 0]
+                  003f7064    00000008     RPMcalculation4.obj (.econst:_$P$T0$21)
+                  003f706c    00000004     RPM_Display.obj (.econst:_$P$T0$11)
+                  003f7070    00000002     ECAP.obj (.econst)
+                  003f7072    00000002     rts2800_fpu32.lib : s_ceilf.c.obj (.econst)
+                  003f7074    00000002                       : s_floorf.c.obj (.econst)
 
 DevEmuRegsFile 
 *          1    00000880    00000004     UNINITIALIZED
@@ -411,54 +411,54 @@ CsmPwlFile
 *          1    003f7ff8    00000008     UNINITIALIZED
                   003f7ff8    00000008     F2806x_GlobalVariableDefs.obj (CsmPwlFile)
 
-.text      0    003f4000    00002903     
+.text      0    003f4000    00002941     
                   003f4000    000006d0     RPMcalculation4.obj (.text)
-                  003f46d0    00000634     RPM_Display.obj (.text)
-                  003f4d04    000003d6     SCI.obj (.text)
-                  003f50da    0000039b     F2806x_DefaultIsr.obj (.text:retain)
-                  003f5475    000001f2     pcf8574.obj (.text)
-                  003f5667    000001ba     RPM_ADXL.obj (.text)
-                  003f5821    00000190     F2806x_SysCtrl.obj (.text)
-                  003f59b1    0000018c     i2cLib_FIFO_polling.obj (.text)
-                  003f5b3d    0000013e     button.obj (.text)
-                  003f5c7b    00000139     CPUTimer.obj (.text)
-                  003f5db4    0000011d     adxl359.obj (.text)
-                  003f5ed1    00000001     rts2800_fpu32.lib : startup.c.obj (.text)
-                  003f5ed2    0000011d     c28x_fpu_dsp_library.lib : RFFT_f32.obj (.text)
-                  003f5fef    000000f8     filterFIR.obj (.text)
-                  003f60e7    000000df     Main.obj (.text)
-                  003f61c6    0000009a     ECAP.obj (.text)
-                  003f6260    00000088     rts2800_fpu32.lib : fs_div28.asm.obj (.text)
-                  003f62e8    0000006d     SPI.obj (.text)
-                  003f6355    0000006c     c28x_fpu_dsp_library.lib : RFFT_f32_sincostable.obj (.text)
-                  003f63c1    00000066     CPUTimer.obj (.text:retain)
-                  003f6427    00000066     rts2800_fpu32.lib : s_sinf.c.obj (.text)
-                  003f648d    00000063                       : s_cosf.c.obj (.text)
-                  003f64f0    00000059                       : s_floorf.c.obj (.text)
-                  003f6549    00000058                       : s_ceilf.c.obj (.text)
-                  003f65a1    00000056                       : boot28.asm.obj (.text)
-                  003f65f7    0000004f     RingBuff.obj (.text)
-                  003f6646    0000004c     F2806x_Spi.obj (.text)
-                  003f6692    00000047     ECAP.obj (.text:retain)
-                  003f66d9    00000044     c28x_fpu_dsp_library.lib : RFFT_f32_mag.obj (.text)
-                  003f671d    00000036     application.obj (.text)
-                  003f6753    0000002a     rts2800_fpu32.lib : l_div28.asm.obj (.text)
-                  003f677d    00000029                       : exit.c.obj (.text)
-                  003f67a6    00000028     F2806x_PieCtrl.obj (.text)
-                  003f67ce    00000028     hd44780.obj (.text)
-                  003f67f6    00000027     rts2800_fpu32.lib : e_sqrtf.c.obj (.text)
-                  003f681d    00000026     F2806x_PieVect.obj (.text)
-                  003f6843    00000001     --HOLE-- [fill = 0]
-                  003f6844    00000025     RFFT_f32_win.obj (.text)
-                  003f6869    00000024     rts2800_fpu32.lib : cpy_tbl.c.obj (.text)
-                  003f688d    00000022                       : i_div28.asm.obj (.text)
-                  003f68af    0000001d                       : memcpy.c.obj (.text)
-                  003f68cc    00000012                       : args_main.c.obj (.text)
-                  003f68de    0000000b                       : u_div28.asm.obj (.text)
-                  003f68e9    00000009                       : _lock.c.obj (.text)
-                  003f68f2    00000008     F2806x_CodeStartBranch.obj (.text)
-                  003f68fa    00000007     rts2800_fpu32.lib : memset.c.obj (.text)
-                  003f6901    00000002                       : pre_init.c.obj (.text)
+                  003f46d0    00000663     RPM_Display.obj (.text)
+                  003f4d33    000003d6     SCI.obj (.text)
+                  003f5109    0000039b     F2806x_DefaultIsr.obj (.text:retain)
+                  003f54a4    00000201     pcf8574.obj (.text)
+                  003f56a5    000001ba     RPM_ADXL.obj (.text)
+                  003f585f    00000190     F2806x_SysCtrl.obj (.text)
+                  003f59ef    0000018c     i2cLib_FIFO_polling.obj (.text)
+                  003f5b7b    0000013e     button.obj (.text)
+                  003f5cb9    00000139     CPUTimer.obj (.text)
+                  003f5df2    0000011d     adxl359.obj (.text)
+                  003f5f0f    00000001     rts2800_fpu32.lib : startup.c.obj (.text)
+                  003f5f10    0000011d     c28x_fpu_dsp_library.lib : RFFT_f32.obj (.text)
+                  003f602d    000000f8     filterFIR.obj (.text)
+                  003f6125    000000df     Main.obj (.text)
+                  003f6204    0000009a     ECAP.obj (.text)
+                  003f629e    00000088     rts2800_fpu32.lib : fs_div28.asm.obj (.text)
+                  003f6326    0000006d     SPI.obj (.text)
+                  003f6393    0000006c     c28x_fpu_dsp_library.lib : RFFT_f32_sincostable.obj (.text)
+                  003f63ff    00000066     CPUTimer.obj (.text:retain)
+                  003f6465    00000066     rts2800_fpu32.lib : s_sinf.c.obj (.text)
+                  003f64cb    00000063                       : s_cosf.c.obj (.text)
+                  003f652e    00000059                       : s_floorf.c.obj (.text)
+                  003f6587    00000058                       : s_ceilf.c.obj (.text)
+                  003f65df    00000056                       : boot28.asm.obj (.text)
+                  003f6635    0000004f     RingBuff.obj (.text)
+                  003f6684    0000004c     F2806x_Spi.obj (.text)
+                  003f66d0    00000047     ECAP.obj (.text:retain)
+                  003f6717    00000044     c28x_fpu_dsp_library.lib : RFFT_f32_mag.obj (.text)
+                  003f675b    00000036     application.obj (.text)
+                  003f6791    0000002a     rts2800_fpu32.lib : l_div28.asm.obj (.text)
+                  003f67bb    00000029                       : exit.c.obj (.text)
+                  003f67e4    00000028     F2806x_PieCtrl.obj (.text)
+                  003f680c    00000028     hd44780.obj (.text)
+                  003f6834    00000027     rts2800_fpu32.lib : e_sqrtf.c.obj (.text)
+                  003f685b    00000026     F2806x_PieVect.obj (.text)
+                  003f6881    00000001     --HOLE-- [fill = 0]
+                  003f6882    00000025     RFFT_f32_win.obj (.text)
+                  003f68a7    00000024     rts2800_fpu32.lib : cpy_tbl.c.obj (.text)
+                  003f68cb    00000022                       : i_div28.asm.obj (.text)
+                  003f68ed    0000001d                       : memcpy.c.obj (.text)
+                  003f690a    00000012                       : args_main.c.obj (.text)
+                  003f691c    0000000b                       : u_div28.asm.obj (.text)
+                  003f6927    00000009                       : _lock.c.obj (.text)
+                  003f6930    00000008     F2806x_CodeStartBranch.obj (.text)
+                  003f6938    00000007     rts2800_fpu32.lib : memset.c.obj (.text)
+                  003f693f    00000002                       : pre_init.c.obj (.text)
 
 .ebss.1    1    0000a000    000046bd     UNINITIALIZED
                   0000a000    00000800     RPMcalculation4.obj (.ebss:_RFFTinBuff)
@@ -542,9 +542,9 @@ MODULE SUMMARY
        Total:                          4360    1356               16579             
                                                                                     
     .\AMS_Drivers\RpmDisplay\
-       RPM_Display.obj                 1588    468                150               
+       RPM_Display.obj                 1635    468                150               
     +--+-------------------------------+-------+------------------+--------------------+
-       Total:                          1588    468                150               
+       Total:                          1635    468                150               
                                                                                     
     .\Devices\ADXL359\
        adxl359.obj                     285     0                  0                 
@@ -557,9 +557,9 @@ MODULE SUMMARY
        Total:                          40      4                  14                
                                                                                     
     .\Devices\PCF8574\
-       pcf8574.obj                     498     0                  0                 
+       pcf8574.obj                     513     0                  0                 
     +--+-------------------------------+-------+------------------+--------------------+
-       Total:                          498     0                  0                 
+       Total:                          513     0                  0                 
                                                                                     
     .\Devices\PushButton\
        button.obj                      318     5                  12                
@@ -638,7 +638,7 @@ MODULE SUMMARY
                                                                                     
        Stack:                          0       0                  512               
     +--+-------------------------------+-------+------------------+--------------------+
-       Grand Total:                    13304   2610               29634             
+       Grand Total:                    13366   2610               29634             
 
 
 GLOBAL DATA SYMBOLS: SORTED BY DATA PAGE
@@ -907,11 +907,11 @@ address     data page           name
 
 003d7e80    f5fa (003d7e80)     _PartIdRegs
 
-003f6904    fda4 (003f6900)     _fftWindow
+003f6942    fda5 (003f6940)     _fftWindow
 
-003f6e8e    fdba (003f6e80)     _PieVectTableInit
+003f6ecc    fdbb (003f6ec0)     _PieVectTableInit
 
-003f7032    fdc0 (003f7000)     _RPMtoFrequency
+003f7070    fdc1 (003f7040)     _RPMtoFrequency
 
 003f7ff8    fdff (003f7fc0)     _CsmPwl
 
@@ -921,50 +921,50 @@ GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name
 page  address   name                                  
 ----  -------   ----                                  
 abs   ffffffff  .text                                 
-0     003f677d  C$$EXIT                               
-0     003f6260  FS$$DIV                               
-0     003f688d  I$$DIV                                
-0     003f689e  I$$MOD                                
-0     003f6753  L$$DIV                                
-0     003f6762  L$$MOD                                
-0     003f68de  U$$DIV                                
-0     003f68e3  U$$MOD                                
-0     003f6770  UL$$DIV                               
-0     003f6777  UL$$MOD                               
-0     003f5198  _ADCINT1_ISR                          
-0     003f51a2  _ADCINT2_ISR                          
-0     003f53aa  _ADCINT3_ISR                          
-0     003f53b4  _ADCINT4_ISR                          
-0     003f53be  _ADCINT5_ISR                          
-0     003f53c8  _ADCINT6_ISR                          
-0     003f53d2  _ADCINT7_ISR                          
-0     003f53dc  _ADCINT8_ISR                          
-0     003f51c0  _ADCINT9_ISR                          
-0     003f5ebd  _ADXL359_AccDataConv                  
-0     003f5eae  _ADXL359_Standby                      
-0     003f5ea0  _ADXL359_Startup                      
-0     003f5dbd  _ADXL359_readRegister                 
-0     003f5df2  _ADXL359_readXYZ                      
-0     003f5e85  _ADXL359_setupFilter_2wheel           
-0     003f5e77  _ADXL359_setupFilter_4wheel           
-0     003f5e92  _ADXL359_setupRange                   
-0     003f5dd1  _ADXL359_writeRegister                
+0     003f67bb  C$$EXIT                               
+0     003f629e  FS$$DIV                               
+0     003f68cb  I$$DIV                                
+0     003f68dc  I$$MOD                                
+0     003f6791  L$$DIV                                
+0     003f67a0  L$$MOD                                
+0     003f691c  U$$DIV                                
+0     003f6921  U$$MOD                                
+0     003f67ae  UL$$DIV                               
+0     003f67b5  UL$$MOD                               
+0     003f51c7  _ADCINT1_ISR                          
+0     003f51d1  _ADCINT2_ISR                          
+0     003f53d9  _ADCINT3_ISR                          
+0     003f53e3  _ADCINT4_ISR                          
+0     003f53ed  _ADCINT5_ISR                          
+0     003f53f7  _ADCINT6_ISR                          
+0     003f5401  _ADCINT7_ISR                          
+0     003f540b  _ADCINT8_ISR                          
+0     003f51ef  _ADCINT9_ISR                          
+0     003f5efb  _ADXL359_AccDataConv                  
+0     003f5eec  _ADXL359_Standby                      
+0     003f5ede  _ADXL359_Startup                      
+0     003f5dfb  _ADXL359_readRegister                 
+0     003f5e30  _ADXL359_readXYZ                      
+0     003f5ec3  _ADXL359_setupFilter_2wheel           
+0     003f5eb5  _ADXL359_setupFilter_4wheel           
+0     003f5ed0  _ADXL359_setupRange                   
+0     003f5e0f  _ADXL359_writeRegister                
 1     0000e790  _ADXL_ringBuffer_X                    
 1     0000e798  _ADXL_ringBuffer_Y                    
 1     0000e7a0  _ADXL_ringBuffer_Z                    
 0     003f44d2  _AccumulateFFTMag                     
 1     00007100  _AdcRegs                              
 1     00000b00  _AdcResult                            
-0     003f57b0  _AdxlBufferInit                       
-0     003f57bb  _AdxlBufferReset                      
-0     003f57c1  _AdxlBufferTick                       
-0     003f5717  _AdxlDrdyHold                         
-0     003f56f0  _AdxlDrdyInit                         
-0     003f5720  _AdxlDrdyRelease                      
-0     003f575a  _AdxlGetSampleCount                   
-0     003f5766  _AdxlInit                             
-0     003f6124  _ApplicationInitialize                
-0     003f57f8  _AxisSelection                        
+0     003f57ee  _AdxlBufferInit                       
+0     003f57f9  _AdxlBufferReset                      
+0     003f57ff  _AdxlBufferTick                       
+0     003f5755  _AdxlDrdyHold                         
+0     003f572e  _AdxlDrdyInit                         
+0     003f575e  _AdxlDrdyRelease                      
+0     003f5798  _AdxlGetSampleCount                   
+0     003f57a4  _AdxlInit                             
+0     003f6162  _ApplicationInitialize                
+0     003f5836  _AxisSelection                        
 1     0000e590  _B05                                  
 1     0000e546  _B05max                               
 1     0000e598  _B066                                 
@@ -978,28 +978,28 @@ abs   ffffffff  .text
 1     0000e5a8  _B3                                   
 1     0000e54a  _B3max                                
 1     0000e774  _Button                               
-0     003f5bbb  _ButtonPressStateMachine              
-0     003f5c35  _ButtonSubState                       
-0     003f5c60  _ButtonSubState2                      
+0     003f5bf9  _ButtonPressStateMachine              
+0     003f5c73  _ButtonSubState                       
+0     003f5c9e  _ButtonSubState2                      
 1     0000e7c2  _CALCTIME                             
-0     003f53e6  _CLA1_INT1_ISR                        
-0     003f53f0  _CLA1_INT2_ISR                        
-0     003f53fa  _CLA1_INT3_ISR                        
-0     003f5404  _CLA1_INT4_ISR                        
-0     003f540e  _CLA1_INT5_ISR                        
-0     003f5418  _CLA1_INT6_ISR                        
-0     003f5422  _CLA1_INT7_ISR                        
-0     003f542c  _CLA1_INT8_ISR                        
+0     003f5415  _CLA1_INT1_ISR                        
+0     003f541f  _CLA1_INT2_ISR                        
+0     003f5429  _CLA1_INT3_ISR                        
+0     003f5433  _CLA1_INT4_ISR                        
+0     003f543d  _CLA1_INT5_ISR                        
+0     003f5447  _CLA1_INT6_ISR                        
+0     003f5451  _CLA1_INT7_ISR                        
+0     003f545b  _CLA1_INT8_ISR                        
 0     003f4055  _CalculationButtonStateMachine        
-0     003f5af7  _CheckBusStatus                       
+0     003f5b35  _CheckBusStatus                       
 1     00001400  _Cla1Regs                             
 1     0000c800  _CombinedMag                          
 1     00006400  _Comp1Regs                            
 1     00006420  _Comp2Regs                            
 1     00006440  _Comp3Regs                            
 0     003f4b25  _CompareData                          
-0     003f5cbc  _ConfigCpuTimer                       
-0     003f5cf7  _ConfigCpuTimer_Dint                  
+0     003f5cfa  _ConfigCpuTimer                       
+0     003f5d35  _ConfigCpuTimer_Dint                  
 1     0000e5bc  _ControlAddr                          
 1     0000e526  _CountOfTimperiod                     
 1     0000e742  _CpuTimer0                            
@@ -1010,33 +1010,33 @@ abs   ffffffff  .text
 1     00000c10  _CpuTimer2Regs                        
 1     003f7ff8  _CsmPwl                               
 1     00000ae0  _CsmRegs                              
-0     003f5925  _CsmUnlock                            
-0     003f50ee  _DATALOG_ISR                          
-0     003f531e  _DINTCH1_ISR                          
-0     003f5328  _DINTCH2_ISR                          
-0     003f5332  _DINTCH3_ISR                          
-0     003f533c  _DINTCH4_ISR                          
-0     003f5346  _DINTCH5_ISR                          
-0     003f5350  _DINTCH6_ISR                          
+0     003f5963  _CsmUnlock                            
+0     003f511d  _DATALOG_ISR                          
+0     003f534d  _DINTCH1_ISR                          
+0     003f5357  _DINTCH2_ISR                          
+0     003f5361  _DINTCH3_ISR                          
+0     003f536b  _DINTCH4_ISR                          
+0     003f5375  _DINTCH5_ISR                          
+0     003f537f  _DINTCH6_ISR                          
 1     0000e7c8  _DISPLAYTIME                          
 1     0000e7ab  _DISPLAY_RESET_FLAG                   
 1     0000e7c1  _DISPLAY_TASK_DELAY                   
 0     00008576  _DSP28x_usDelay                       
-0     003f605b  _DesignBandpassFilterCoeff            
+0     003f6099  _DesignBandpassFilterCoeff            
 1     00000880  _DevEmuRegs                           
-0     003f5845  _DisableDog                           
+0     003f5883  _DisableDog                           
 0     003f46d0  _DisplayButtonStateMachine            
 0     003f4c0d  _DisplayClampOrSensor                 
 0     003f4c57  _DisplayCylinder                      
 0     003f4b3f  _DisplayError                         
-0     003f4cf6  _DisplayRefresh                       
+0     003f4d26  _DisplayRefresh                       
 0     003f4b8d  _DisplayRegValue                      
 1     00001000  _DmaRegs                              
-0     003f5396  _ECAN0INTA_ISR                        
-0     003f53a0  _ECAN1INTA_ISR                        
-0     003f527e  _ECAP1_INT_ISR                        
-0     003f5288  _ECAP2_INT_ISR                        
-0     003f5292  _ECAP3_INT_ISR                        
+0     003f53c5  _ECAN0INTA_ISR                        
+0     003f53cf  _ECAN1INTA_ISR                        
+0     003f52ad  _ECAP1_INT_ISR                        
+0     003f52b7  _ECAP2_INT_ISR                        
+0     003f52c1  _ECAP3_INT_ISR                        
 1     00006040  _ECanaLAMRegs                         
 1     000060c0  _ECanaMOTORegs                        
 1     00006080  _ECanaMOTSRegs                        
@@ -1046,26 +1046,26 @@ abs   ffffffff  .text
 1     00006a20  _ECap2Regs                            
 1     0000e400  _ECap2Val                             
 1     00006a40  _ECap3Regs                            
-0     003f6229  _ECaptureAPWMInit                     
-0     003f61e0  _ECaptureInit                         
-0     003f5454  _EMPTY_ISR                            
-0     003f5102  _EMUINT_ISR                           
-0     003f522e  _EPWM1_INT_ISR                        
-0     003f51de  _EPWM1_TZINT_ISR                      
-0     003f5238  _EPWM2_INT_ISR                        
-0     003f51e8  _EPWM2_TZINT_ISR                      
-0     003f5242  _EPWM3_INT_ISR                        
-0     003f51f2  _EPWM3_TZINT_ISR                      
-0     003f524c  _EPWM4_INT_ISR                        
-0     003f51fc  _EPWM4_TZINT_ISR                      
-0     003f5256  _EPWM5_INT_ISR                        
-0     003f5206  _EPWM5_TZINT_ISR                      
-0     003f5260  _EPWM6_INT_ISR                        
-0     003f5210  _EPWM6_TZINT_ISR                      
-0     003f526a  _EPWM7_INT_ISR                        
-0     003f521a  _EPWM7_TZINT_ISR                      
-0     003f5274  _EPWM8_INT_ISR                        
-0     003f5224  _EPWM8_TZINT_ISR                      
+0     003f6267  _ECaptureAPWMInit                     
+0     003f621e  _ECaptureInit                         
+0     003f5483  _EMPTY_ISR                            
+0     003f5131  _EMUINT_ISR                           
+0     003f525d  _EPWM1_INT_ISR                        
+0     003f520d  _EPWM1_TZINT_ISR                      
+0     003f5267  _EPWM2_INT_ISR                        
+0     003f5217  _EPWM2_TZINT_ISR                      
+0     003f5271  _EPWM3_INT_ISR                        
+0     003f5221  _EPWM3_TZINT_ISR                      
+0     003f527b  _EPWM4_INT_ISR                        
+0     003f522b  _EPWM4_TZINT_ISR                      
+0     003f5285  _EPWM5_INT_ISR                        
+0     003f5235  _EPWM5_TZINT_ISR                      
+0     003f528f  _EPWM6_INT_ISR                        
+0     003f523f  _EPWM6_TZINT_ISR                      
+0     003f5299  _EPWM7_INT_ISR                        
+0     003f5249  _EPWM7_TZINT_ISR                      
+0     003f52a3  _EPWM8_INT_ISR                        
+0     003f5253  _EPWM8_TZINT_ISR                      
 1     00006800  _EPwm1Regs                            
 1     00006840  _EPwm2Regs                            
 1     00006880  _EPwm3Regs                            
@@ -1074,17 +1074,17 @@ abs   ffffffff  .text
 1     00006940  _EPwm6Regs                            
 1     00006980  _EPwm7Regs                            
 1     000069c0  _EPwm8Regs                            
-0     003f52b0  _EQEP1_INT_ISR                        
-0     003f52ba  _EQEP2_INT_ISR                        
+0     003f52df  _EQEP1_INT_ISR                        
+0     003f52e9  _EQEP2_INT_ISR                        
 1     00006b00  _EQep1Regs                            
 1     00006b40  _EQep2Regs                            
 1     00000d01  _EmuBMode                             
 1     00000d00  _EmuKey                               
-0     003f67c5  _EnableInterrupts                     
+0     003f6803  _EnableInterrupts                     
 0     003f44a5  _EstimateNoiseFloor                   
-0     003f599b  _ExtOscSel                            
-0     003f5fef  _FIRFilterInit                        
-0     003f6015  _FIRFilterUpdate                      
+0     003f59d9  _ExtOscSel                            
+0     003f602d  _FIRFilterInit                        
+0     003f6053  _FIRFilterUpdate                      
 1     0000e505  _FirstRPM                             
 1     00000a80  _FlashRegs                            
 1     00000d04  _Flash_CPUScaleFactor                 
@@ -1095,99 +1095,99 @@ abs   ffffffff  .text
 1     00006f80  _GpioCtrlRegs                         
 1     00006fc0  _GpioDataRegs                         
 1     00006fe0  _GpioIntRegs                          
-0     003f54fb  _HD44780PCF8574PositionXY             
-0     003f552d  _HD44780_PCF8574_CursorOff            
-0     003f5526  _HD44780_PCF8574_CursorOn             
-0     003f61b7  _HPF_Init                             
+0     003f5539  _HD44780PCF8574PositionXY             
+0     003f556b  _HD44780_PCF8574_CursorOff            
+0     003f5564  _HD44780_PCF8574_CursorOn             
+0     003f61f5  _HPF_Init                             
 0     003f4035  _HPF_Update                           
-0     003f529c  _HRCAP1_INT_ISR                       
-0     003f52a6  _HRCAP2_INT_ISR                       
-0     003f52c4  _HRCAP3_INT_ISR                       
-0     003f52ce  _HRCAP4_INT_ISR                       
+0     003f52cb  _HRCAP1_INT_ISR                       
+0     003f52d5  _HRCAP2_INT_ISR                       
+0     003f52f3  _HRCAP3_INT_ISR                       
+0     003f52fd  _HRCAP4_INT_ISR                       
 1     00006ac0  _HRCap1Regs                           
 1     00006ae0  _HRCap2Regs                           
 1     00006c80  _HRCap3Regs                           
 1     00006ca0  _HRCap4Regs                           
-0     003f5b0b  _HandleNACK                           
-0     003f5b1d  _HandleNACKandTimeout                 
-0     003f54e4  _Hd44780Pcf8574CheckBF                
-0     003f5534  _Hd44780Pcf8574CursorBlink            
-0     003f5518  _Hd44780Pcf8574DisplayClear           
-0     003f551f  _Hd44780Pcf8574DisplayOn              
-0     003f553b  _Hd44780Pcf8574DrawChar               
-0     003f55e2  _Hd44780Pcf8574DrawFloat              
-0     003f5545  _Hd44780Pcf8574DrawString             
-0     003f5557  _Hd44780Pcf8574DrawValue              
-0     003f5475  _Hd44780Pcf8574Init                   
-0     003f54bf  _Hd44780Pcf8574Send4bitsM4bI          
-0     003f54c8  _Hd44780Pcf8574Send8bitsM4bI          
-0     003f54f3  _Hd44780Pcf8574SendData               
-0     003f54e8  _Hd44780Pcf8574SendInstruction        
-0     003f55b2  _Hd44780Pcf8574Shift                  
-0     003f54ac  _Hd44780Pcf8574ePulse                 
-0     003f59c9  _I2CAInit                             
-0     003f535a  _I2CINT1A_ISR                         
-0     003f5364  _I2CINT2A_ISR                         
-0     003f5a09  _I2CMasterWrite                       
-0     003f59d5  _I2CTxSlaveAddressControlBytes        
-0     003f5a4f  _I2MasterRead                         
+0     003f5b49  _HandleNACK                           
+0     003f5b5b  _HandleNACKandTimeout                 
+0     003f5513  _Hd44780Pcf8574CheckBF                
+0     003f5572  _Hd44780Pcf8574CursorBlink            
+0     003f5556  _Hd44780Pcf8574DisplayClear           
+0     003f555d  _Hd44780Pcf8574DisplayOn              
+0     003f5579  _Hd44780Pcf8574DrawChar               
+0     003f5620  _Hd44780Pcf8574DrawFloat              
+0     003f5583  _Hd44780Pcf8574DrawString             
+0     003f5595  _Hd44780Pcf8574DrawValue              
+0     003f54a4  _Hd44780Pcf8574Init                   
+0     003f54ee  _Hd44780Pcf8574Send4bitsM4bI          
+0     003f54f7  _Hd44780Pcf8574Send8bitsM4bI          
+0     003f5531  _Hd44780Pcf8574SendData               
+0     003f5517  _Hd44780Pcf8574SendInstruction        
+0     003f55f0  _Hd44780Pcf8574Shift                  
+0     003f54db  _Hd44780Pcf8574ePulse                 
+0     003f5a07  _I2CAInit                             
+0     003f5389  _I2CINT1A_ISR                         
+0     003f5393  _I2CINT2A_ISR                         
+0     003f5a47  _I2CMasterWrite                       
+0     003f5a13  _I2CTxSlaveAddressControlBytes        
+0     003f5a8d  _I2MasterRead                         
 1     00007900  _I2caRegs                             
-0     003f5116  _ILLEGAL_ISR                          
-0     003f50da  _INT13_ISR                            
-0     003f50e4  _INT14_ISR                            
-0     003f5b4b  _InitButton                           
-0     003f5c7b  _InitCpuTimers                        
-0     003f61c6  _InitECap1Gpio                        
-0     003f61d2  _InitECap2Gpio                        
+0     003f5145  _ILLEGAL_ISR                          
+0     003f5109  _INT13_ISR                            
+0     003f5113  _INT14_ISR                            
+0     003f5b89  _InitButton                           
+0     003f5cb9  _InitCpuTimers                        
+0     003f6204  _InitECap1Gpio                        
+0     003f6210  _InitECap2Gpio                        
 0     0000855b  _InitFlash                            
-0     003f5b3d  _InitGpioButton                       
-0     003f59b1  _InitI2CGpio                          
-0     003f58cf  _InitPeripheralClocks                 
-0     003f67a6  _InitPieCtrl                          
-0     003f681d  _InitPieVectTable                     
-0     003f584d  _InitPll                              
-0     003f58a1  _InitPll2                             
-0     003f4d13  _InitSci                              
-0     003f4d14  _InitSciGpio                          
-0     003f6646  _InitSpi                              
-0     003f6647  _InitSpiGpio                          
-0     003f664c  _InitSpiaGpio                         
-0     003f667a  _InitSpibGpio                         
-0     003f5821  _InitSysCtrl                          
-0     003f5956  _IntOsc1Sel                           
-0     003f5966  _IntOsc2Sel                           
+0     003f5b7b  _InitGpioButton                       
+0     003f59ef  _InitI2CGpio                          
+0     003f590d  _InitPeripheralClocks                 
+0     003f67e4  _InitPieCtrl                          
+0     003f685b  _InitPieVectTable                     
+0     003f588b  _InitPll                              
+0     003f58df  _InitPll2                             
+0     003f4d42  _InitSci                              
+0     003f4d43  _InitSciGpio                          
+0     003f6684  _InitSpi                              
+0     003f6685  _InitSpiGpio                          
+0     003f668a  _InitSpiaGpio                         
+0     003f66b8  _InitSpibGpio                         
+0     003f585f  _InitSysCtrl                          
+0     003f5994  _IntOsc1Sel                           
+0     003f59a4  _IntOsc2Sel                           
 0     003f4670  _JumpFilter_Update                    
 1     0000e7d2  _LCD                                  
-0     003f544a  _LUF_ISR                              
-0     003f5440  _LVF_ISR                              
-0     003f530a  _MRINTA_ISR                           
-0     003f5314  _MXINTA_ISR                           
+0     003f5479  _LUF_ISR                              
+0     003f546f  _LVF_ISR                              
+0     003f5339  _MRINTA_ISR                           
+0     003f5343  _MXINTA_ISR                           
 1     0000cc00  _MagX                                 
 1     0000d000  _MagY                                 
 1     0000d400  _MagZ                                 
-0     003f610f  _MainInit                             
+0     003f614d  _MainInit                             
 1     00005000  _McbspaRegs                           
 1     0000e504  _Mode                                 
 1     0000e50f  _MountingAxis                         
-0     003f510c  _NMI_ISR                              
+0     003f513b  _NMI_ISR                              
 1     00007060  _NmiIntruptRegs                       
 1     0000e528  _Noise_Floor                          
 1     0000e7a9  _OVERHEAT_TEMP                        
-0     003f5461  _PIE_RESERVED                         
+0     003f5490  _PIE_RESERVED                         
 1     003d7e80  _PartIdRegs                           
 1     00000ce0  _PieCtrlRegs                          
 1     00000d00  _PieVectTable                         
-0     003f6e8e  _PieVectTableInit                     
+0     003f6ecc  _PieVectTableInit                     
 1     0000e534  _PrevCrank                            
 1     0000e536  _Proc_crank                           
 0     003f40b0  _ProcessAxis                          
 1     0000e7c6  _RESETTIME                            
 1     00012000  _RFFTF32Coef                          
 0     003f4656  _RFFT_TwiddleInitOnce                 
-0     003f5ed2  _RFFT_f32                             
-0     003f66d9  _RFFT_f32_mag                         
-0     003f6355  _RFFT_f32_sincostable                 
-0     003f6844  _RFFT_f32_win                         
+0     003f5f10  _RFFT_f32                             
+0     003f6717  _RFFT_f32_mag                         
+0     003f6393  _RFFT_f32_sincostable                 
+0     003f6882  _RFFT_f32_win                         
 1     0000f000  _RFFTin1Buff                          
 1     0000a000  _RFFTinBuff                           
 1     00010000  _RFFTmagBuff                          
@@ -1201,8 +1201,8 @@ abs   ffffffff  .text
 1     0000e7aa  _RPM_CALC_FLAG                        
 1     0000e574  _RPM_Filter                           
 1     0000e7ad  _RPM_INIT_FLAG                        
-0     003f7032  _RPMtoFrequency                       
-0     003f50f8  _RTOSINT_ISR                          
+0     003f7070  _RPMtoFrequency                       
+0     003f5127  _RTOSINT_ISR                          
 0     003e857a  _RamfuncsLoadEnd                      
 abs   0000057a  _RamfuncsLoadSize                     
 0     003e8000  _RamfuncsLoadStart                    
@@ -1217,76 +1217,76 @@ abs   0000057a  _RamfuncsLoadSize
 0     003f4ac6  _RpmDisplayInit                       
 0     003f4afc  _RpmDisplayReset                      
 0     003f4a44  _RpmRawVibrationData                  
-0     003f6246  _RpmTtlPulse                          
+0     003f6284  _RpmTtlPulse                          
 1     0000e5c0  _RxMsgBuffer                          
-0     003f536e  _SCIRXINTA_ISR                        
-0     003f5382  _SCIRXINTB_ISR                        
-0     003f5378  _SCITXINTA_ISR                        
-0     003f538c  _SCITXINTB_ISR                        
-0     003f52e2  _SPIRXINTA_ISR                        
-0     003f52f6  _SPIRXINTB_ISR                        
-0     003f52ec  _SPITXINTA_ISR                        
-0     003f5300  _SPITXINTB_ISR                        
-0     003f630e  _SPI_test_ADXL                        
+0     003f539d  _SCIRXINTA_ISR                        
+0     003f53b1  _SCIRXINTB_ISR                        
+0     003f53a7  _SCITXINTA_ISR                        
+0     003f53bb  _SCITXINTB_ISR                        
+0     003f5311  _SPIRXINTA_ISR                        
+0     003f5325  _SPIRXINTB_ISR                        
+0     003f531b  _SPITXINTA_ISR                        
+0     003f532f  _SPITXINTB_ISR                        
+0     003f634c  _SPI_test_ADXL                        
 1     0000e7c4  _STATESELECTTIME                      
-0     003f5085  _SciCmdTask_StartStop                 
-0     003f4e15  _SciHelloTask_1s                      
-0     003f4dde  _SciInit_115200                       
-0     003f4da8  _SciaDisplayValue                     
-0     003f4d2a  _SciaFifoInit                         
-0     003f4d3e  _SciaMsg                              
+0     003f50b4  _SciCmdTask_StartStop                 
+0     003f4e44  _SciHelloTask_1s                      
+0     003f4e0d  _SciInit_115200                       
+0     003f4dd7  _SciaDisplayValue                     
+0     003f4d59  _SciaFifoInit                         
+0     003f4d6d  _SciaMsg                              
 1     00007050  _SciaRegs                             
-0     003f4d51  _SciaVal                              
-0     003f4d32  _SciaXmit                             
+0     003f4d80  _SciaVal                              
+0     003f4d61  _SciaXmit                             
 1     00007750  _ScibRegs                             
-0     003f662e  _SensorRingBufferGet                  
-0     003f65f7  _SensorRingBufferInit                 
-0     003f6616  _SensorRingBufferPut                  
-0     003f6607  _SensorRingBufferReset                
+0     003f666c  _SensorRingBufferGet                  
+0     003f6635  _SensorRingBufferInit                 
+0     003f6654  _SensorRingBufferPut                  
+0     003f6645  _SensorRingBufferReset                
 0     003f4b66  _SensorSettingError                   
 1     0000e4c8  _Sensor_count                         
-0     003f583b  _ServiceDog                           
-0     003f6309  _SpiCsHigh                            
-0     003f6304  _SpiCsLow                             
-0     003f62fc  _SpiFifoInit                          
-0     003f62e8  _SpiInit                              
-0     003f62f5  _SpiXmit                              
+0     003f5879  _ServiceDog                           
+0     003f6347  _SpiCsHigh                            
+0     003f6342  _SpiCsLow                             
+0     003f633a  _SpiFifoInit                          
+0     003f6326  _SpiInit                              
+0     003f6333  _SpiXmit                              
 1     00007040  _SpiaRegs                             
 1     00007740  _SpibRegs                             
 1     00007010  _SysCtrlRegs                          
 1     00000985  _SysPwrCtrlRegs                       
-0     003f51ca  _TINT0_ISR                            
-0     003f67f1  _TWI_Error                            
-0     003f67ec  _TWI_Stop                             
-0     003f67ce  _TWI_Transmit_Byte                    
-0     003f671d  _TaskScheduler                        
+0     003f51f9  _TINT0_ISR                            
+0     003f682f  _TWI_Error                            
+0     003f682a  _TWI_Stop                             
+0     003f680c  _TWI_Transmit_Byte                    
+0     003f675b  _TaskScheduler                        
 1     0000e7dd  _Temp                                 
-0     003f5d32  _TimerInit                            
+0     003f5d70  _TimerInit                            
 1     0000e522  _TotalFftTime                         
 1     0000e600  _TxMsgBuffer                          
-0     003f52d8  _USB0_INT_ISR                         
-0     003f517a  _USER10_ISR                           
-0     003f5184  _USER11_ISR                           
-0     003f518e  _USER12_ISR                           
-0     003f5120  _USER1_ISR                            
-0     003f512a  _USER2_ISR                            
-0     003f5134  _USER3_ISR                            
-0     003f513e  _USER4_ISR                            
-0     003f5148  _USER5_ISR                            
-0     003f5152  _USER6_ISR                            
-0     003f515c  _USER7_ISR                            
-0     003f5166  _USER8_ISR                            
-0     003f5170  _USER9_ISR                            
+0     003f5307  _USB0_INT_ISR                         
+0     003f51a9  _USER10_ISR                           
+0     003f51b3  _USER11_ISR                           
+0     003f51bd  _USER12_ISR                           
+0     003f514f  _USER1_ISR                            
+0     003f5159  _USER2_ISR                            
+0     003f5163  _USER3_ISR                            
+0     003f516d  _USER4_ISR                            
+0     003f5177  _USER5_ISR                            
+0     003f5181  _USER6_ISR                            
+0     003f518b  _USER7_ISR                            
+0     003f5195  _USER8_ISR                            
+0     003f519f  _USER9_ISR                            
 1     00004000  _Usb0Regs                             
-0     003f51d4  _WAKEINT_ISR                          
+0     003f5203  _WAKEINT_ISR                          
 1     0000e7a8  _WARNING_TEMP                         
-0     003f6336  _WriteRegister                        
-0     003f51ac  _XINT1_ISR                            
-0     003f51b6  _XINT2_ISR                            
-0     003f5436  _XINT3_ISR                            
+0     003f6374  _WriteRegister                        
+0     003f51db  _XINT1_ISR                            
+0     003f51e5  _XINT2_ISR                            
+0     003f5465  _XINT3_ISR                            
 1     00007070  _XIntruptRegs                         
 1     0000e786  _Xaxis                                
-0     003f5980  _XtalOscSel                           
+0     003f59be  _XtalOscSel                           
 1     0000e788  _Yaxis                                
 1     0000e78a  _Zaxis                                
 1     00000250  __STACK_END                           
@@ -1299,59 +1299,59 @@ abs   ffffffff  ___TI_prof_data_size
 abs   ffffffff  ___TI_prof_data_start                 
 abs   ffffffff  ___binit__                            
 abs   ffffffff  ___c_args__                           
-0     003f7038  ___cinit__                            
+0     003f7076  ___cinit__                            
 abs   ffffffff  ___etext__                            
 abs   ffffffff  ___pinit__                            
 abs   ffffffff  ___text__                             
-0     003f68cc  __args_main                           
+0     003f690a  __args_main                           
 1     0000e5be  __lock                                
-0     003f68f1  __nop                                 
-0     003f68ed  __register_lock                       
-0     003f68e9  __register_unlock                     
+0     003f692f  __nop                                 
+0     003f692b  __register_lock                       
+0     003f6927  __register_unlock                     
 1     00000050  __stack                               
-0     003f5ed1  __system_post_cinit                   
-0     003f6901  __system_pre_init                     
+0     003f5f0f  __system_post_cinit                   
+0     003f693f  __system_pre_init                     
 1     0000e7d0  __twi_error_stat                      
 1     0000e67e  __unlock                              
-0     003f677d  _abort                                
+0     003f67bb  _abort                                
 0     003f42b7  _absoluteDifference                   
 1     0000e7ae  _addr                                 
 1     0000e511  _axis                                 
-0     003f5b67  _buttonDebounceNstate                 
-0     003f65a1  _c_int00                              
+0     003f5ba5  _buttonDebounceNstate                 
+0     003f65df  _c_int00                              
 0     003f42ae  _calculateNyquistFrequency            
-0     003f6234  _calculatePeriod                      
-0     003f6549  _ceil                                 
-0     003f6549  _ceilf                                
-0     003f5d90  _checkTimeout                         
-0     003f5da8  _clearTimeout                         
-0     003f6869  _copy_in                              
-0     003f648d  _cos                                  
-0     003f648d  _cosf                                 
+0     003f6272  _calculatePeriod                      
+0     003f6587  _ceil                                 
+0     003f6587  _ceilf                                
+0     003f5dce  _checkTimeout                         
+0     003f5de6  _clearTimeout                         
+0     003f68a7  _copy_in                              
+0     003f64cb  _cos                                  
+0     003f64cb  _cosf                                 
 1     0000e4fc  _count                                
 1     0000e4fd  _count2                               
 1     0000e4fe  _count3                               
-0     003f63c1  _cpu_timer0_isr                       
-0     003f63fe  _cpu_timer1_isr                       
-0     003f6412  _cpu_timer2_isr                       
+0     003f63ff  _cpu_timer0_isr                       
+0     003f643c  _cpu_timer1_isr                       
+0     003f6450  _cpu_timer2_isr                       
 1     0000e554  _dist                                 
-0     003f6692  _ecap2_isr                            
+0     003f66d0  _ecap2_isr                            
 1     0000e538  _energyX                              
 1     0000e53a  _energyY                              
 1     0000e53c  _energyZ                              
 1     0000e6bc  _errno                                
-0     003f631e  _error                                
-0     003f677f  _exit                                 
+0     003f635c  _error                                
+0     003f67bd  _exit                                 
 1     0000e52c  _f_crank                              
-0     003f6904  _fftWindow                            
+0     003f6942  _fftWindow                            
 1     0000e502  _finalOutput                          
 1     0000e680  _firBufX                              
 1     0000e6c0  _firBufY                              
 1     0000e700  _firBufZ                              
 1     0000a800  _firBuffer                            
 1     0000e640  _fir_coefficient                      
-0     003f64f0  _floor                                
-0     003f64f0  _floorf                               
+0     003f652e  _floor                                
+0     003f652e  _floorf                               
 1     0000e783  _g_adxlBusy                           
 1     0000e784  _g_drdyDropped                        
 1     0000e500  _g_frameCount                         
@@ -1372,51 +1372,51 @@ abs   ffffffff  ___text__
 1     0000e4e4  _lpfX                                 
 1     0000e4ec  _lpfY                                 
 1     0000e4f4  _lpfZ                                 
-0     003f60e7  _main                                 
+0     003f6125  _main                                 
 1     0000e51c  _maxMagnitudeX                        
 1     0000e51e  _maxMagnitudeY                        
 1     0000e520  _maxMagnitudeZ                        
 1     0000e50a  _max_init_rpm                         
 1     0000e50c  _max_k_crank_pred                     
 1     0000e53e  _max_w                                
-0     003f68af  _memcpy                               
-0     003f68fa  _memset                               
+0     003f68ed  _memcpy                               
+0     003f6938  _memset                               
 1     0000e509  _min_init_rpm                         
 1     0000e50b  _min_k_crank_pred                     
 1     0000e772  _pButton                              
 1     0000e503  _peakIndex                            
 1     0000e7ac  _presentState                         
-0     003f6320  _read_register                        
+0     003f635e  _read_register                        
 1     0000e5b0  _rfft                                 
-0     003f5edb  _rfft_f32_Stages1and2and3andBitReverse
-0     003f5f47  _rfft_f32_Stages4andUp                
+0     003f5f19  _rfft_f32_Stages1and2and3andBitReverse
+0     003f5f85  _rfft_f32_Stages4andUp                
 1     0000e76a  _rpmCountdownTo0                      
 1     0000e762  _rpmInitTimer                         
 1     0000e52e  _rpm_crank                            
-0     003f546b  _rsvd_ISR                             
+0     003f549a  _rsvd_ISR                             
 1     0000e000  _sampleDiff                           
-0     003f5d7d  _setTimeout                           
-0     003f6427  _sin                                  
-0     003f6427  _sinf                                 
+0     003f5dbb  _setTimeout                           
+0     003f6465  _sin                                  
+0     003f6465  _sinf                                 
 1     0000e532  _smooth_k_crank                       
 1     0000e530  _smooth_rpm_crank                     
 1     0000e518  _smoothedRPM                          
-0     003f67f6  _sqrt                                 
-0     003f67f6  _sqrtf                                
+0     003f6834  _sqrt                                 
+0     003f6834  _sqrtf                                
 1     0000e7d1  _status                               
 1     0000e78c  _temperature                          
 1     0000b000  _test_inputX                          
 1     0000b800  _test_inputY                          
 1     0000c000  _test_inputZ                          
 1     0000e4ff  _timeoutCheck                         
-0     003f57eb  _toDegrees                            
+0     003f5829  _toDegrees                            
 1     0000e75a  _ttlPulseTimer                        
 1     0000e780  _x_data_3                             
 0     0000851c  _xint1_drdy_isr                       
 1     0000e781  _y_data_3                             
 1     0000e782  _z_data_3                             
 abs   ffffffff  binit                                 
-0     003f7038  cinit                                 
+0     003f7076  cinit                                 
 0     003f7ff6  code_start                            
 abs   ffffffff  etext                                 
 abs   ffffffff  pinit                                 
@@ -1461,262 +1461,262 @@ page  address   name
 0     003f4bb6  _RpmContinousDisplay                  
 0     003f4c0d  _DisplayClampOrSensor                 
 0     003f4c57  _DisplayCylinder                      
-0     003f4cf6  _DisplayRefresh                       
-0     003f4d13  _InitSci                              
-0     003f4d14  _InitSciGpio                          
-0     003f4d2a  _SciaFifoInit                         
-0     003f4d32  _SciaXmit                             
-0     003f4d3e  _SciaMsg                              
-0     003f4d51  _SciaVal                              
-0     003f4da8  _SciaDisplayValue                     
-0     003f4dde  _SciInit_115200                       
-0     003f4e15  _SciHelloTask_1s                      
-0     003f5085  _SciCmdTask_StartStop                 
-0     003f50da  _INT13_ISR                            
-0     003f50e4  _INT14_ISR                            
-0     003f50ee  _DATALOG_ISR                          
-0     003f50f8  _RTOSINT_ISR                          
-0     003f5102  _EMUINT_ISR                           
-0     003f510c  _NMI_ISR                              
-0     003f5116  _ILLEGAL_ISR                          
-0     003f5120  _USER1_ISR                            
-0     003f512a  _USER2_ISR                            
-0     003f5134  _USER3_ISR                            
-0     003f513e  _USER4_ISR                            
-0     003f5148  _USER5_ISR                            
-0     003f5152  _USER6_ISR                            
-0     003f515c  _USER7_ISR                            
-0     003f5166  _USER8_ISR                            
-0     003f5170  _USER9_ISR                            
-0     003f517a  _USER10_ISR                           
-0     003f5184  _USER11_ISR                           
-0     003f518e  _USER12_ISR                           
-0     003f5198  _ADCINT1_ISR                          
-0     003f51a2  _ADCINT2_ISR                          
-0     003f51ac  _XINT1_ISR                            
-0     003f51b6  _XINT2_ISR                            
-0     003f51c0  _ADCINT9_ISR                          
-0     003f51ca  _TINT0_ISR                            
-0     003f51d4  _WAKEINT_ISR                          
-0     003f51de  _EPWM1_TZINT_ISR                      
-0     003f51e8  _EPWM2_TZINT_ISR                      
-0     003f51f2  _EPWM3_TZINT_ISR                      
-0     003f51fc  _EPWM4_TZINT_ISR                      
-0     003f5206  _EPWM5_TZINT_ISR                      
-0     003f5210  _EPWM6_TZINT_ISR                      
-0     003f521a  _EPWM7_TZINT_ISR                      
-0     003f5224  _EPWM8_TZINT_ISR                      
-0     003f522e  _EPWM1_INT_ISR                        
-0     003f5238  _EPWM2_INT_ISR                        
-0     003f5242  _EPWM3_INT_ISR                        
-0     003f524c  _EPWM4_INT_ISR                        
-0     003f5256  _EPWM5_INT_ISR                        
-0     003f5260  _EPWM6_INT_ISR                        
-0     003f526a  _EPWM7_INT_ISR                        
-0     003f5274  _EPWM8_INT_ISR                        
-0     003f527e  _ECAP1_INT_ISR                        
-0     003f5288  _ECAP2_INT_ISR                        
-0     003f5292  _ECAP3_INT_ISR                        
-0     003f529c  _HRCAP1_INT_ISR                       
-0     003f52a6  _HRCAP2_INT_ISR                       
-0     003f52b0  _EQEP1_INT_ISR                        
-0     003f52ba  _EQEP2_INT_ISR                        
-0     003f52c4  _HRCAP3_INT_ISR                       
-0     003f52ce  _HRCAP4_INT_ISR                       
-0     003f52d8  _USB0_INT_ISR                         
-0     003f52e2  _SPIRXINTA_ISR                        
-0     003f52ec  _SPITXINTA_ISR                        
-0     003f52f6  _SPIRXINTB_ISR                        
-0     003f5300  _SPITXINTB_ISR                        
-0     003f530a  _MRINTA_ISR                           
-0     003f5314  _MXINTA_ISR                           
-0     003f531e  _DINTCH1_ISR                          
-0     003f5328  _DINTCH2_ISR                          
-0     003f5332  _DINTCH3_ISR                          
-0     003f533c  _DINTCH4_ISR                          
-0     003f5346  _DINTCH5_ISR                          
-0     003f5350  _DINTCH6_ISR                          
-0     003f535a  _I2CINT1A_ISR                         
-0     003f5364  _I2CINT2A_ISR                         
-0     003f536e  _SCIRXINTA_ISR                        
-0     003f5378  _SCITXINTA_ISR                        
-0     003f5382  _SCIRXINTB_ISR                        
-0     003f538c  _SCITXINTB_ISR                        
-0     003f5396  _ECAN0INTA_ISR                        
-0     003f53a0  _ECAN1INTA_ISR                        
-0     003f53aa  _ADCINT3_ISR                          
-0     003f53b4  _ADCINT4_ISR                          
-0     003f53be  _ADCINT5_ISR                          
-0     003f53c8  _ADCINT6_ISR                          
-0     003f53d2  _ADCINT7_ISR                          
-0     003f53dc  _ADCINT8_ISR                          
-0     003f53e6  _CLA1_INT1_ISR                        
-0     003f53f0  _CLA1_INT2_ISR                        
-0     003f53fa  _CLA1_INT3_ISR                        
-0     003f5404  _CLA1_INT4_ISR                        
-0     003f540e  _CLA1_INT5_ISR                        
-0     003f5418  _CLA1_INT6_ISR                        
-0     003f5422  _CLA1_INT7_ISR                        
-0     003f542c  _CLA1_INT8_ISR                        
-0     003f5436  _XINT3_ISR                            
-0     003f5440  _LVF_ISR                              
-0     003f544a  _LUF_ISR                              
-0     003f5454  _EMPTY_ISR                            
-0     003f5461  _PIE_RESERVED                         
-0     003f546b  _rsvd_ISR                             
-0     003f5475  _Hd44780Pcf8574Init                   
-0     003f54ac  _Hd44780Pcf8574ePulse                 
-0     003f54bf  _Hd44780Pcf8574Send4bitsM4bI          
-0     003f54c8  _Hd44780Pcf8574Send8bitsM4bI          
-0     003f54e4  _Hd44780Pcf8574CheckBF                
-0     003f54e8  _Hd44780Pcf8574SendInstruction        
-0     003f54f3  _Hd44780Pcf8574SendData               
-0     003f54fb  _HD44780PCF8574PositionXY             
-0     003f5518  _Hd44780Pcf8574DisplayClear           
-0     003f551f  _Hd44780Pcf8574DisplayOn              
-0     003f5526  _HD44780_PCF8574_CursorOn             
-0     003f552d  _HD44780_PCF8574_CursorOff            
-0     003f5534  _Hd44780Pcf8574CursorBlink            
-0     003f553b  _Hd44780Pcf8574DrawChar               
-0     003f5545  _Hd44780Pcf8574DrawString             
-0     003f5557  _Hd44780Pcf8574DrawValue              
-0     003f55b2  _Hd44780Pcf8574Shift                  
-0     003f55e2  _Hd44780Pcf8574DrawFloat              
-0     003f56f0  _AdxlDrdyInit                         
-0     003f5717  _AdxlDrdyHold                         
-0     003f5720  _AdxlDrdyRelease                      
-0     003f575a  _AdxlGetSampleCount                   
-0     003f5766  _AdxlInit                             
-0     003f57b0  _AdxlBufferInit                       
-0     003f57bb  _AdxlBufferReset                      
-0     003f57c1  _AdxlBufferTick                       
-0     003f57eb  _toDegrees                            
-0     003f57f8  _AxisSelection                        
-0     003f5821  _InitSysCtrl                          
-0     003f583b  _ServiceDog                           
-0     003f5845  _DisableDog                           
-0     003f584d  _InitPll                              
-0     003f58a1  _InitPll2                             
-0     003f58cf  _InitPeripheralClocks                 
-0     003f5925  _CsmUnlock                            
-0     003f5956  _IntOsc1Sel                           
-0     003f5966  _IntOsc2Sel                           
-0     003f5980  _XtalOscSel                           
-0     003f599b  _ExtOscSel                            
-0     003f59b1  _InitI2CGpio                          
-0     003f59c9  _I2CAInit                             
-0     003f59d5  _I2CTxSlaveAddressControlBytes        
-0     003f5a09  _I2CMasterWrite                       
-0     003f5a4f  _I2MasterRead                         
-0     003f5af7  _CheckBusStatus                       
-0     003f5b0b  _HandleNACK                           
-0     003f5b1d  _HandleNACKandTimeout                 
-0     003f5b3d  _InitGpioButton                       
-0     003f5b4b  _InitButton                           
-0     003f5b67  _buttonDebounceNstate                 
-0     003f5bbb  _ButtonPressStateMachine              
-0     003f5c35  _ButtonSubState                       
-0     003f5c60  _ButtonSubState2                      
-0     003f5c7b  _InitCpuTimers                        
-0     003f5cbc  _ConfigCpuTimer                       
-0     003f5cf7  _ConfigCpuTimer_Dint                  
-0     003f5d32  _TimerInit                            
-0     003f5d7d  _setTimeout                           
-0     003f5d90  _checkTimeout                         
-0     003f5da8  _clearTimeout                         
-0     003f5dbd  _ADXL359_readRegister                 
-0     003f5dd1  _ADXL359_writeRegister                
-0     003f5df2  _ADXL359_readXYZ                      
-0     003f5e77  _ADXL359_setupFilter_4wheel           
-0     003f5e85  _ADXL359_setupFilter_2wheel           
-0     003f5e92  _ADXL359_setupRange                   
-0     003f5ea0  _ADXL359_Startup                      
-0     003f5eae  _ADXL359_Standby                      
-0     003f5ebd  _ADXL359_AccDataConv                  
-0     003f5ed1  __system_post_cinit                   
-0     003f5ed2  _RFFT_f32                             
-0     003f5edb  _rfft_f32_Stages1and2and3andBitReverse
-0     003f5f47  _rfft_f32_Stages4andUp                
-0     003f5fef  _FIRFilterInit                        
-0     003f6015  _FIRFilterUpdate                      
-0     003f605b  _DesignBandpassFilterCoeff            
-0     003f60e7  _main                                 
-0     003f610f  _MainInit                             
-0     003f6124  _ApplicationInitialize                
-0     003f61b7  _HPF_Init                             
-0     003f61c6  _InitECap1Gpio                        
-0     003f61d2  _InitECap2Gpio                        
-0     003f61e0  _ECaptureInit                         
-0     003f6229  _ECaptureAPWMInit                     
-0     003f6234  _calculatePeriod                      
-0     003f6246  _RpmTtlPulse                          
-0     003f6260  FS$$DIV                               
-0     003f62e8  _SpiInit                              
-0     003f62f5  _SpiXmit                              
-0     003f62fc  _SpiFifoInit                          
-0     003f6304  _SpiCsLow                             
-0     003f6309  _SpiCsHigh                            
-0     003f630e  _SPI_test_ADXL                        
-0     003f631e  _error                                
-0     003f6320  _read_register                        
-0     003f6336  _WriteRegister                        
-0     003f6355  _RFFT_f32_sincostable                 
-0     003f63c1  _cpu_timer0_isr                       
-0     003f63fe  _cpu_timer1_isr                       
-0     003f6412  _cpu_timer2_isr                       
-0     003f6427  _sin                                  
-0     003f6427  _sinf                                 
-0     003f648d  _cos                                  
-0     003f648d  _cosf                                 
-0     003f64f0  _floor                                
-0     003f64f0  _floorf                               
-0     003f6549  _ceil                                 
-0     003f6549  _ceilf                                
-0     003f65a1  _c_int00                              
-0     003f65f7  _SensorRingBufferInit                 
-0     003f6607  _SensorRingBufferReset                
-0     003f6616  _SensorRingBufferPut                  
-0     003f662e  _SensorRingBufferGet                  
-0     003f6646  _InitSpi                              
-0     003f6647  _InitSpiGpio                          
-0     003f664c  _InitSpiaGpio                         
-0     003f667a  _InitSpibGpio                         
-0     003f6692  _ecap2_isr                            
-0     003f66d9  _RFFT_f32_mag                         
-0     003f671d  _TaskScheduler                        
-0     003f6753  L$$DIV                                
-0     003f6762  L$$MOD                                
-0     003f6770  UL$$DIV                               
-0     003f6777  UL$$MOD                               
-0     003f677d  C$$EXIT                               
-0     003f677d  _abort                                
-0     003f677f  _exit                                 
-0     003f67a6  _InitPieCtrl                          
-0     003f67c5  _EnableInterrupts                     
-0     003f67ce  _TWI_Transmit_Byte                    
-0     003f67ec  _TWI_Stop                             
-0     003f67f1  _TWI_Error                            
-0     003f67f6  _sqrt                                 
-0     003f67f6  _sqrtf                                
-0     003f681d  _InitPieVectTable                     
-0     003f6844  _RFFT_f32_win                         
-0     003f6869  _copy_in                              
-0     003f688d  I$$DIV                                
-0     003f689e  I$$MOD                                
-0     003f68af  _memcpy                               
-0     003f68cc  __args_main                           
-0     003f68de  U$$DIV                                
-0     003f68e3  U$$MOD                                
-0     003f68e9  __register_unlock                     
-0     003f68ed  __register_lock                       
-0     003f68f1  __nop                                 
-0     003f68fa  _memset                               
-0     003f6901  __system_pre_init                     
-0     003f6904  _fftWindow                            
-0     003f6e8e  _PieVectTableInit                     
-0     003f7032  _RPMtoFrequency                       
-0     003f7038  ___cinit__                            
-0     003f7038  cinit                                 
+0     003f4d26  _DisplayRefresh                       
+0     003f4d42  _InitSci                              
+0     003f4d43  _InitSciGpio                          
+0     003f4d59  _SciaFifoInit                         
+0     003f4d61  _SciaXmit                             
+0     003f4d6d  _SciaMsg                              
+0     003f4d80  _SciaVal                              
+0     003f4dd7  _SciaDisplayValue                     
+0     003f4e0d  _SciInit_115200                       
+0     003f4e44  _SciHelloTask_1s                      
+0     003f50b4  _SciCmdTask_StartStop                 
+0     003f5109  _INT13_ISR                            
+0     003f5113  _INT14_ISR                            
+0     003f511d  _DATALOG_ISR                          
+0     003f5127  _RTOSINT_ISR                          
+0     003f5131  _EMUINT_ISR                           
+0     003f513b  _NMI_ISR                              
+0     003f5145  _ILLEGAL_ISR                          
+0     003f514f  _USER1_ISR                            
+0     003f5159  _USER2_ISR                            
+0     003f5163  _USER3_ISR                            
+0     003f516d  _USER4_ISR                            
+0     003f5177  _USER5_ISR                            
+0     003f5181  _USER6_ISR                            
+0     003f518b  _USER7_ISR                            
+0     003f5195  _USER8_ISR                            
+0     003f519f  _USER9_ISR                            
+0     003f51a9  _USER10_ISR                           
+0     003f51b3  _USER11_ISR                           
+0     003f51bd  _USER12_ISR                           
+0     003f51c7  _ADCINT1_ISR                          
+0     003f51d1  _ADCINT2_ISR                          
+0     003f51db  _XINT1_ISR                            
+0     003f51e5  _XINT2_ISR                            
+0     003f51ef  _ADCINT9_ISR                          
+0     003f51f9  _TINT0_ISR                            
+0     003f5203  _WAKEINT_ISR                          
+0     003f520d  _EPWM1_TZINT_ISR                      
+0     003f5217  _EPWM2_TZINT_ISR                      
+0     003f5221  _EPWM3_TZINT_ISR                      
+0     003f522b  _EPWM4_TZINT_ISR                      
+0     003f5235  _EPWM5_TZINT_ISR                      
+0     003f523f  _EPWM6_TZINT_ISR                      
+0     003f5249  _EPWM7_TZINT_ISR                      
+0     003f5253  _EPWM8_TZINT_ISR                      
+0     003f525d  _EPWM1_INT_ISR                        
+0     003f5267  _EPWM2_INT_ISR                        
+0     003f5271  _EPWM3_INT_ISR                        
+0     003f527b  _EPWM4_INT_ISR                        
+0     003f5285  _EPWM5_INT_ISR                        
+0     003f528f  _EPWM6_INT_ISR                        
+0     003f5299  _EPWM7_INT_ISR                        
+0     003f52a3  _EPWM8_INT_ISR                        
+0     003f52ad  _ECAP1_INT_ISR                        
+0     003f52b7  _ECAP2_INT_ISR                        
+0     003f52c1  _ECAP3_INT_ISR                        
+0     003f52cb  _HRCAP1_INT_ISR                       
+0     003f52d5  _HRCAP2_INT_ISR                       
+0     003f52df  _EQEP1_INT_ISR                        
+0     003f52e9  _EQEP2_INT_ISR                        
+0     003f52f3  _HRCAP3_INT_ISR                       
+0     003f52fd  _HRCAP4_INT_ISR                       
+0     003f5307  _USB0_INT_ISR                         
+0     003f5311  _SPIRXINTA_ISR                        
+0     003f531b  _SPITXINTA_ISR                        
+0     003f5325  _SPIRXINTB_ISR                        
+0     003f532f  _SPITXINTB_ISR                        
+0     003f5339  _MRINTA_ISR                           
+0     003f5343  _MXINTA_ISR                           
+0     003f534d  _DINTCH1_ISR                          
+0     003f5357  _DINTCH2_ISR                          
+0     003f5361  _DINTCH3_ISR                          
+0     003f536b  _DINTCH4_ISR                          
+0     003f5375  _DINTCH5_ISR                          
+0     003f537f  _DINTCH6_ISR                          
+0     003f5389  _I2CINT1A_ISR                         
+0     003f5393  _I2CINT2A_ISR                         
+0     003f539d  _SCIRXINTA_ISR                        
+0     003f53a7  _SCITXINTA_ISR                        
+0     003f53b1  _SCIRXINTB_ISR                        
+0     003f53bb  _SCITXINTB_ISR                        
+0     003f53c5  _ECAN0INTA_ISR                        
+0     003f53cf  _ECAN1INTA_ISR                        
+0     003f53d9  _ADCINT3_ISR                          
+0     003f53e3  _ADCINT4_ISR                          
+0     003f53ed  _ADCINT5_ISR                          
+0     003f53f7  _ADCINT6_ISR                          
+0     003f5401  _ADCINT7_ISR                          
+0     003f540b  _ADCINT8_ISR                          
+0     003f5415  _CLA1_INT1_ISR                        
+0     003f541f  _CLA1_INT2_ISR                        
+0     003f5429  _CLA1_INT3_ISR                        
+0     003f5433  _CLA1_INT4_ISR                        
+0     003f543d  _CLA1_INT5_ISR                        
+0     003f5447  _CLA1_INT6_ISR                        
+0     003f5451  _CLA1_INT7_ISR                        
+0     003f545b  _CLA1_INT8_ISR                        
+0     003f5465  _XINT3_ISR                            
+0     003f546f  _LVF_ISR                              
+0     003f5479  _LUF_ISR                              
+0     003f5483  _EMPTY_ISR                            
+0     003f5490  _PIE_RESERVED                         
+0     003f549a  _rsvd_ISR                             
+0     003f54a4  _Hd44780Pcf8574Init                   
+0     003f54db  _Hd44780Pcf8574ePulse                 
+0     003f54ee  _Hd44780Pcf8574Send4bitsM4bI          
+0     003f54f7  _Hd44780Pcf8574Send8bitsM4bI          
+0     003f5513  _Hd44780Pcf8574CheckBF                
+0     003f5517  _Hd44780Pcf8574SendInstruction        
+0     003f5531  _Hd44780Pcf8574SendData               
+0     003f5539  _HD44780PCF8574PositionXY             
+0     003f5556  _Hd44780Pcf8574DisplayClear           
+0     003f555d  _Hd44780Pcf8574DisplayOn              
+0     003f5564  _HD44780_PCF8574_CursorOn             
+0     003f556b  _HD44780_PCF8574_CursorOff            
+0     003f5572  _Hd44780Pcf8574CursorBlink            
+0     003f5579  _Hd44780Pcf8574DrawChar               
+0     003f5583  _Hd44780Pcf8574DrawString             
+0     003f5595  _Hd44780Pcf8574DrawValue              
+0     003f55f0  _Hd44780Pcf8574Shift                  
+0     003f5620  _Hd44780Pcf8574DrawFloat              
+0     003f572e  _AdxlDrdyInit                         
+0     003f5755  _AdxlDrdyHold                         
+0     003f575e  _AdxlDrdyRelease                      
+0     003f5798  _AdxlGetSampleCount                   
+0     003f57a4  _AdxlInit                             
+0     003f57ee  _AdxlBufferInit                       
+0     003f57f9  _AdxlBufferReset                      
+0     003f57ff  _AdxlBufferTick                       
+0     003f5829  _toDegrees                            
+0     003f5836  _AxisSelection                        
+0     003f585f  _InitSysCtrl                          
+0     003f5879  _ServiceDog                           
+0     003f5883  _DisableDog                           
+0     003f588b  _InitPll                              
+0     003f58df  _InitPll2                             
+0     003f590d  _InitPeripheralClocks                 
+0     003f5963  _CsmUnlock                            
+0     003f5994  _IntOsc1Sel                           
+0     003f59a4  _IntOsc2Sel                           
+0     003f59be  _XtalOscSel                           
+0     003f59d9  _ExtOscSel                            
+0     003f59ef  _InitI2CGpio                          
+0     003f5a07  _I2CAInit                             
+0     003f5a13  _I2CTxSlaveAddressControlBytes        
+0     003f5a47  _I2CMasterWrite                       
+0     003f5a8d  _I2MasterRead                         
+0     003f5b35  _CheckBusStatus                       
+0     003f5b49  _HandleNACK                           
+0     003f5b5b  _HandleNACKandTimeout                 
+0     003f5b7b  _InitGpioButton                       
+0     003f5b89  _InitButton                           
+0     003f5ba5  _buttonDebounceNstate                 
+0     003f5bf9  _ButtonPressStateMachine              
+0     003f5c73  _ButtonSubState                       
+0     003f5c9e  _ButtonSubState2                      
+0     003f5cb9  _InitCpuTimers                        
+0     003f5cfa  _ConfigCpuTimer                       
+0     003f5d35  _ConfigCpuTimer_Dint                  
+0     003f5d70  _TimerInit                            
+0     003f5dbb  _setTimeout                           
+0     003f5dce  _checkTimeout                         
+0     003f5de6  _clearTimeout                         
+0     003f5dfb  _ADXL359_readRegister                 
+0     003f5e0f  _ADXL359_writeRegister                
+0     003f5e30  _ADXL359_readXYZ                      
+0     003f5eb5  _ADXL359_setupFilter_4wheel           
+0     003f5ec3  _ADXL359_setupFilter_2wheel           
+0     003f5ed0  _ADXL359_setupRange                   
+0     003f5ede  _ADXL359_Startup                      
+0     003f5eec  _ADXL359_Standby                      
+0     003f5efb  _ADXL359_AccDataConv                  
+0     003f5f0f  __system_post_cinit                   
+0     003f5f10  _RFFT_f32                             
+0     003f5f19  _rfft_f32_Stages1and2and3andBitReverse
+0     003f5f85  _rfft_f32_Stages4andUp                
+0     003f602d  _FIRFilterInit                        
+0     003f6053  _FIRFilterUpdate                      
+0     003f6099  _DesignBandpassFilterCoeff            
+0     003f6125  _main                                 
+0     003f614d  _MainInit                             
+0     003f6162  _ApplicationInitialize                
+0     003f61f5  _HPF_Init                             
+0     003f6204  _InitECap1Gpio                        
+0     003f6210  _InitECap2Gpio                        
+0     003f621e  _ECaptureInit                         
+0     003f6267  _ECaptureAPWMInit                     
+0     003f6272  _calculatePeriod                      
+0     003f6284  _RpmTtlPulse                          
+0     003f629e  FS$$DIV                               
+0     003f6326  _SpiInit                              
+0     003f6333  _SpiXmit                              
+0     003f633a  _SpiFifoInit                          
+0     003f6342  _SpiCsLow                             
+0     003f6347  _SpiCsHigh                            
+0     003f634c  _SPI_test_ADXL                        
+0     003f635c  _error                                
+0     003f635e  _read_register                        
+0     003f6374  _WriteRegister                        
+0     003f6393  _RFFT_f32_sincostable                 
+0     003f63ff  _cpu_timer0_isr                       
+0     003f643c  _cpu_timer1_isr                       
+0     003f6450  _cpu_timer2_isr                       
+0     003f6465  _sin                                  
+0     003f6465  _sinf                                 
+0     003f64cb  _cos                                  
+0     003f64cb  _cosf                                 
+0     003f652e  _floor                                
+0     003f652e  _floorf                               
+0     003f6587  _ceil                                 
+0     003f6587  _ceilf                                
+0     003f65df  _c_int00                              
+0     003f6635  _SensorRingBufferInit                 
+0     003f6645  _SensorRingBufferReset                
+0     003f6654  _SensorRingBufferPut                  
+0     003f666c  _SensorRingBufferGet                  
+0     003f6684  _InitSpi                              
+0     003f6685  _InitSpiGpio                          
+0     003f668a  _InitSpiaGpio                         
+0     003f66b8  _InitSpibGpio                         
+0     003f66d0  _ecap2_isr                            
+0     003f6717  _RFFT_f32_mag                         
+0     003f675b  _TaskScheduler                        
+0     003f6791  L$$DIV                                
+0     003f67a0  L$$MOD                                
+0     003f67ae  UL$$DIV                               
+0     003f67b5  UL$$MOD                               
+0     003f67bb  C$$EXIT                               
+0     003f67bb  _abort                                
+0     003f67bd  _exit                                 
+0     003f67e4  _InitPieCtrl                          
+0     003f6803  _EnableInterrupts                     
+0     003f680c  _TWI_Transmit_Byte                    
+0     003f682a  _TWI_Stop                             
+0     003f682f  _TWI_Error                            
+0     003f6834  _sqrt                                 
+0     003f6834  _sqrtf                                
+0     003f685b  _InitPieVectTable                     
+0     003f6882  _RFFT_f32_win                         
+0     003f68a7  _copy_in                              
+0     003f68cb  I$$DIV                                
+0     003f68dc  I$$MOD                                
+0     003f68ed  _memcpy                               
+0     003f690a  __args_main                           
+0     003f691c  U$$DIV                                
+0     003f6921  U$$MOD                                
+0     003f6927  __register_unlock                     
+0     003f692b  __register_lock                       
+0     003f692f  __nop                                 
+0     003f6938  _memset                               
+0     003f693f  __system_pre_init                     
+0     003f6942  _fftWindow                            
+0     003f6ecc  _PieVectTableInit                     
+0     003f7070  _RPMtoFrequency                       
+0     003f7076  ___cinit__                            
+0     003f7076  cinit                                 
 0     003f7ff6  code_start                            
 1     00000050  __stack                               
 1     00000250  __STACK_END                           

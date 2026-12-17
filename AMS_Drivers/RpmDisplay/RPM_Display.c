@@ -40,6 +40,7 @@ static Uint32 DISPLAYTIME_E = 0;
 
 static void DisplayTemperature();
 void RpmDisplay4Wheeler_warn ();
+static void LcdResync(void);
 
 void DisplayButtonStateMachine()
 {
@@ -571,10 +572,27 @@ static void DisplayTemperature()
     DISPLAY_RESET_FLAG= 1;
 }
 
+//void DisplayRefresh()
+//{
+//    Hd44780Pcf8574DisplayClear(addr);
+//    DELAY_US(10);
+//    Hd44780Pcf8574DisplayOn(addr);
+//}
+
+static void LcdResync(void)
+{
+    Hd44780Pcf8574Send4bitsM4bI(0x38);  DELAY_US(5000);  // 0x30 + backlight
+    Hd44780Pcf8574Send4bitsM4bI(0x38);  DELAY_US(200);
+    Hd44780Pcf8574Send4bitsM4bI(0x38);  DELAY_US(200);
+    Hd44780Pcf8574Send4bitsM4bI(0x28);  DELAY_US(200);   // back to 4-bit
+    Hd44780Pcf8574SendInstruction(addr, 0x28);           // 2 lines
+    Hd44780Pcf8574SendInstruction(addr, 0x0C);           // display on, cursor off
+    Hd44780Pcf8574SendInstruction(addr, 0x06);           // entry mode
+}
 
 void DisplayRefresh()
 {
+    LcdResync();
     Hd44780Pcf8574DisplayClear(addr);
-    DELAY_US(10);
     Hd44780Pcf8574DisplayOn(addr);
 }
